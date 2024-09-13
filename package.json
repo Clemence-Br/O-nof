@@ -35,10 +35,7 @@
     "tailwindcss": "^3.4.11"
   },
   "keywords": [],
-  "author": {
-    "name": "Clément CHRETIEN",
-    "email": "clement.chretien@unistra.fr"
-  },
+  "author": "Les Indécis",
   "license": "MIT",
   "dependencies": {
     "electron-squirrel-startup": "^1.0.1",
