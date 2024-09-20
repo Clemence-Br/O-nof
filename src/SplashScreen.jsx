@@ -1,0 +1,9 @@
+import React from 'react'
+
+export default function SplashScreen() {
+  return (
+    <div class="flex justify-center items-center min-h-screen max-h-screen bg-zinc-950">
+      <h1 class="font-bold text-white">Application Is Starting...</h1>
+    </div>
+  )
+}

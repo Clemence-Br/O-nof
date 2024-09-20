@@ -1,9 +1,30 @@
-import React from 'react'
+import React, { useEffect, useState } from "react";
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import SplashScreen from './SplashScreen.jsx';
+import Home from './Home.jsx';
+import OtherPage from './OtherPage.jsx';
 
 export default function App() {
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 3000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  if(loading) {
+    return <SplashScreen />
+  }
+
   return (
-    <div className='flex min-h-screen max-h-screen bg-zinc-950'>
-      <div className='flex justify-center items-center font-bold text-white w-full'>Testing</div>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path='/main_window' element={<Home/>} />
+        <Route path='/otherpage' element={<OtherPage/>} />
+      </Routes>
+    </BrowserRouter>
   )
 }
