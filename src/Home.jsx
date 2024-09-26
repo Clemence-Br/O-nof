@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import useDocumentTitle from '../hooks/useDocumentTitle'
+import SplashScreen from './SplashScreen';
 
 export default function Home() {
     // Only if we do not put a custom bar
