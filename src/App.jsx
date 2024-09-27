@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from "react";
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import SplashScreen from './SplashScreen.jsx';
-import Home from './Home.jsx';
-import OtherPage from './OtherPage.jsx';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import SplashScreen from "./pages/SplashScreen.jsx";
+import Home from "./pages/Home.jsx";
+import Settings from "./pages/Settings.jsx";
+import OtherPage from "./pages/OtherPage.jsx";
 
 export default function App() {
   const [loading, setLoading] = useState(true);
@@ -15,16 +16,17 @@ export default function App() {
     return () => clearTimeout(timer);
   }, []);
 
-  if(loading) {
-    return <SplashScreen />
+  if (loading) {
+    return <SplashScreen />;
   }
 
   return (
     <BrowserRouter>
       <Routes>
-        <Route path='/main_window' element={<Home/>} />
-        <Route path='/otherpage' element={<OtherPage/>} />
+        <Route path="/main_window" element={<Home />} />
+        <Route path="/settings" element={<Settings />} />
+        <Route path="/otherpage" element={<OtherPage />} />
       </Routes>
     </BrowserRouter>
-  )
+  );
 }
