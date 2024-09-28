@@ -1,5 +1,6 @@
 const { app, BrowserWindow, ipcMain } = require("electron");
 const path = require("node:path");
+import Store from "electron-store";
 
 // Handle creating/removing shortcuts on Windows when installing/uninstalling.
 if (require("electron-squirrel-startup")) {
@@ -7,12 +8,13 @@ if (require("electron-squirrel-startup")) {
 }
 
 const createWindow = () => {
+  const store = new Store();
   // Create the browser window.
   const mainWindow = new BrowserWindow({
     width: 800,
     height: 600,
     autoHideMenuBar: true,
-    fullscreen: true,
+    fullscreen: store.get("settings", true).fullscreen,
     webPreferences: {
       preload: MAIN_WINDOW_PRELOAD_WEBPACK_ENTRY,
     },
@@ -35,8 +37,27 @@ const createWindow = () => {
     }
   });
 
+  ipcMain.on("get_settings", (event) => {
+    event.returnValue = store.get("settings", {
+      fullscreen: true,
+      // resolution: "1920x1080",
+      // sound: 100,
+      // keyboard_controls: {
+      //   up: "ArrowUp",
+      //   down: "ArrowDown",
+      //   left: "ArrowLeft",
+      //   right: "ArrowRight",
+      //   action: "Space",
+      // },
+    });
+  });
+
+  ipcMain.on("save_settings", (event, args) => {
+    store.set("settings", args);
+  });
+
   // Open the DevTools.
-  //mainWindow.webContents.openDevTools();
+  mainWindow.webContents.openDevTools();
 };
 
 // This method will be called when Electron has finished
