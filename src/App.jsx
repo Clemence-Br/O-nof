@@ -4,6 +4,7 @@ import SplashScreen from "./pages/SplashScreen.jsx";
 import Home from "./pages/Home.jsx";
 import Settings from "./pages/Settings.jsx";
 import OtherPage from "./pages/OtherPage.jsx";
+import Credit from "./pages/Credit.jsx";
 
 export default function App() {
   const [loading, setLoading] = useState(true);
@@ -25,6 +26,7 @@ export default function App() {
       <Routes>
         <Route path="/main_window" element={<Home />} />
         <Route path="/settings" element={<Settings />} />
+        <Route path="/credit" element={<Credit />} />
         <Route path="/otherpage" element={<OtherPage />} />
       </Routes>
     </BrowserRouter>

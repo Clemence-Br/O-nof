@@ -17,7 +17,7 @@ export default function Home() {
       <Link to="/settings" className="font-bold text-blue-600">
         Paramètres
       </Link>
-      <Link to="/otherpage" className="font-bold text-blue-600">
+      <Link to="/credit" className="font-bold text-blue-600">
         Crédit
       </Link>
       <div
