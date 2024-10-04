@@ -2,7 +2,7 @@ import React from "react";
 
 export default function SoundPanel() {
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen">
+    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen w-full">
       <p className="text-white">SoundPanel</p>
     </div>
   );

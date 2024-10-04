@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Checkbox({ label, value, onChange }) {
   return (
-    <div className="flex items-center">
+    <div className="flex">
       <label form="toogle" className="mr-2 text-white">
         {label}
       </label>

@@ -7,6 +7,7 @@ contextBridge.exposeInMainWorld("api", {
   // Electron Methods
   closeApp: () => ipcRenderer.send("close"),
   toggleFullScreen: (args) => ipcRenderer.send("change_fullscreen", args),
+  setResolution: (args) => ipcRenderer.send("change_resolution", args),
   getSettings: () => ipcRenderer.sendSync("get_settings"),
   saveSettings: (args) => ipcRenderer.send("save_settings", args),
 });

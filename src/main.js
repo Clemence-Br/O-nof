@@ -11,8 +11,8 @@ const createWindow = () => {
   const store = new Store();
   // Create the browser window.
   const mainWindow = new BrowserWindow({
-    width: 800,
-    height: 600,
+    width: parseInt(store.get("settings", 800).resolution.split("x")[0]),
+    height: parseInt(store.get("settings", 600).resolution.split("x")[1]),
     autoHideMenuBar: true,
     fullscreen: store.get("settings", true).fullscreen,
     webPreferences: {
@@ -33,14 +33,18 @@ const createWindow = () => {
       mainWindow.setFullScreen(true);
     } else {
       mainWindow.setFullScreen(false);
-      mainWindow.maximize();
     }
+  });
+
+  ipcMain.on("change_resolution", (event, args) => {
+    const [width, height] = args.split("x");
+    mainWindow.setSize(parseInt(width), parseInt(height));
   });
 
   ipcMain.on("get_settings", (event) => {
     event.returnValue = store.get("settings", {
       fullscreen: true,
-      // resolution: "1920x1080",
+      resolution: "800x600",
       // sound: 100,
       // keyboard_controls: {
       //   up: "ArrowUp",
