@@ -11,8 +11,8 @@ const createWindow = () => {
   const store = new Store();
   // Create the browser window.
   const mainWindow = new BrowserWindow({
-    width: parseInt(store.get("settings", 800).resolution.split("x")[0]),
-    height: parseInt(store.get("settings", 600).resolution.split("x")[1]),
+    width: parseInt(store.get("settings", "800x600").resolution.split("x")[0]),
+    height: parseInt(store.get("settings", "800x600").resolution.split("x")[1]),
     autoHideMenuBar: true,
     fullscreen: store.get("settings", true).fullscreen,
     webPreferences: {
