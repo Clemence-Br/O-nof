@@ -16,19 +16,6 @@ export default function Settings() {
 
   const settings = window.api.getSettings();
 
-  const getPanelLabel = (panelOpen) => {
-    switch (panelOpen) {
-      case "screen":
-        return "Ecran";
-      case "sound":
-        return "Son";
-      case "keyboard_controls":
-        return "Contrôles clavier";
-      default:
-        return "Inconnu";
-    }
-  };
-
   const getPanelScreen = (panelOpen) => {
     switch (panelOpen) {
       case "screen":

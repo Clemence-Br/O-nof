@@ -6,12 +6,21 @@ export default function Home() {
   // Only if we do not put a custom bar
   useDocumentTitle("Home");
 
+  const handleSelect = () => {
+    const data = window.api.selectFromDatabase({
+      table: "university_authorities",
+      selectedColumns: ["name", "id"],
+      condition: [{ column: "name", value: "University Authority" }],
+    });
+    console.log(data);
+  };
+
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
       <Link to="/otherpage" className="font-bold text-blue-600">
         Nouvelle partie
       </Link>
-      <Link to="/otherpage" className="font-bold text-blue-600">
+      <Link to="/bestiary" className="font-bold text-blue-600">
         Bestiaires
       </Link>
       <Link to="/settings" className="font-bold text-blue-600">
@@ -20,6 +29,12 @@ export default function Home() {
       <Link to="/credit" className="font-bold text-blue-600">
         Crédit
       </Link>
+      <div
+        className="font-bold text-blue-600 cursor-pointer"
+        onClick={handleSelect}
+      >
+        Test du select
+      </div>
       <div
         className="font-bold text-blue-600 cursor-pointer"
         onClick={() => window.api.closeApp()}
