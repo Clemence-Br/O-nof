@@ -1,6 +1,8 @@
 const { app, BrowserWindow, ipcMain } = require("electron");
 const path = require("node:path");
 import Store from "electron-store";
+import database from "./data/database";
+import { selectQuery } from "./data/dataBaseFunctions";
 
 // Handle creating/removing shortcuts on Windows when installing/uninstalling.
 if (require("electron-squirrel-startup")) {
@@ -9,6 +11,9 @@ if (require("electron-squirrel-startup")) {
 
 const createWindow = () => {
   const store = new Store();
+
+  // Store the database in the store
+  store.set("database", database);
   // Create the browser window.
   const mainWindow = new BrowserWindow({
     width: parseInt(
@@ -58,6 +63,16 @@ const createWindow = () => {
       //   action: "Space",
       // },
     });
+  });
+
+  // Args Format: { table: string, selectedColumns: string[], condition: {column: string, value: any}[] }
+  ipcMain.on("select_from_database", (event, args) => {
+    event.returnValue = selectQuery(
+      store,
+      args.table,
+      args.selectedColumns,
+      args.condition
+    );
   });
 
   ipcMain.on("save_settings", (event, args) => {
