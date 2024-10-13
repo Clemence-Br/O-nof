@@ -24,7 +24,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
-      <Link to="/otherpage" className="font-bold text-blue-600">
+      <Link to="/game_mode" className="font-bold text-blue-600">
         Nouvelle partie
       </Link>
       <Link to="/bestiary" className="font-bold text-blue-600">
