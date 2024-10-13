@@ -5,6 +5,8 @@ import Home from "./pages/Home.jsx";
 import Settings from "./pages/Settings.jsx";
 import Bestiary from "./pages/Bestiary.jsx";
 import Credit from "./pages/Credit.jsx";
+import GameMode from "./pages/GameMode.jsx";
+import OtherPage from "./pages/OtherPage.jsx";
 
 export default function App() {
   const [loading, setLoading] = useState(true);
@@ -28,6 +30,8 @@ export default function App() {
         <Route path="/settings" element={<Settings />} />
         <Route path="/credit" element={<Credit />} />
         <Route path="/bestiary" element={<Bestiary />} />
+        <Route path="/game_mode" element={<GameMode />} />
+        <Route path="/other_page" element={<OtherPage />} />
       </Routes>
     </BrowserRouter>
   );
