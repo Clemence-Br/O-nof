@@ -13,24 +13,24 @@ const database = {
   university_authorities: [
     {
       id: 1,
-      name: "University Authority",
-      type: "", // type of university (establishment, university, rectorate, HCERES, DGESIP)
-      image: "", // link to image
-      description: "I am a university authority",
+      name: "Université de Strasbourg",
+      type: "university", // type of university (establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_unistra.jpg", // link to image
+      description: "C'est l'Université de Strasbourg",
     },
     {
       id: 2,
-      name: "University Authority",
-      type: "", // type of university (establishment, university, rectorate, HCERES, DGESIP)
-      image: "", // link to image
-      description: "I am a university authority",
+      name: "Université de Paris Cité",
+      type: "university", // type of university (establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description: "C'est l'Université de Paris Cité",
     },
     {
       id: 3,
-      name: "University Authority 3",
-      type: "", // type of university (establishment, university, rectorate, HCERES, DGESIP)
-      image: "", // link to image
-      description: "I am a university authority",
+      name: "IUT Robert Schuman",
+      type: "establishment", // type of university (establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_rs.jpg", // link to image
+      description: "C'est l'IUT Robert Schuman",
     },
   ],
 };

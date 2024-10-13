@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import useDocumentTitle from "../hooks/useDocumentTitle";
+import { equalTest } from "../data/dataBaseFunctions";
 
 export default function Home() {
   // Only if we do not put a custom bar
@@ -10,7 +11,13 @@ export default function Home() {
     const data = window.api.selectFromDatabase({
       table: "university_authorities",
       selectedColumns: ["name", "id"],
-      condition: [{ column: "name", value: "University Authority" }],
+      condition: [
+        {
+          column: "name",
+          value: "Université",
+          comparisonFunction: "likeTest",
+        },
+      ],
     });
     console.log(data);
   };

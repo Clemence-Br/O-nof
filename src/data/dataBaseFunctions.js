@@ -18,9 +18,12 @@ export const selectQuery = (store, table, selectedColumns, condition) => {
   //Apply the condition
   if (condition) {
     data = data.filter((row) => {
-      return condition.every((cond) => {
-        return row[cond.column] === cond.value;
-      });
+      return condition.every((cond) =>
+        getComparisonFunction(cond.comparisonFunction)(
+          row[cond.column],
+          cond.value
+        )
+      );
     });
   }
 
@@ -36,4 +39,76 @@ export const selectQuery = (store, table, selectedColumns, condition) => {
   }
 
   return data;
+};
+
+const getComparisonFunction = (name) => {
+  switch (name) {
+    default:
+    case "equalTest":
+      return equalTest;
+    case "notEqualTest":
+      return notEqualTest;
+    case "greaterThanTest":
+      return greaterThanTest;
+    case "greaterThanOrEqualTest":
+      return greaterThanOrEqualTest;
+    case "lessThanTest":
+      return lessThanTest;
+    case "lessThanOrEqualTest":
+      return lessThanOrEqualTest;
+    case "likeTest":
+      return likeTest;
+    case "notLikeTest":
+      return notLikeTest;
+    case "searchName":
+      return searchName;
+  }
+};
+
+// Genric comparison function
+const equalTest = (rowValue, conditionValue) => {
+  return rowValue === conditionValue;
+};
+
+const notEqualTest = (rowValue, conditionValue) => {
+  return rowValue !== conditionValue;
+};
+
+const greaterThanTest = (rowValue, conditionValue) => {
+  return rowValue > conditionValue;
+};
+
+const greaterThanOrEqualTest = (rowValue, conditionValue) => {
+  return rowValue >= conditionValue;
+};
+
+const lessThanTest = (rowValue, conditionValue) => {
+  return rowValue < conditionValue;
+};
+
+const lessThanOrEqualTest = (rowValue, conditionValue) => {
+  return rowValue <= conditionValue;
+};
+
+const likeTest = (rowValue, conditionValue) => {
+  return rowValue.includes(conditionValue);
+};
+
+const notLikeTest = (rowValue, conditionValue) => {
+  return !rowValue.includes(conditionValue);
+};
+
+// Specific comparison function
+
+// Same as likeTest but without accents and case insensitive
+const searchName = (rowValue, conditionValue) => {
+  const rowValueNormalized = rowValue
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+  const conditionValueNormalized = conditionValue
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+  return likeTest(rowValueNormalized, conditionValueNormalized);
 };

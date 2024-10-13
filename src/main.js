@@ -65,7 +65,7 @@ const createWindow = () => {
     });
   });
 
-  // Args Format: { table: string, selectedColumns: string[], condition: {column: string, value: any}[] }
+  // Args Format: { table: string, selectedColumns: string[], condition: {column: string, value: any, comparisonFunction: string}[] }
   ipcMain.on("select_from_database", (event, args) => {
     event.returnValue = selectQuery(
       store,
