@@ -12,9 +12,9 @@ export default function SearchBar({ searchFunction }) {
   }, [searchText]);
 
   return (
-    <div className="flex items-center">
+    <div className="flex w-2/3 items-center">
       <input
-        className="w-3/4 p-2 rounded-lg border-2 border-gray-300"
+        className="w-full p-2 rounded-lg border-2 border-gray-300"
         type="text"
         value={searchText}
         onChange={(e) => setSearchText(e.target.value)}

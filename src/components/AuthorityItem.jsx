@@ -2,7 +2,7 @@ import React from "react";
 
 export default function AuthorityItem({ item }) {
   return (
-    <div className="bg-purple-700 p-4 m-4 rounded">
+    <div className="bg-purple-700 p-4 rounded">
       {/* Display the image of the authority */}
       {/* <img
         src={require(`../assets/images/authorities/${item.logo}`).default}
