@@ -19,6 +19,14 @@ export default function ModeSelection() {
   // The value represents the currently radio button checked
   const [selectedDifficulty, setSelectedDifficulty] = useState("Facile");
 
+  const [selectedDegree, setSelectedDegree] = useState(
+    tabDropDownList[0].value
+  );
+
+  const [selectedSpecialty, setSelectedSpecialty] = useState(
+    tabDropDownList[0].value
+  );
+
   const handleDifficultyChange = (event) => {
     setSelectedDifficulty(event.target.value);
   };
@@ -28,9 +36,17 @@ export default function ModeSelection() {
       <BackButton destination="/main_window" />
 
       <div className="font-bold text-white mb-1">Diplôme</div>
-      <DropDownList list={tabDropDownList} />
+      <DropDownList
+        list={tabDropDownList}
+        value={selectedDegree}
+        onChange={setSelectedDegree}
+      />
       <div className="font-bold text-white mb-1 mt-6">Spécialité</div>
-      <DropDownList list={tabDropDownList} />
+      <DropDownList
+        list={tabDropDownList}
+        value={selectedSpecialty}
+        onChange={setSelectedSpecialty}
+      />
 
       <div className="flex flex-col justify-center items-center font-bold text-white mt-6">
         Difficultés
@@ -74,6 +90,9 @@ export default function ModeSelection() {
       <Link
         to="/other_page"
         className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-8"
+        onClick={() =>
+          console.log({ selectedDifficulty, selectedDegree, selectedSpecialty })
+        }
       >
         Jouer
       </Link>

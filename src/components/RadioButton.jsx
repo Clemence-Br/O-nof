@@ -6,16 +6,16 @@ export default function RadioButton({ style, name, label, checked, onChange }) {
 
   const changeStyle = (style) => {
     if (style.includes("text-green-500"))
-      return style.replace("text-green-500", "text-green-300 font-extrabold");
+      return style.replace("text-green-500", "text-green-300");
     if (style.includes("text-orange-500"))
-      return style.replace("text-orange-500", "text-orange-300 font-extrabold");
+      return style.replace("text-orange-500", "text-orange-300");
     if (style.includes("text-red-500"))
-      return style.replace("text-red-500", "text-red-300 font-extrabold");
+      return style.replace("text-red-500", "text-red-300");
     if (style.includes("text-purple-500"))
-      return style.replace("text-purple-500", "text-purple-300 font-extrabold");
+      return style.replace("text-purple-500", "text-purple-300");
     if (style.includes("text-pink-500"))
-      return style.replace("text-pink-500", "text-pink-300 font-extrabold");
-    return `${style} font-extrabold`;
+      return style.replace("text-pink-500", "text-pink-300");
+    return style;
   };
 
   const backStyle = (baseStyle) => {
@@ -36,8 +36,7 @@ export default function RadioButton({ style, name, label, checked, onChange }) {
   return (
     <div className="flex flex-col justify-center items-center">
       <label
-        className={`radio-label ${appliedStyle} ${appliedBackStyle} py-1 px-2 rounded`}
-        onClick={() => onChange({ target: { value: label } })}
+        className={`radio-label ${appliedStyle} ${appliedBackStyle} hover:font-extrabold py-1 px-2 rounded`}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
