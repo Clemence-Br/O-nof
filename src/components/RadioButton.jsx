@@ -34,22 +34,13 @@ export default function RadioButton({ style, name, label, checked, onChange }) {
   const appliedBackStyle = checked ? backStyle(style) : "bg-transparent";
 
   return (
-    <div className="flex flex-col justify-center items-center">
-      <label
-        className={`radio-label ${appliedStyle} ${appliedBackStyle} hover:font-extrabold py-1 px-2 rounded`}
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
-      >
-        <input
-          type="radio"
-          className="appearance-none mr-1"
-          name={name}
-          value={label}
-          checked={checked}
-          onChange={onChange}
-        />
-        {label}
-      </label>
+    <div
+      className={`${appliedStyle} ${appliedBackStyle} hover:font-extrabold py-1 px-2 rounded cursor-pointer`}
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
+      onClick={() => onChange({ target: { value: label } })}
+    >
+      {label}
     </div>
   );
 }
