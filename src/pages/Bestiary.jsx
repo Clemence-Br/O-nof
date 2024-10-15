@@ -3,6 +3,7 @@ import BackButton from "../components/BackButton.jsx";
 import SearchBar from "../components/SearchBar.jsx";
 import DropDownList from "../components/DropDownList.jsx";
 import AuthorityCategory from "../components/AuthorityCategory.jsx";
+import { getAuthoritieLabel } from "../utils/utils.js";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 
 export default function Bestiary() {
@@ -11,11 +12,11 @@ export default function Bestiary() {
 
   const authorities_types = [
     { value: "all", label: "Tous les types" },
-    { value: "establishment", label: "Établissement" },
-    { value: "university", label: "Université" },
-    { value: "rectorate", label: "Réctorat" },
-    { value: "HCERES", label: "HCERES" },
-    { value: "DGESIP", label: "DGESIP" },
+    { value: "establishment", label: getAuthoritieLabel("establishment") },
+    { value: "university", label: getAuthoritieLabel("university") },
+    { value: "rectorate", label: getAuthoritieLabel("rectorate") },
+    { value: "HCERES", label: getAuthoritieLabel("HCERES") },
+    { value: "DGESIP", label: getAuthoritieLabel("DGESIP") },
   ];
 
   const [data, setData] = useState([]);
@@ -83,19 +84,6 @@ export default function Bestiary() {
           <AuthorityCategory type={type} data={authorities[type]} key={type} />
         ))}
       </div>
-      {/* Here we will put the bestiary */}
-      {/* data?.map((item) => (
-        <AuthorityItem item={item} key={item.id} />
-      )) */}
-      {/* {data?.map((item) => (
-        <div className="bg-purple-700 p-4 m-4 rounded" key={item.id}>
-          <p className="text-white">{item.id}</p>
-          <p className="text-white">{item.name}</p>
-          <p className="text-white">{item.type}</p>
-          <p className="text-white">{item.image}</p>
-          <p className="text-white">{item.description}</p>
-        </div>
-      ))} */}
     </div>
   );
 }
