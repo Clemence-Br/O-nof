@@ -8,21 +8,22 @@ import BestiaryDetail from "./pages/BestiaryDetail.jsx";
 import Credit from "./pages/Credit.jsx";
 import GameMode from "./pages/GameMode.jsx";
 import OtherPage from "./pages/OtherPage.jsx";
+import GameLoop from "./pages/GameLoop.jsx";
 
 export default function App() {
-  const [loading, setLoading] = useState(true);
+  // const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setLoading(false);
-    }, 3000);
+  // useEffect(() => {
+  //   const timer = setTimeout(() => {
+  //     setLoading(false);
+  //   }, 3000);
 
-    return () => clearTimeout(timer);
-  }, []);
+  //   return () => clearTimeout(timer);
+  // }, []);
 
-  if (loading) {
-    return <SplashScreen />;
-  }
+  // if (loading) {
+  //   return <SplashScreen />;
+  // }
 
   return (
     <BrowserRouter>
@@ -34,6 +35,7 @@ export default function App() {
         <Route path="/bestiary/:bestiaryId" element={<BestiaryDetail />} />
         <Route path="/bestiary" element={<Bestiary />} />
         <Route path="/game_mode" element={<GameMode />} />
+        <Route path="/game_loop" element={<GameLoop />} />
         <Route path="/other_page" element={<OtherPage />} />
       </Routes>
     </BrowserRouter>

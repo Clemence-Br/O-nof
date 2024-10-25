@@ -1,0 +1,27 @@
+import React from "react";
+
+export default function Card({
+  id,
+  name,
+  damage,
+  cost,
+  cooldown,
+  visible,
+  onCardClick,
+}) {
+  return (
+    <div
+      className={`flex flex-col items-center justify-center ${
+        visible ? "bg-purple-500" : "bg-red-500 opacity-50"
+      } p-4 rounded cursor-pointer`}
+      onClick={() =>
+        visible && onCardClick({ id, damage, cost, cooldown, visible })
+      } // This is the function that will be called when the card is clicked (only if the card is visible)
+    >
+      <h2 className="text-white">{name}</h2>
+      <p className="text-white">Dégâts: {damage}</p>
+      <p className="text-white">PA: {cost}</p>
+      <p className="text-white">Cooldown: {cooldown}</p>
+    </div>
+  );
+}
