@@ -22,7 +22,7 @@ export default function RadioButton({ style, name, label, checked, onChange }) {
     if (label.includes("Facile")) return "bg-green-100";
     if (label.includes("Moyen")) return "bg-orange-100";
     if (label.includes("Difficile")) return "bg-red-100";
-    if (label.includes("Impossible")) return "bg-purple-100";
+    if (label.includes("Extreme")) return "bg-purple-100";
     if (label.includes("Custom")) return "bg-pink-100";
     return "bg-transparent"; // Couleur par défaut
   };

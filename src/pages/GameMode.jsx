@@ -11,9 +11,9 @@ export default function ModeSelection() {
 
   // Eléments provisoires pour les DropDownList
   const tabDropDownList = [
-    { value: "Option 1", label: "Option 1" },
-    { value: "Option 2", label: "Option 2" },
-    { value: "Option 3", label: "Option 3" },
+    { value: "Licence", label: "Licence" },
+    { value: "Master", label: "Master" },
+    { value: "Doctorat", label: "Doctorat" },
   ];
 
   // The value represents the currently radio button checked
@@ -23,9 +23,7 @@ export default function ModeSelection() {
     tabDropDownList[0].value
   );
 
-  const [selectedSpecialty, setSelectedSpecialty] = useState(
-    tabDropDownList[0].value
-  );
+  const [selectedSpecialty, setSelectedSpecialty] = useState("aucun");
 
   const handleDifficultyChange = (event) => {
     setSelectedDifficulty(event.target.value);
@@ -34,20 +32,13 @@ export default function ModeSelection() {
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
       <BackButton destination="/main_window" />
-
       <div className="font-bold text-white mb-1">Diplôme</div>
       <DropDownList
         list={tabDropDownList}
         value={selectedDegree}
         onChange={setSelectedDegree}
       />
-      <div className="font-bold text-white mb-1 mt-6">Spécialité</div>
-      <DropDownList
-        list={tabDropDownList}
-        value={selectedSpecialty}
-        onChange={setSelectedSpecialty}
-      />
-
+      // champ de texte pour saisir la specialitée
       <div className="flex flex-col justify-center items-center font-bold text-white mt-6">
         Difficultés
         <RadioButton
@@ -74,8 +65,8 @@ export default function ModeSelection() {
         <RadioButton
           style="font-bold text-purple-500 mb-1"
           name="difficulty"
-          label="Impossible"
-          checked={selectedDifficulty === "Impossible"}
+          label="Extreme"
+          checked={selectedDifficulty === "Extreme"}
           onChange={handleDifficultyChange}
         />
         <RadioButton
@@ -86,16 +77,45 @@ export default function ModeSelection() {
           onChange={handleDifficultyChange}
         />
       </div>
-
-      <Link
-        to="/game_loop"
-        className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-8"
-        onClick={() =>
-          console.log({ selectedDifficulty, selectedDegree, selectedSpecialty })
-        }
-      >
-        Jouer
-      </Link>
+      {selectedDifficulty === "Custom" && (
+        <Link
+          to="/custom_page"
+          className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-8"
+          onClick={() => {
+            localStorage.setItem(
+              "name",
+              JSON.stringify(
+                JSON.stringify({ selectedDegree }) +
+                  " " +
+                  JSON.stringify({ selectedSpecialty })
+              )
+            );
+            localStorage.setItem("currentInstance", 0);
+          }}
+        >
+          Jouer
+        </Link>
+      )}
+      {selectedDifficulty !== "Custom" && (
+        <Link
+          to="/game_loop"
+          className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-8"
+          onClick={() => {
+            localStorage.setItem(
+              "name",
+              JSON.stringify(
+                JSON.stringify({ selectedDegree }) +
+                  " " +
+                  JSON.stringify({ selectedSpecialty })
+              )
+            );
+            localStorage.setItem("dif", JSON.stringify({ selectedDifficulty }));
+            localStorage.setItem("currentInstance", 0);
+          }}
+        >
+          Jouer
+        </Link>
+      )}
     </div>
   );
 }

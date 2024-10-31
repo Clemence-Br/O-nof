@@ -11,9 +11,12 @@ export default function ExitModal({ setModalExitOpen }) {
       <div className="flex justify-center mt-4">
         <button
           className="mr-2 bg-red-500 text-white px-4 py-2 rounded-lg"
-          onClick={() => setModalExitOpen(false)}
+          onClick={() => {
+            localStorage.setItem("currentInstance", 0);
+            navigate("/game_loop");
+          }}
         >
-          Annuler
+          Recommencer
         </button>
         <button
           className="bg-green-500 text-white px-4 py-2 rounded-lg"

@@ -1,11 +1,55 @@
 import React, { useState, useEffect } from "react";
 import useDocumentTitle from "../hooks/useDocumentTitle";
+import { Link } from "react-router-dom";
 import Modal from "../components/Modal.jsx";
 import ExitModal from "../components/ExitModal.jsx";
 import ProgressBar from "../components/ProgressBar.jsx";
 import CardPanel from "../components/CardPanel.jsx";
 
 export default function GameLoop() {
+  const end = 4;
+  let instanceCount = parseInt(localStorage.getItem("currentInstance"));
+  let setsCards;
+  let setsCardsP;
+  if (JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Facile") {
+    setsCards = ["easy1", "easy2", "easy3", "easy4", "easy5"];
+    setsCardsP = ["easy1P", "easy2P", "easy3P", "easy4P", "easy5P"];
+    console.log("Jeu en mode facile : " + instanceCount + "\n\n");
+  }
+  if (JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Moyen") {
+  }
+  if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Difficile"
+  ) {
+  }
+  if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Extreme"
+  ) {
+  }
+  if (JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Sur") {
+  }
+  if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Impossible"
+  ) {
+  }
+  if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "FacileAuto"
+  ) {
+  }
+  if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "MoyenAuto"
+  ) {
+  }
+  if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty ===
+    "DifficileAuto"
+  ) {
+  }
+  if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "ExtremeAuto"
+  ) {
+  }
+
   useDocumentTitle("GameLoop");
   const [modalExitOpen, setModalExitOpen] = useState(false);
   const [modalVictoryOpen, setModalVictoryOpen] = useState(false);
@@ -13,12 +57,41 @@ export default function GameLoop() {
   const [cards, setCards] = useState(
     window.api
       .selectFromDatabase({
-        table: "cards",
+        table: setsCards[instanceCount],
         selectedColumns: null,
         condition: null,
       })
       .map((card) => ({ ...card, visible: true }))
   );
+  const p = window.api.selectFromDatabase({
+    table: setsCardsP[instanceCount],
+    selectedColumns: null,
+    condition: null,
+  });
+
+  const [motivation, setMotivation] = useState(p[0]);
+  const [hp, setHp] = useState(p[1]);
+
+  useEffect(() => {
+    setCards(
+      window.api
+        .selectFromDatabase({
+          table: setsCards[instanceCount],
+          selectedColumns: null,
+          condition: null,
+        })
+        .map((card) => ({ ...card, visible: true }))
+    );
+    setCooldownTable(
+      cards.reduce((acc, card) => {
+        acc[card.id] = 0;
+        return acc;
+      }, {})
+    );
+
+    setMotivation(p[0]);
+    setHp(p[1]);
+  }, [modalVictoryOpen]);
 
   // Table in the form {id: cooldown} with id being the card's id and cooldown being the remaining time before it can be reused
   const [cooldownTable, setCooldownTable] = useState(
@@ -27,8 +100,6 @@ export default function GameLoop() {
       return acc;
     }, {})
   );
-  const [hp, setHp] = useState(100);
-  const [motivation, setMotivation] = useState(100);
 
   // Cath the victory or defeat
   useEffect(() => {
@@ -37,7 +108,14 @@ export default function GameLoop() {
     } else if (motivation <= 0) {
       setModalDefeatOpen(true);
     }
-  }, [hp, motivation]);
+    let a = 1;
+    cards.map((c) => {
+      if (cooldownTable[c.id] === 0) {
+        a = 0;
+      }
+    });
+    if (a == 1) setModalDefeatOpen(true);
+  }, [hp, motivation, cooldownTable]);
 
   useEffect(() => {
     console.log("CooldownTable changed");
@@ -107,12 +185,33 @@ export default function GameLoop() {
         Abandonner
       </button>
 
-      {modalVictoryOpen && (
+      {modalVictoryOpen && instanceCount < end && (
+        <Modal>
+          <div className="flex flex-col items-center justify-center">
+            <h1 className="text-white text-4xl">Victoire</h1>
+            <Link
+              to="/game_loop"
+              className="text-white bg-green-500 py-1 px-2 rounded m-4"
+              onClick={() => {
+                localStorage.setItem(
+                  "currentInstance",
+                  parseInt(localStorage.getItem("currentInstance")) + 1
+                );
+                setModalVictoryOpen(false);
+              }}
+            >
+              Continuer
+            </Link>
+          </div>
+        </Modal>
+      )}
+
+      {modalDefeatOpen && instanceCount == end && (
         <Modal>
           <div className="flex flex-col items-center justify-center">
             <h1 className="text-white text-4xl">Victoire</h1>
             <button
-              className="text-white bg-green-500 py-1 px-2 rounded m-4"
+              className="text-white bg-red-500 py-1 px-2 rounded m-4"
               onClick={() => setModalExitOpen(true)}
             >
               Quitter
@@ -127,7 +226,10 @@ export default function GameLoop() {
             <h1 className="text-white text-4xl">Défaite</h1>
             <button
               className="text-white bg-red-500 py-1 px-2 rounded m-4"
-              onClick={() => setModalExitOpen(true)}
+              onClick={() => {
+                setModalDefeatOpen(false);
+                setModalExitOpen(true);
+              }}
             >
               Quitter
             </button>
@@ -143,3 +245,5 @@ export default function GameLoop() {
     </div>
   );
 }
+// recommencer ne fonctionne pas
+// et problème quand le nombre de cartes change durant la run

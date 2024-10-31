@@ -6,7 +6,9 @@ export default function ProgressBar({ progress, color }) {
       <div
         className={`h-full bg-${color} transition-all duration-500 rounded`}
         style={{ width: `${progress}%` }}
-      ></div>
+      >
+        {progress}
+      </div>
     </div>
   );
 }
