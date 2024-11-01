@@ -9,6 +9,7 @@ import Credit from "./pages/Credit.jsx";
 import GameMode from "./pages/GameMode.jsx";
 import OtherPage from "./pages/OtherPage.jsx";
 import GameLoop from "./pages/GameLoop.jsx";
+import GameLoopRandom from "./pages/GameLoopRandom.jsx";
 import CustomPage from "./pages/CustomPage.jsx";
 
 export default function App() {
@@ -37,6 +38,7 @@ export default function App() {
         <Route path="/bestiary" element={<Bestiary />} />
         <Route path="/game_mode" element={<GameMode />} />
         <Route path="/game_loop" element={<GameLoop />} />
+        <Route path="/game_loop_random" element={<GameLoopRandom />} />
         <Route path="/other_page" element={<OtherPage />} />
         <Route path="/custom_page" element={<CustomPage />} />
       </Routes>

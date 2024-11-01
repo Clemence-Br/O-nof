@@ -1,55 +1,61 @@
 import React, { useState, useEffect } from "react";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import Modal from "../components/Modal.jsx";
 import ExitModal from "../components/ExitModal.jsx";
 import ProgressBar from "../components/ProgressBar.jsx";
 import CardPanel from "../components/CardPanel.jsx";
 
 export default function GameLoop() {
+  const navigate = useNavigate();
   const end = 4;
   let instanceCount = parseInt(localStorage.getItem("currentInstance"));
   let setsCards;
   let setsCardsP;
-  if (JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Facile") {
-    setsCards = ["easy1", "easy2", "easy3", "easy4", "easy5"];
-    setsCardsP = ["easy1P", "easy2P", "easy3P", "easy4P", "easy5P"];
-    console.log("Jeu en mode facile : " + instanceCount + "\n\n");
-  }
-  if (JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Moyen") {
-  }
-  if (
-    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Difficile"
-  ) {
-  }
   if (
     JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Extreme"
   ) {
-  }
-  if (JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Sur") {
-  }
-  if (
-    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Impossible"
+    setsCards = ["extreme1", "extreme2", "extreme3", "extreme4", "extreme5"];
+    setsCardsP = [
+      "extreme1P",
+      "extreme2P",
+      "extreme3P",
+      "extreme4P",
+      "extreme5P",
+    ];
+    console.log("Jeu en mode extrême : " + instanceCount + "\n\n");
+  } else if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Difficile"
   ) {
-  }
-  if (
-    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "FacileAuto"
+    setsCards = ["hard1", "hard2", "hard3", "hard4", "hard5"];
+    setsCardsP = ["hard1P", "hard2P", "hard3P", "hard4P", "hard5P"];
+    console.log("Jeu en mode difficile : " + instanceCount + "\n\n");
+  } else if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Moyen"
   ) {
-  }
-  if (
-    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "MoyenAuto"
+    setsCards = ["medium1", "medium2", "medium3", "medium4", "medium5"];
+    setsCardsP = ["medium1P", "medium2P", "medium3P", "medium4P", "medium5P"];
+    console.log("Jeu en mode moyen : " + instanceCount + "\n\n");
+  } else if (
+    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "Facile"
   ) {
-  }
-  if (
-    JSON.parse(localStorage.getItem("dif")).selectedDifficulty ===
-    "DifficileAuto"
-  ) {
-  }
-  if (
-    JSON.parse(localStorage.getItem("dif")).selectedDifficulty === "ExtremeAuto"
-  ) {
+    setsCards = ["easy1", "easy2", "easy3", "easy4", "easy5"];
+    setsCardsP = ["easy1P", "easy2P", "easy3P", "easy4P", "easy5P"];
+    console.log("Jeu en mode facile : " + instanceCount + "\n\n");
+  } else {
+    return (
+      <Link
+        to="/game_loop_random"
+        className="text-white bg-green-500 py-1 px-2 rounded m-4"
+        onClick={() => {}}
+      >
+        Continuer
+      </Link>
+    );
   }
 
+  // pour les configs auto rediriger vers une autre page pour que chaque run soit différente
   useDocumentTitle("GameLoop");
   const [modalExitOpen, setModalExitOpen] = useState(false);
   const [modalVictoryOpen, setModalVictoryOpen] = useState(false);
