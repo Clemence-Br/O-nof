@@ -13,15 +13,15 @@ const database = {
       name: "TWO",
       damage: 10,
       cost: 15,
-      cooldown: 3,
+      cooldown: 1,
       description: "I am a card",
     },
     {
       id: 3,
       name: "THREE",
-      damage: 10,
+      damage: 40,
       cost: 15,
-      cooldown: 3,
+      cooldown: 1,
       description: "I am a card",
     },
     {
@@ -35,7 +35,7 @@ const database = {
     {
       id: 5,
       name: "FIVE",
-      damage: 0,
+      damage: 25,
       cost: 0,
       cooldown: 0,
       description: "I am a card",

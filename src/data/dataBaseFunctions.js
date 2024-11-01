@@ -15,6 +15,8 @@ export const selectQuery = (store, table, selectedColumns, condition) => {
   // Get the data from the store
   let data = store.get("database", database)[table];
 
+  //console.log(condition);
+
   //Apply the condition
   if (condition) {
     data = data.filter((row) => {
@@ -60,6 +62,10 @@ const getComparisonFunction = (name) => {
       return likeTest;
     case "notLikeTest":
       return notLikeTest;
+    case "inTest":
+      return inTest;
+    case "notInTest":
+      return notInTest;
     case "searchName":
       return searchName;
   }
@@ -96,6 +102,14 @@ const likeTest = (rowValue, conditionValue) => {
 
 const notLikeTest = (rowValue, conditionValue) => {
   return !rowValue.includes(conditionValue);
+};
+
+const inTest = (rowValue, conditionValue) => {
+  return conditionValue.includes(rowValue);
+};
+
+const notInTest = (rowValue, conditionValue) => {
+  return !conditionValue.includes(rowValue);
 };
 
 // Specific comparison function

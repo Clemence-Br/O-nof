@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useState } from "react";
+import { getInstancesAndCards } from "../utils/utils.js";
 import BackButton from "../components/BackButton.jsx";
 import DropDownList from "../components/DropDownList.jsx";
 import RadioButton from "../components/RadioButton.jsx";
@@ -88,11 +89,22 @@ export default function ModeSelection() {
       </div>
 
       <Link
-        to="/game_loop"
+        to="/game_loop/0"
         className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-8"
-        onClick={() =>
-          console.log({ selectedDifficulty, selectedDegree, selectedSpecialty })
-        }
+        onClick={() => {
+          sessionStorage.setItem(
+            "gameModeData",
+            JSON.stringify(
+              getInstancesAndCards({
+                degree: selectedDegree,
+                specialty: selectedSpecialty,
+                difficulty: selectedDifficulty,
+              })
+            )
+          );
+
+          // console.log(JSON.parse(sessionStorage.getItem("gameModeData")));
+        }}
       >
         Jouer
       </Link>

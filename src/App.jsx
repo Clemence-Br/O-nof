@@ -9,6 +9,8 @@ import Credit from "./pages/Credit.jsx";
 import GameMode from "./pages/GameMode.jsx";
 import OtherPage from "./pages/OtherPage.jsx";
 import GameLoop from "./pages/GameLoop.jsx";
+import VictoryFight from "./pages/VictoryFight.jsx";
+import DefeatFight from "./pages/DefeatFight.jsx";
 
 export default function App() {
   // const [loading, setLoading] = useState(true);
@@ -35,7 +37,9 @@ export default function App() {
         <Route path="/bestiary/:bestiaryId" element={<BestiaryDetail />} />
         <Route path="/bestiary" element={<Bestiary />} />
         <Route path="/game_mode" element={<GameMode />} />
-        <Route path="/game_loop" element={<GameLoop />} />
+        <Route path="/game_loop/:fightId" element={<GameLoop />} />
+        <Route path="/game_loop/:fightId/victory" element={<VictoryFight />} />
+        <Route path="/game_loop/:fightId/defeat" element={<DefeatFight />} />
         <Route path="/other_page" element={<OtherPage />} />
       </Routes>
     </BrowserRouter>
