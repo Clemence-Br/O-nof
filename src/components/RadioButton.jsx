@@ -36,7 +36,7 @@ export default function RadioButton({ style, name, label, checked, onChange }) {
   return (
     <div className="flex flex-col justify-center items-center">
       <label
-        className={`radio-label ${appliedStyle} ${appliedBackStyle} hover:font-extrabold py-1 px-2 rounded`}
+        className={`cursor-pointer radio-label ${appliedStyle} ${appliedBackStyle} hover:font-extrabold py-1 px-2 rounded`}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
