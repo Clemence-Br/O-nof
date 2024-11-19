@@ -51,35 +51,35 @@ export default function ModeSelection() {
       <div className="flex flex-col justify-center items-center font-bold text-white mt-6">
         Difficultés
         <RadioButton
-          style="font-bold text-green-500 mb-1"
+          style="font-bold text-green-500 m-2"
           name="difficulty"
           label="Facile"
           checked={selectedDifficulty === "Facile"}
           onChange={handleDifficultyChange}
         />
         <RadioButton
-          style="font-bold text-orange-500 mb-1"
+          style="font-bold text-orange-500 m-2"
           name="difficulty"
           label="Moyen"
           checked={selectedDifficulty === "Moyen"}
           onChange={handleDifficultyChange}
         />
         <RadioButton
-          style="font-bold text-red-500 mb-1"
+          style="font-bold text-red-500 m-2"
           name="difficulty"
           label="Difficile"
           checked={selectedDifficulty === "Difficile"}
           onChange={handleDifficultyChange}
         />
         <RadioButton
-          style="font-bold text-purple-500 mb-1"
+          style="font-bold text-purple-500 m-2"
           name="difficulty"
           label="Impossible"
           checked={selectedDifficulty === "Impossible"}
           onChange={handleDifficultyChange}
         />
         <RadioButton
-          style="font-bold text-pink-500 mb-1"
+          style="font-bold text-pink-500 m-2"
           name="difficulty"
           label="Custom"
           checked={selectedDifficulty === "Custom"}
