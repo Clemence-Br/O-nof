@@ -1,22 +1,31 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
 import Modal from "../components/Modal.jsx";
 
 export default function DefeatFight() {
+  const { fightId } = useParams();
   const navigate = useNavigate();
   return (
     <Modal>
       <div className="flex flex-col items-center justify-center">
         <h1 className="text-white text-4xl">Défaite</h1>
-        <button
-          className="text-white bg-red-500 py-1 px-2 rounded m-4"
-          onClick={() => {
-            sessionStorage.removeItem("gameModeData");
-            navigate(`/main_window`);
-          }}
-        >
-          Quitter
-        </button>
+        <div className="flex justify-center mt-4">
+          <button
+            className="text-white bg-green-500 py-1 px-2 rounded m-4"
+            onClick={() => navigate("/game_loop/0")}
+          >
+            Recommencer
+          </button>
+          <button
+            className="text-white bg-red-500 py-1 px-2 rounded m-4"
+            onClick={() => {
+              sessionStorage.removeItem("gameModeData");
+              navigate(`/main_window`);
+            }}
+          >
+            Quitter
+          </button>
+        </div>
       </div>
     </Modal>
   );

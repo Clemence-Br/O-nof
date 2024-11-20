@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import { equalTest } from "../data/dataBaseFunctions";
@@ -21,6 +21,10 @@ export default function Home() {
     });
     console.log(data);
   };
+
+  useEffect(() => {
+    sessionStorage.removeItem("gameModeCriteria");
+  }, []);
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">

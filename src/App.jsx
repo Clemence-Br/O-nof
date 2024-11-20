@@ -11,6 +11,7 @@ import OtherPage from "./pages/OtherPage.jsx";
 import GameLoop from "./pages/GameLoop.jsx";
 import VictoryFight from "./pages/VictoryFight.jsx";
 import DefeatFight from "./pages/DefeatFight.jsx";
+import CustomMode from "./pages/CustomMode.jsx";
 
 export default function App() {
   // const [loading, setLoading] = useState(true);
@@ -37,6 +38,7 @@ export default function App() {
         <Route path="/bestiary/:bestiaryId" element={<BestiaryDetail />} />
         <Route path="/bestiary" element={<Bestiary />} />
         <Route path="/game_mode" element={<GameMode />} />
+        <Route path="/custom_mode" element={<CustomMode />} />
         <Route path="/game_loop/:fightId" element={<GameLoop />} />
         <Route path="/game_loop/:fightId/victory" element={<VictoryFight />} />
         <Route path="/game_loop/:fightId/defeat" element={<DefeatFight />} />
