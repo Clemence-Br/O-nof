@@ -6,6 +6,7 @@ import Modal from "../components/Modal.jsx";
 import ExitModal from "../components/ExitModal.jsx";
 import ProgressBar from "../components/ProgressBar.jsx";
 import CardPanel from "../components/CardPanel.jsx";
+import ActionConsole from "../components/ActionConsole.jsx";
 
 export default function GameLoop() {
   useDocumentTitle("GameLoop");
@@ -14,6 +15,7 @@ export default function GameLoop() {
   const { fightId } = useParams();
   // console.log(fightId);
 
+  const [actionText, setActionText] = useState("");
   const [modalExitOpen, setModalExitOpen] = useState(false);
   const [hp, setHp] = useState(100);
   const [motivation, setMotivation] = useState(100);
@@ -100,7 +102,12 @@ export default function GameLoop() {
         {authority.name} - {getAuthoritieLabel(authority.type)}
       </h2>
       <ProgressBar progress={hp} color="red-500" />
-      <CardPanel cards={cards} onCardClick={handleCardClick} />
+      <ActionConsole actionText={actionText} />
+      <CardPanel
+        cards={cards}
+        onCardClick={handleCardClick}
+        onActionTextChange={setActionText}
+      />
       <ProgressBar progress={motivation} color="green-500" />
 
       <button
