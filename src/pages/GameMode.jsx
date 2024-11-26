@@ -128,6 +128,13 @@ export default function ModeSelection() {
                 })
               )
             );
+            sessionStorage.setItem(
+              "gameModeDeckStock",
+              JSON.stringify({
+                deck: [0],
+                stock: [],
+              })
+            );
             sessionStorage.removeItem("gameModeCriteria");
           }}
         >

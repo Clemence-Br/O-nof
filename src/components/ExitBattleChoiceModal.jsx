@@ -19,6 +19,7 @@ export default function ExitBattleChoiceModal({ setModalExitOpen }) {
           className="bg-green-500 text-white px-4 py-2 rounded-lg"
           onClick={() => {
             sessionStorage.removeItem("gameModeData");
+            sessionStorage.removeItem("gameModeDeckStock");
             navigate("/main_window");
           }}
         >

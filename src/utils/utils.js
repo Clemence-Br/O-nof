@@ -33,23 +33,27 @@ export const getInstancesAndCards = (gameModeData) => {
     condition: null,
   });
 
+  // For now, only the easy mode is implemented | The other modes will maybe cause the game crash (need to be implemented)
   switch (gameModeData.difficulty) {
     case "Facile":
       return [
         {
           authoritiesId: authorities[0].id,
+          cardsToGive: [1, 2, 3, 4, 5, 6],
+          nbCardsGiven: 0,
           defeaded: false,
-          cards: [0, 1, 2],
         },
         {
           authoritiesId: authorities[1].id,
+          cardsToGive: [7, 8, 9, 10, 11, 12],
+          nbCardsGiven: 0,
           defeaded: false,
-          cards: [3, 4, 5],
         },
         {
           authoritiesId: authorities[2].id,
+          cardsToGive: [13, 14, 15, 16, 17, 18],
+          nbCardsGiven: 0,
           defeaded: false,
-          cards: [6, 7, 8],
         },
       ];
     case "Moyen":
