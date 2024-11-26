@@ -12,7 +12,7 @@ export default function DefeatFight() {
         <div className="flex justify-center mt-4">
           <button
             className="text-white bg-green-500 py-1 px-2 rounded m-4"
-            onClick={() => navigate("/game_loop/0")}
+            onClick={() => navigate(`/game_loop/${fightId}`)}
           >
             Recommencer
           </button>

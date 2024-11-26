@@ -2,7 +2,7 @@ const database = {
   cards: [
     // Card with specific value for testing only | Will be removed in the final version
     {
-      id: 1,
+      id: 0,
       name: "ONE",
       damage: 10,
       cost: 10,
@@ -10,7 +10,7 @@ const database = {
       description: "I am a card",
     },
     {
-      id: 2,
+      id: 1,
       name: "TWO",
       damage: 10,
       cost: 15,
@@ -18,7 +18,7 @@ const database = {
       description: "I am a card",
     },
     {
-      id: 3,
+      id: 2,
       name: "THREE",
       damage: 40,
       cost: 15,
@@ -26,7 +26,7 @@ const database = {
       description: "I am a card",
     },
     {
-      id: 4,
+      id: 3,
       name: "FOUR",
       damage: 20,
       cost: 60,
@@ -34,7 +34,7 @@ const database = {
       description: "I am a card",
     },
     {
-      id: 5,
+      id: 4,
       name: "FIVE",
       damage: 25,
       cost: 0,
@@ -42,7 +42,7 @@ const database = {
       description: "I am a card",
     },
     {
-      id: 6,
+      id: 5,
       name: "SIX",
       damage: 25,
       cost: 0,
@@ -50,7 +50,7 @@ const database = {
       description: "I am a card",
     },
     {
-      id: 7,
+      id: 6,
       name: "SEVEN",
       damage: 25,
       cost: 0,
@@ -58,7 +58,7 @@ const database = {
       description: "I am a card",
     },
     {
-      id: 8,
+      id: 7,
       name: "EIGHT",
       damage: 25,
       cost: 40,
@@ -66,144 +66,12 @@ const database = {
       description: "I am a card",
     },
     {
-      id: 9,
+      id: 8,
       name: "NINE",
       damage: 25,
       cost: 30,
       cooldown: 4,
       description: "I am a card",
-    },
-
-    // Card for the game
-
-    // Easy cards (for the first fight)
-    {
-      id: 10,
-      name: "Coup de pouce",
-      damage: 50,
-      cost: 50,
-      cooldown: 3,
-      description: "Un petit coup de pouce pour vous remonter le moral.",
-    },
-    {
-      id: 11,
-      name: "Soutien moral",
-      damage: 25,
-      cost: 25,
-      cooldown: 1,
-      description: "Un peu de soutien moral pour vous encourager.",
-    },
-    {
-      id: 12,
-      name: "Conseil avisé",
-      damage: 50,
-      cost: 25,
-      cooldown: 2,
-      description: "Un conseil avisé pour vous aider à avancer.",
-    },
-
-    // Easy cards (for the second fight)
-    {
-      id: 13,
-      name: "Coup de pouce",
-      damage: 25,
-      cost: 25,
-      cooldown: 3,
-      description: "Un petit coup de pouce pour vous remonter le moral.",
-    },
-    {
-      id: 14,
-      name: "Soutien moral",
-      damage: 25,
-      cost: 20,
-      cooldown: 2,
-      description: "Un peu de soutien moral pour vous encourager.",
-    },
-    {
-      id: 15,
-      name: "Conseil avisé",
-      damage: 25,
-      cost: 30,
-      cooldown: 2,
-      description: "Un conseil avisé pour vous aider à avancer.",
-    },
-
-    // Easy cards (for the third fight)
-    {
-      id: 16,
-      name: "Coup de pouce",
-      damage: 15,
-      cost: 15,
-      cooldown: 2,
-      description: "Un petit coup de pouce pour vous remonter le moral.",
-    },
-    {
-      id: 17,
-      name: "Soutien moral",
-      damage: 10,
-      cost: 10,
-      cooldown: 2,
-      description: "Un peu de soutien moral pour vous encourager.",
-    },
-    {
-      id: 18,
-      name: "Conseil avisé",
-      damage: 5,
-      cost: 5,
-      cooldown: 2,
-      description: "Un conseil avisé pour vous aider à avancer.",
-    },
-
-    // Easy cards (for the fourth fight)
-    {
-      id: 19,
-      name: "Coup de pouce",
-      damage: 12,
-      cost: 14,
-      cooldown: 3,
-      description: "Un petit coup de pouce pour vous remonter le moral.",
-    },
-    {
-      id: 20,
-      name: "Soutien moral",
-      damage: 12,
-      cost: 21,
-      cooldown: 1,
-      description: "Un peu de soutien moral pour vous encourager.",
-    },
-    {
-      id: 21,
-      name: "Conseil avisé",
-      damage: 12,
-      cost: 7,
-      cooldown: 2,
-      description: "Un conseil avisé pour vous aider à avancer.",
-    },
-
-    // Easy cards (for the fifth fight)
-    {
-      id: 22,
-      name: "Coup de pouce",
-      damage: 10,
-      cost: 15,
-      cooldown: 3,
-      description: "Un petit coup de pouce pour vous remonter le moral.",
-    },
-    {
-      id: 23,
-      name: "Soutien moral",
-      damage: 10,
-      cost: 15,
-      cooldown: 3,
-      description: "Un peu de soutien moral pour vous encourager.",
-    },
-    {
-      id: 24,
-      name: "Conseil avisé",
-      damage: 10,
-      cost: 5,
-      cooldown: 3,
-      description: "Un conseil avisé pour vous aider à avancer.",
     },
   ],
   university_authorities: [

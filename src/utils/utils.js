@@ -38,23 +38,18 @@ export const getInstancesAndCards = (gameModeData) => {
       return [
         {
           authoritiesId: authorities[0].id,
-          cards: [10, 11, 12],
+          defeaded: false,
+          cards: [0, 1, 2],
         },
         {
           authoritiesId: authorities[1].id,
-          cards: [13, 14, 15],
+          defeaded: false,
+          cards: [3, 4, 5],
         },
         {
           authoritiesId: authorities[2].id,
-          cards: [16, 17, 18],
-        },
-        {
-          authoritiesId: authorities[0].id,
-          cards: [19, 20, 21],
-        },
-        {
-          authoritiesId: authorities[1].id,
-          cards: [22, 23, 24],
+          defeaded: false,
+          cards: [6, 7, 8],
         },
       ];
     case "Moyen":
@@ -69,14 +64,6 @@ export const getInstancesAndCards = (gameModeData) => {
         },
         {
           authoritiesId: authorities[2].id,
-          cards: [7, 8, 9],
-        },
-        {
-          authoritiesId: authorities[0].id,
-          cards: [7, 8, 9],
-        },
-        {
-          authoritiesId: authorities[1].id,
           cards: [7, 8, 9],
         },
       ];
@@ -94,14 +81,6 @@ export const getInstancesAndCards = (gameModeData) => {
           authoritiesId: authorities[2].id,
           cards: [7, 8, 9],
         },
-        {
-          authoritiesId: authorities[0].id,
-          cards: [7, 8, 9],
-        },
-        {
-          authoritiesId: authorities[1].id,
-          cards: [7, 8, 9],
-        },
       ];
     case "Extreme":
       return [
@@ -115,14 +94,6 @@ export const getInstancesAndCards = (gameModeData) => {
         },
         {
           authoritiesId: authorities[2].id,
-          cards: [7, 8, 9],
-        },
-        {
-          authoritiesId: authorities[0].id,
-          cards: [7, 8, 9],
-        },
-        {
-          authoritiesId: authorities[1].id,
           cards: [7, 8, 9],
         },
       ];
@@ -140,14 +111,6 @@ export const getInstancesAndCards = (gameModeData) => {
           authoritiesId: authorities[2].id,
           cards: [7, 8, 9],
         },
-        {
-          authoritiesId: authorities[0].id,
-          cards: [7, 8, 9],
-        },
-        {
-          authoritiesId: authorities[1].id,
-          cards: [7, 8, 9],
-        },
       ];
     default:
       return [
@@ -161,14 +124,6 @@ export const getInstancesAndCards = (gameModeData) => {
         },
         {
           authoritiesId: authorities[2].id,
-          cards: [7, 8, 9],
-        },
-        {
-          authoritiesId: authorities[0].id,
-          cards: [7, 8, 9],
-        },
-        {
-          authoritiesId: authorities[1].id,
           cards: [7, 8, 9],
         },
       ];

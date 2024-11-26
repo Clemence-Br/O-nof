@@ -3,7 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import { getAuthoritieLabel } from "../utils/utils.js";
 import Modal from "../components/Modal.jsx";
-import ExitModal from "../components/ExitModal.jsx";
+import ExitGameLoopModal from "../components/ExitGameLoopModal.jsx";
 import ProgressBar from "../components/ProgressBar.jsx";
 import CardPanel from "../components/CardPanel.jsx";
 import ActionConsole from "../components/ActionConsole.jsx";
@@ -19,6 +19,7 @@ export default function GameLoop() {
   const [modalExitOpen, setModalExitOpen] = useState(false);
   const [hp, setHp] = useState(100);
   const [motivation, setMotivation] = useState(100);
+  const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
   const [cards, setCards] = useState(
     window.api
       .selectFromDatabase({
@@ -27,8 +28,7 @@ export default function GameLoop() {
         condition: [
           {
             column: "id",
-            value: JSON.parse(sessionStorage.getItem("gameModeData"))[fightId]
-              .cards,
+            value: gameModeData[fightId].cards,
             comparisonFunction: "inTest",
           },
         ],
@@ -46,6 +46,8 @@ export default function GameLoop() {
   // Cath the victory or defeat
   useEffect(() => {
     if (hp <= 0 && motivation > 0) {
+      gameModeData[fightId].defeaded = true;
+      sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
       navigate(`/game_loop/${parseInt(fightId)}/victory`);
     } else if (motivation <= 0) {
       navigate(`/game_loop/${parseInt(fightId)}/defeat`);
@@ -119,7 +121,7 @@ export default function GameLoop() {
 
       {modalExitOpen && (
         <Modal>
-          <ExitModal setModalExitOpen={setModalExitOpen} />
+          <ExitGameLoopModal setModalExitOpen={setModalExitOpen} />
         </Modal>
       )}
     </div>

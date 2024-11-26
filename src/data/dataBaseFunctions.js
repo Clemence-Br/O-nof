@@ -15,8 +15,6 @@ export const selectQuery = (store, table, selectedColumns, condition) => {
   // Get the data from the store
   let data = store.get("database", database)[table];
 
-  //console.log(condition);
-
   //Apply the condition
   if (condition) {
     data = data.filter((row) => {

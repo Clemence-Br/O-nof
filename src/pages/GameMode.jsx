@@ -115,7 +115,7 @@ export default function ModeSelection() {
         </Link>
       ) : (
         <Link
-          to="/game_loop/0"
+          to="/battle_choice"
           className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-8"
           onClick={() => {
             sessionStorage.setItem(

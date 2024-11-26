@@ -14,7 +14,7 @@ export default function VictoryFight() {
         <h1 className="text-white text-4xl">
           {lastFight
             ? "Victoire, vous avez réussi à créer votre formation"
-            : "Bravo, vous avez convaincu cette autorité"}
+            : "Bravo, vous avez convaincu cette autorité\nVous avez gagné 1 nouvelle carte (A implementer)"}
         </h1>
         <button
           className={`text-white ${
@@ -25,11 +25,11 @@ export default function VictoryFight() {
               sessionStorage.removeItem("gameModeData");
               navigate(`/main_window`);
             } else {
-              navigate(`/game_loop/${parseInt(fightId) + 1}`);
+              navigate(`/battle_choice`);
             }
           }}
         >
-          {lastFight ? "Quitter" : "Aller à la prochaine autorité"}
+          {lastFight ? "Quitter" : "Revenir au menu de choix d'instances"}
         </button>
       </div>
     </Modal>
