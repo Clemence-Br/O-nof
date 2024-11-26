@@ -12,7 +12,7 @@ export default function AuthorityItem({ item }) {
   return (
     <div
       onClick={() => navigate(`/bestiary/${item.id}`)}
-      className="bg-purple-700 p-4 rounded cursor-pointer"
+      className="bg-purple-700 rounded-lg hover:-translate-y-2 transform transition duration-300"
     >
       {/* Display the image of the authority */}
       {/* <img
@@ -20,10 +20,16 @@ export default function AuthorityItem({ item }) {
         alt={item.name}
         className="w-32 h-32 object-cover rounded-full"
       /> */}
-      <p className="text-white">{item.id}</p>
-      <p className="text-white">{item.image}</p>
-      <p className="text-white">{item.name}</p>
-      <p className="text-white">{formatDescription(item.description)}</p>
+      <div className="p-4 flex items-center">
+        <p className="text-white">{item.id}</p>
+        <p className="text-white">{item.image}</p>
+      </div>
+      <div className="p-4">
+        <h3 className="text-lg font-semibold text-gray-200">{item.name}</h3>
+        <p className="text-gray-200 text-sm mt-2">
+          {formatDescription(item.description)}
+        </p>
+      </div>
     </div>
   );
 }
