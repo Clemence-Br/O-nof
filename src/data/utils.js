@@ -7,6 +7,10 @@ const cards = [
     cost: 10,
     cooldown: 2,
     description: "I am a card",
+    isHeal: false,
+    test: () => {
+      console.log("coucou");
+    },
   },
   {
     id: 2,

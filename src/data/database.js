@@ -12,6 +12,7 @@ const database = {
       image: "",
       description: "",
     },
+    quantique: {},
   },
   /**
    * name:
@@ -56,93 +57,27 @@ const database = {
   /**
    * Just one entry because it is a national entity
    */
-  hceres: [
-    {
-      name: "HCERES",
-      image: "",
-      description: "",
-    },
-  ],
+  hceres: {
+    name: "HCERES",
+    image: "",
+    description: "",
+  },
   /**
    * Just one entry because it is a national entity
    */
-  dgesip: [
-    {
-      name: "DGESIP",
-      image: "",
-      description: "",
-    },
-  ],
-};
-
-const keyWord = {
-  a: {},
-  b: {},
-  c: {},
-  d: {},
-  e: {},
-  f: {},
-  g: {},
-  h: {},
-  i: {
-    informatique: "informatique",
+  dgesip: {
+    name: "DGESIP",
+    image: "",
+    description: "",
   },
-  j: {},
-  k: {},
-  l: {},
-  m: {},
-  n: { numerique: "informatique" },
-  o: {},
-  p: {},
-  q: {},
-  r: {},
-  s: {},
-  t: {},
-  u: {},
-  v: {},
-  w: {},
-  x: {},
-  y: {},
-  z: {},
 };
-const otherKeyWord = {
-  a: {},
-  b: {},
-  c: {},
-  d: {},
-  e: {},
-  f: {},
-  g: {},
-  h: {},
-  i: {},
-  j: {},
-  k: {},
-  l: {},
-  m: {},
-  n: {},
-  o: {},
-  p: {},
-  q: {},
-  r: {},
-  s: {},
-  t: {},
-  u: {},
-  v: {},
-  w: {},
-  x: {},
-  y: {},
-  z: {},
-};
-
-const blackList = ["le", "la", "de", "un", "une"];
 
 const test = "informatique";
 
-if (blackList.includes(test)) {
-  console.log("blacklist");
-} else {
-  let data = database.teaching_staff[keyWord[test.charAt(0)][test]];
-  if (data === undefined) console.log("Inexistant");
-  else console.log(data);
-}
+let data = database.teaching_staff.informatique;
+let data2 = database.university_component[data.university_component];
+let data3 = database.university[data2.university];
+let data4 = database.education_authority[data3.education_authority];
+let tab = [data, data2, data3, data4, database.hceres, database.dgesip];
+console.log(tab);
 // export default database;
