@@ -14,7 +14,7 @@ export default function VictoryFight() {
         <h1 className="text-white text-4xl">
           {lastFight
             ? "Victoire, vous avez réussi à créer votre formation"
-            : "Bravo, vous avez convaincu cette autorité\nVous avez gagné 1 nouvelle carte (A implementer)"}
+            : "Bravo, vous avez convaincu cette autorité"}
         </h1>
         <button
           className={`text-white ${
@@ -23,6 +23,7 @@ export default function VictoryFight() {
           onClick={() => {
             if (lastFight) {
               sessionStorage.removeItem("gameModeData");
+              sessionStorage.removeItem("gameModeDeckStock");
               navigate(`/main_window`);
             } else {
               navigate(`/battle_choice`);

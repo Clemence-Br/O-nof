@@ -20,6 +20,9 @@ export default function GameLoop() {
   const [hp, setHp] = useState(100);
   const [motivation, setMotivation] = useState(100);
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
+  const gameModeDeckStock = JSON.parse(
+    sessionStorage.getItem("gameModeDeckStock")
+  );
   const [cards, setCards] = useState(
     window.api
       .selectFromDatabase({
@@ -28,7 +31,7 @@ export default function GameLoop() {
         condition: [
           {
             column: "id",
-            value: gameModeData[fightId].cards,
+            value: gameModeDeckStock.deck,
             comparisonFunction: "inTest",
           },
         ],
@@ -43,13 +46,36 @@ export default function GameLoop() {
     }, {})
   );
 
+  const giveGard = () => {
+    const indexCardToGive =
+      gameModeData[fightId].cardsToGive[
+        Math.floor(Math.random() * (6 - gameModeData[fightId].nbCardsGiven))
+      ];
+    gameModeData[fightId].cardsToGive = gameModeData[
+      fightId
+    ].cardsToGive.filter((card) => card !== indexCardToGive);
+    gameModeData[fightId].nbCardsGiven += 1;
+    sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData)); // Save the new nbCardsGiven
+
+    gameModeDeckStock.deck.length < 9
+      ? gameModeDeckStock.deck.push(indexCardToGive)
+      : gameModeDeckStock.stock.push(indexCardToGive);
+    sessionStorage.setItem(
+      "gameModeDeckStock",
+      JSON.stringify(gameModeDeckStock)
+    ); // Save the new deck or stock
+  };
+
   // Cath the victory or defeat
   useEffect(() => {
     if (hp <= 0 && motivation > 0) {
       gameModeData[fightId].defeaded = true;
+      gameModeData[fightId].nbCardsGiven != 3 && giveGard(); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
+
       navigate(`/game_loop/${parseInt(fightId)}/victory`);
     } else if (motivation <= 0) {
+      gameModeData[fightId].nbCardsGiven != 3 && giveGard(); // Give a card only if the authority did not give these 3 cards
       navigate(`/game_loop/${parseInt(fightId)}/defeat`);
     }
   }, [hp, motivation]);
