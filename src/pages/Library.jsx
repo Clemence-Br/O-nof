@@ -1,0 +1,126 @@
+import React, { useState, useEffect } from "react";
+import useDocumentTitle from "../hooks/useDocumentTitle";
+import BackButton from "../components/BackButton.jsx";
+import CardLibraryPanel from "../components/CardLibraryPanel.jsx";
+
+export default function Library() {
+  // Only if we do not put a custom bar
+  useDocumentTitle("Bibliothèque");
+  const gameModeDeckStock = JSON.parse(
+    sessionStorage.getItem("gameModeDeckStock")
+  );
+  const [deck, setDeck] = useState(
+    window.api.selectFromDatabase({
+      table: "cards",
+      selectedColumns: null,
+      condition: [
+        {
+          column: "id",
+          value: gameModeDeckStock.deck,
+          comparisonFunction: "inTest",
+        },
+      ],
+    })
+  );
+  const [stock, setStock] = useState(
+    window.api.selectFromDatabase({
+      table: "cards",
+      selectedColumns: null,
+      condition: [
+        {
+          column: "id",
+          value: gameModeDeckStock.stock,
+          comparisonFunction: "inTest",
+        },
+      ],
+    })
+  );
+
+  const handleDeckCardClick = (idDel) => {
+    if (deck.length <= 1) return;
+    gameModeDeckStock.deck = gameModeDeckStock.deck.filter(
+      (id) => id !== idDel
+    );
+    // Faire juste la suppression de la carte dans le deck (Dans une premier temps)
+    gameModeDeckStock.stock.push(idDel);
+    sessionStorage.setItem(
+      "gameModeDeckStock",
+      JSON.stringify(gameModeDeckStock)
+    );
+    setDeck(
+      window.api.selectFromDatabase({
+        table: "cards",
+        selectedColumns: null,
+        condition: [
+          {
+            column: "id",
+            value: gameModeDeckStock.deck,
+            comparisonFunction: "inTest",
+          },
+        ],
+      })
+    );
+    setStock(
+      window.api.selectFromDatabase({
+        table: "cards",
+        selectedColumns: null,
+        condition: [
+          {
+            column: "id",
+            value: gameModeDeckStock.stock,
+            comparisonFunction: "inTest",
+          },
+        ],
+      })
+    );
+  };
+
+  const handleStockCardClick = (idAdd) => {
+    if (deck.length >= 9) return;
+    gameModeDeckStock.stock = gameModeDeckStock.stock.filter(
+      (id) => id !== idAdd
+    );
+    gameModeDeckStock.deck.push(idAdd);
+    sessionStorage.setItem(
+      "gameModeDeckStock",
+      JSON.stringify(gameModeDeckStock)
+    );
+    setDeck(
+      window.api.selectFromDatabase({
+        table: "cards",
+        selectedColumns: null,
+        condition: [
+          {
+            column: "id",
+            value: gameModeDeckStock.deck,
+            comparisonFunction: "inTest",
+          },
+        ],
+      })
+    );
+    setStock(
+      window.api.selectFromDatabase({
+        table: "cards",
+        selectedColumns: null,
+        condition: [
+          {
+            column: "id",
+            value: gameModeDeckStock.stock,
+            comparisonFunction: "inTest",
+          },
+        ],
+      })
+    );
+  };
+
+  return (
+    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
+      <BackButton destination="/battle_choice" />
+      <h2 className="text-white">Mon deck</h2>
+      <CardLibraryPanel cards={deck} onCardClick={handleDeckCardClick} />
+
+      <h2 className="text-white">Stock</h2>
+      <CardLibraryPanel cards={stock} onCardClick={handleStockCardClick} />
+    </div>
+  );
+}

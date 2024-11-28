@@ -3,10 +3,13 @@ import useDocumentTitle from "../hooks/useDocumentTitle";
 import AuthorityBattlePanel from "../components/AuthorityBattlePanel.jsx";
 import Modal from "../components/Modal.jsx";
 import ExitBattleChoiceModal from "../components/ExitBattleChoiceModal.jsx";
+import { useNavigate } from "react-router-dom";
 
 export default function BattleChoice() {
   // Only if we do not put a custom bar
   useDocumentTitle("BattleChoice");
+
+  const navigate = useNavigate();
 
   const [modalExitOpen, setModalExitOpen] = useState(false);
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
@@ -38,7 +41,7 @@ export default function BattleChoice() {
       <AuthorityBattlePanel authorities={authorities} />
       <button
         className="absolute bottom-0 right-0 text-white bg-blue-500 py-1 px-2 rounded m-4"
-        onClick={() => console.log("Mon deck")}
+        onClick={() => navigate("/library")}
       >
         Mon deck
       </button>

@@ -12,6 +12,7 @@ import GameLoop from "./pages/GameLoop.jsx";
 import VictoryFight from "./pages/VictoryFight.jsx";
 import DefeatFight from "./pages/DefeatFight.jsx";
 import BattleChoice from "./pages/BattleChoice.jsx";
+import Library from "./pages/Library.jsx";
 // import CustomMode from "./pages/CustomMode.jsx";
 
 export default function App() {
@@ -40,6 +41,7 @@ export default function App() {
         <Route path="/bestiary" element={<Bestiary />} />
         <Route path="/game_mode" element={<GameMode />} />
         <Route path="/battle_choice" element={<BattleChoice />} />
+        <Route path="/library" element={<Library />} />
         {/* <Route path="/custom_mode" element={<CustomMode />} /> */}
         <Route path="/game_loop/:fightId" element={<GameLoop />} />
         <Route path="/game_loop/:fightId/victory" element={<VictoryFight />} />
