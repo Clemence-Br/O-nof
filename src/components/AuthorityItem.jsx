@@ -21,7 +21,6 @@ export default function AuthorityItem({ item }) {
         className="w-32 h-32 object-cover rounded-full"
       /> */}
       <div className="p-4 flex items-center">
-        <p className="text-white">{item.id}</p>
         <p className="text-white">{item.image}</p>
       </div>
       <div className="p-4">
