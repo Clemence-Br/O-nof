@@ -8,7 +8,7 @@ import useDocumentTitle from "../hooks/useDocumentTitle";
 
 export default function Bestiary() {
   // Only if we do not put a custom bar
-  useDocumentTitle("Bestiary");
+  useDocumentTitle("Les institutions");
 
   const authorities_types = [
     { value: "all", label: "Tous les types" },

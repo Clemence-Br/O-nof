@@ -116,10 +116,10 @@ export default function Library() {
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
       <BackButton destination="/battle_choice" />
-      <h2 className="text-white">Mon deck</h2>
+      <h2 className="text-white">Ma séléction</h2>
       <CardLibraryPanel cards={deck} onCardClick={handleDeckCardClick} />
 
-      <h2 className="text-white">Stock</h2>
+      <h2 className="text-white">Veillez choisir une carte :</h2>
       <CardLibraryPanel cards={stock} onCardClick={handleStockCardClick} />
     </div>
   );

@@ -4,22 +4,7 @@ import useDocumentTitle from "../hooks/useDocumentTitle";
 
 export default function Home() {
   // Only if we do not put a custom bar
-  useDocumentTitle("Home");
-
-  const handleSelect = () => {
-    const data = window.api.selectFromDatabase({
-      table: "university_authorities",
-      selectedColumns: ["name", "id"],
-      condition: [
-        {
-          column: "name",
-          value: "Université",
-          comparisonFunction: "likeTest",
-        },
-      ],
-    });
-    console.log(data);
-  };
+  useDocumentTitle("Accueil");
 
   useEffect(() => {
     sessionStorage.removeItem("gameModeCriteria");
@@ -31,7 +16,7 @@ export default function Home() {
         Nouvelle partie
       </Link>
       <Link to="/bestiary" className="font-bold text-blue-600">
-        Bestiaires
+        Les institutions
       </Link>
       <Link to="/settings" className="font-bold text-blue-600">
         Paramètres
@@ -39,12 +24,6 @@ export default function Home() {
       <Link to="/credit" className="font-bold text-blue-600">
         Crédit
       </Link>
-      <div
-        className="font-bold text-blue-600 cursor-pointer"
-        onClick={handleSelect}
-      >
-        Test du select
-      </div>
       <div
         className="font-bold text-blue-600 cursor-pointer"
         onClick={() => window.api.closeApp()}

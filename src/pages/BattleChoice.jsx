@@ -15,6 +15,7 @@ export default function BattleChoice() {
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
   const authoritiesId = gameModeData.map((fight) => fight.authoritiesId);
   const authoritiesAlreadyDefeat = gameModeData.map((fight) => fight.defeaded);
+  const stock = JSON.parse(sessionStorage.getItem("gameModeDeckStock")).stock;
 
   const authorities = window.api
     .selectFromDatabase({
@@ -40,10 +41,16 @@ export default function BattleChoice() {
       </h1>
       <AuthorityBattlePanel authorities={authorities} />
       <button
-        className="absolute bottom-0 right-0 text-white bg-blue-500 py-1 px-2 rounded m-4"
-        onClick={() => navigate("/library")}
+        className={`absolute bottom-0 text-white py-1 px-2 rounded m-4 ${
+          stock.length === 0 ? "bg-gray-500 cursor-default" : "bg-blue-500"
+        }`}
+        onClick={() => {
+          if (stock.length !== 0) {
+            navigate("/library");
+          }
+        }}
       >
-        Mon deck
+        Gérer ma séléction
       </button>
       <button
         className="absolute bottom-0 left-0 text-white bg-red-500 py-1 px-2 rounded m-4"
