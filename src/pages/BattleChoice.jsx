@@ -13,7 +13,7 @@ export default function BattleChoice() {
 
   const [modalExitOpen, setModalExitOpen] = useState(false);
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
-  const authoritiesId = gameModeData.map((fight) => fight.authoritiesId);
+  const authoritiesId = gameModeData.map((fight) => fight.authorityId);
   const authoritiesAlreadyDefeat = gameModeData.map((fight) => fight.defeaded);
   const stock = JSON.parse(sessionStorage.getItem("gameModeDeckStock")).stock;
 

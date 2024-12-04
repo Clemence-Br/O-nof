@@ -23,6 +23,20 @@ export default function GameLoop() {
   const gameModeDeckStock = JSON.parse(
     sessionStorage.getItem("gameModeDeckStock")
   );
+
+  const authority = window.api.selectFromDatabase({
+    table: "university_authorities",
+    selectedColumns: null,
+    condition: [
+      {
+        column: "id",
+        value: JSON.parse(sessionStorage.getItem("gameModeData"))[fightId]
+          .authorityId,
+        comparisonFunction: "equalTest",
+      },
+    ],
+  })[0];
+
   const [cards, setCards] = useState(
     window.api
       .selectFromDatabase({
@@ -110,19 +124,6 @@ export default function GameLoop() {
     setHp(hp - card.damage);
     setMotivation(motivation - card.cost);
   };
-
-  const authority = window.api.selectFromDatabase({
-    table: "university_authorities",
-    selectedColumns: null,
-    condition: [
-      {
-        column: "id",
-        value: JSON.parse(sessionStorage.getItem("gameModeData"))[fightId]
-          .authoritiesId,
-        comparisonFunction: "equalTest",
-      },
-    ],
-  })[0];
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">

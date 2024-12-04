@@ -17,57 +17,49 @@ export const getAuthoritieLabel = (value) => {
   }
 };
 
-/* Return format
-  [
-    {
-      instancesId: number
-      cards: [idCard] (array of card ids -> determines which cards are usable against this instance)
-    }
-  ]
-*/
 export const getAuthorities = (gameModeData) => {
-  // Collect the different instances to face (base on the diplomas | the first instance is the responsible_autoritity of the diploma, after follow the higher instances in the hierarchy)
   const authorities = [];
-  let currentAuthority = window.api.selectFromDatabase({
+
+  // Get the responsible authority id of the diploma
+  const responsible_authorityId = window.api.selectFromDatabase({
     table: "university_diplomas",
     selectedColumns: ["responsible_authority"],
     condition: [{ column: "id", value: gameModeData.diploma }],
   })[0].responsible_authority;
 
-  authorities.push(currentAuthority);
+  // Get the responsible authority and the 5 higher authorities
+  let authority = window.api.selectFromDatabase({
+    table: "university_authorities",
+    selectedColumns: ["id", "higher_authority", "cardsToGive"],
+    condition: [{ column: "id", value: responsible_authorityId }],
+  })[0];
+
+  authority.nbCardsGiven = 0;
+  authority.defeaded = false;
+  authority.authorityId = authority.id;
+  delete authority.id;
+
+  authorities.push(authority);
 
   for (let i = 0; i < 5; i++) {
-    currentAuthority = window.api.selectFromDatabase({
+    authority = window.api.selectFromDatabase({
       table: "university_authorities",
-      selectedColumns: ["higher_authority"],
-      condition: [{ column: "id", value: currentAuthority }],
-    })[0].higher_authority;
-    authorities.push(currentAuthority);
+      selectedColumns: ["id", "higher_authority", "cardsToGive"],
+      condition: [{ column: "id", value: authority.higher_authority }],
+    })[0];
+    authority.nbCardsGiven = 0;
+    authority.defeaded = false;
+    authority.authorityId = authority.id;
+    delete authority.id;
+    authorities.push(authority);
   }
 
-  console.log(authorities);
+  // Remove the higher_authority key from all the authorities
+  authorities.forEach((authority) => {
+    delete authority.higher_authority;
+  });
 
-  // For now, only the easy mode is implemented | The other modes will maybe cause the game crash (need to be implemented)
-  return [
-    {
-      authoritiesId: authorities[0],
-      cardsToGive: [1, 2, 3, 4, 5, 6],
-      nbCardsGiven: 0,
-      defeaded: false,
-    },
-    {
-      authoritiesId: authorities[1],
-      cardsToGive: [7, 8, 9, 10, 11, 12],
-      nbCardsGiven: 0,
-      defeaded: false,
-    },
-    {
-      authoritiesId: authorities[2],
-      cardsToGive: [13, 14, 15, 16, 17, 18],
-      nbCardsGiven: 0,
-      defeaded: false,
-    },
-  ];
+  return authorities;
 };
 
 export const getDifficultyFromCustomCriteria = (criteria) => {

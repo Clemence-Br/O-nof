@@ -156,9 +156,137 @@ const database = {
     {
       id: 19,
       name: "TWENTY",
-      damage: 75,
-      cost: 65,
+      damage: 25,
+      cost: 0,
       cooldown: 1,
+      description: "I am a card",
+    },
+    {
+      id: 20,
+      name: "TWENTY-ONE",
+      damage: 50,
+      cost: 30,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 21,
+      name: "TWENTY-TWO",
+      damage: 40,
+      cost: 40,
+      cooldown: 1,
+      description: "I am a card",
+    },
+    {
+      id: 22,
+      name: "TWENTY-THREE",
+      damage: 10,
+      cost: 50,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 23,
+      name: "TWENTY-FOUR",
+      damage: 15,
+      cost: 20,
+      cooldown: 1,
+      description: "I am a card",
+    },
+    {
+      id: 24,
+      name: "TWENTY-FIVE",
+      damage: 100,
+      cost: 100,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 25,
+      name: "TWENTY-SIX",
+      damage: 35,
+      cost: 25,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 26,
+      name: "TWENTY-SEVEN",
+      damage: 50,
+      cost: 80,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 27,
+      name: "TWENTY-EIGHT",
+      damage: 0,
+      cost: 5,
+      cooldown: 0,
+      description: "I am a card",
+    },
+    {
+      id: 28,
+      name: "TWENTY-NINE",
+      damage: 100,
+      cost: 0,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 29,
+      name: "THIRTY",
+      damage: 50,
+      cost: 60,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 30,
+      name: "THIRTY-ONE",
+      damage: 50,
+      cost: 10,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 31,
+      name: "THIRTY-TWO",
+      damage: 50,
+      cost: 70,
+      cooldown: 0,
+      description: "I am a card",
+    },
+    {
+      id: 32,
+      name: "THIRTY-THREE",
+      damage: 50,
+      cost: 50,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 33,
+      name: "THIRTY-FOUR",
+      damage: 20,
+      cost: 0,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 34,
+      name: "THIRTY-FIVE",
+      damage: 30,
+      cost: 30,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
+      id: 35,
+      name: "THIRTY-SIX",
+      damage: 10,
+      cost: 0,
+      cooldown: 0,
       description: "I am a card",
     },
   ],
@@ -172,6 +300,7 @@ const database = {
       description:
         "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
     },
     {
       id: crypto.randomUUID(),
@@ -181,6 +310,7 @@ const database = {
       description:
         "Le département Mathématiques de l'UFR Mathématiques et Informatique de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines des mathématiques. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
     },
 
     // Establishment authorities
@@ -192,6 +322,7 @@ const database = {
       description:
         "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
     },
     {
       id: crypto.randomUUID(),
@@ -201,6 +332,7 @@ const database = {
       description:
         "L'UFR Mathématiques et Informatique de Paris Cité est une composante de l'Université de Paris Cité, située à Paris et en Île-de-France. Elle propose une variété de formations dans les domaines des mathématiques et de l'informatique, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
     },
 
     // University authorities
@@ -212,6 +344,7 @@ const database = {
       description:
         "L'Université de Strasbourg est un établissement d'enseignement supérieur situé à Strasbourg, en Alsace. Elle propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
     },
     {
       id: crypto.randomUUID(),
@@ -221,6 +354,7 @@ const database = {
       description:
         "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
     },
 
     // Rectorate authorities
@@ -232,6 +366,7 @@ const database = {
       description:
         "Le rectorat de l'Académie de Strasbourg est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Strasbourg, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [18, 19, 20, 21, 22, 23],
     },
     {
       id: crypto.randomUUID(),
@@ -241,6 +376,7 @@ const database = {
       description:
         "Le rectorat de l'Académie de Paris est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Paris, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [18, 19, 20, 21, 22, 23],
     },
 
     // HCERES authority | Only one because its a notional entity
@@ -252,6 +388,7 @@ const database = {
       description:
         "Le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) est un organisme indépendant chargé d'évaluer la qualité de la recherche et de l'enseignement supérieur en France. Il évalue les établissements d'enseignement supérieur, les laboratoires de recherche, les écoles doctorales, les formations, et bien d'autres. L'HCERES est reconnu pour son expertise et sa rigueur, garantissant ainsi la qualité de l'enseignement et de la recherche en France.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [24, 25, 26, 27, 28, 29],
     },
 
     // DGESIP authority | Only one because its a notional entity
@@ -262,6 +399,7 @@ const database = {
       image: "logo_dgesip.jpg", // link to image
       description:
         "La Direction générale de l'enseignement supérieur et de l'insertion professionnelle (DGESIP) est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Elle est chargée de mettre en œuvre la politique de l'enseignement supérieur et de la recherche, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. La DGESIP est reconnue pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
+      cardsToGive: [30, 31, 32, 33, 34, 35],
     },
   ],
   university_diplomas: [
