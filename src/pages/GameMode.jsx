@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useState } from "react";
-import { getInstancesAndCards } from "../utils/utils.js";
+import { getAuthorities } from "../utils/utils.js";
 import BackButton from "../components/BackButton.jsx";
 import DropDownList from "../components/DropDownList.jsx";
 import RadioButton from "../components/RadioButton.jsx";
@@ -10,12 +10,16 @@ import useDocumentTitle from "../hooks/useDocumentTitle";
 export default function ModeSelection() {
   useDocumentTitle("GameMode");
 
-  // Eléments provisoires pour les DropDownList
-  const degreeDropDownList = [
-    { value: "licence", label: "Licence" },
-    { value: "master", label: "Master" },
-    { value: "doctorat", label: "Doctorat" },
-  ];
+  const diplomas = window.api.selectFromDatabase({
+    table: "university_diplomas",
+    selectedColumns: ["id", "name"],
+    condition: null,
+  });
+
+  const diplomasDropDownList = diplomas.map((diploma) => ({
+    value: diploma.id,
+    label: diploma.name,
+  }));
 
   // The value represents the currently radio button checked
   const [selectedDifficulty, setSelectedDifficulty] = useState(
@@ -23,13 +27,9 @@ export default function ModeSelection() {
       "Facile"
   );
 
-  const [selectedDegree, setSelectedDegree] = useState(
-    JSON.parse(sessionStorage.getItem("gameModeCriteria"))?.degree ||
-      degreeDropDownList[0].value
-  );
-
-  const [selectedSpecialty, setSelectedSpecialty] = useState(
-    JSON.parse(sessionStorage.getItem("gameModeCriteria"))?.specialty || ""
+  const [selectedDiploma, setSelectedDiploma] = useState(
+    JSON.parse(sessionStorage.getItem("gameModeCriteria"))?.diploma ||
+      diplomasDropDownList[0].value
   );
 
   const handleDifficultyChange = (event) => {
@@ -41,22 +41,9 @@ export default function ModeSelection() {
       <BackButton destination="/main_window" />
       <div className="font-bold text-white mb-1">Diplôme</div>
       <DropDownList
-        list={degreeDropDownList}
-        value={selectedDegree}
-        onChange={setSelectedDegree}
-      />
-      <div className="font-bold text-white mb-1 mt-6">Spécialité</div>
-      {/* <DropDownList
-        list={degreeDropDownList}
-        value={selectedSpecialty}
-        onChange={setSelectedSpecialty}
-      /> */}
-      <input
-        type="text"
-        placeholder="Saissisez votre spécialité..."
-        value={selectedSpecialty}
-        onChange={(e) => setSelectedSpecialty(e.target.value)}
-        className="bg-gray-700 text-white p-2 rounded"
+        list={diplomasDropDownList}
+        value={selectedDiploma}
+        onChange={setSelectedDiploma}
       />
       <div className="flex flex-col justify-center items-center font-bold text-white mt-6">
         Difficultés
@@ -121,10 +108,8 @@ export default function ModeSelection() {
             sessionStorage.setItem(
               "gameModeData",
               JSON.stringify(
-                getInstancesAndCards({
-                  degree: selectedDegree,
-                  specialty: selectedSpecialty,
-                  difficulty: selectedDifficulty,
+                getAuthorities({
+                  diploma: selectedDiploma,
                 })
               )
             );

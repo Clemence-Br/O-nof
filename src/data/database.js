@@ -163,31 +163,191 @@ const database = {
     },
   ],
   university_authorities: [
+    // Teaching staff authorities
+    {
+      id: crypto.randomUUID(),
+      name: "Département Informatique",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Mathématiques",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_ufr_math_info_paris_cite.jpg", // link to image
+      description:
+        "Le département Mathématiques de l'UFR Mathématiques et Informatique de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines des mathématiques. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+    },
+
+    // Establishment authorities
+    {
+      id: crypto.randomUUID(),
+      name: "IUT Robert Schuman",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR Mathématiques et Informatique de Paris Cité",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_ufr_math_info_paris_cite.jpg", // link to image
+      description:
+        "L'UFR Mathématiques et Informatique de Paris Cité est une composante de l'Université de Paris Cité, située à Paris et en Île-de-France. Elle propose une variété de formations dans les domaines des mathématiques et de l'informatique, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+    },
+
+    // University authorities
     {
       id: crypto.randomUUID(),
       name: "Université de Strasbourg",
-      type: "university", // type of university (establishment, university, rectorate, HCERES, DGESIP)
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_unistra.jpg", // link to image
       description:
         "L'Université de Strasbourg est un établissement d'enseignement supérieur situé à Strasbourg, en Alsace. Elle propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
     },
     {
       id: crypto.randomUUID(),
       name: "Université de Paris Cité",
-      type: "university", // type of university (establishment, university, rectorate, HCERES, DGESIP)
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_paris_cite.jpg", // link to image
       description:
         "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+    },
+
+    // Rectorate authorities
+    {
+      id: crypto.randomUUID(),
+      name: "Académie de Strasbourg",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_rectorat_strasbourg.jpg", // link to image
+      description:
+        "Le rectorat de l'Académie de Strasbourg est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Strasbourg, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
     },
     {
       id: crypto.randomUUID(),
-      name: "IUT Robert Schuman",
-      type: "establishment", // type of university (establishment, university, rectorate, HCERES, DGESIP)
-      // link to image
+      name: "Académie de Paris",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_rectorat_paris.jpg", // link to image
       description:
-        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+        "Le rectorat de l'Académie de Paris est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Paris, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+    },
+
+    // HCERES authority | Only one because its a notional entity
+    {
+      id: crypto.randomUUID(),
+      name: "HCERES",
+      type: "HCERES", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_hceres.jpg", // link to image
+      description:
+        "Le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) est un organisme indépendant chargé d'évaluer la qualité de la recherche et de l'enseignement supérieur en France. Il évalue les établissements d'enseignement supérieur, les laboratoires de recherche, les écoles doctorales, les formations, et bien d'autres. L'HCERES est reconnu pour son expertise et sa rigueur, garantissant ainsi la qualité de l'enseignement et de la recherche en France.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+    },
+
+    // DGESIP authority | Only one because its a notional entity
+    {
+      id: crypto.randomUUID(),
+      name: "DGESIP",
+      type: "DGESIP", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_dgesip.jpg", // link to image
+      description:
+        "La Direction générale de l'enseignement supérieur et de l'insertion professionnelle (DGESIP) est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Elle est chargée de mettre en œuvre la politique de l'enseignement supérieur et de la recherche, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. La DGESIP est reconnue pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
     },
   ],
+  university_diplomas: [
+    {
+      id: crypto.randomUUID(),
+      name: "BUT Informatique",
+      description:
+        "Le BUT Informatique est un diplôme universitaire de technologie qui forme des techniciens supérieurs en informatique. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la programmation, des réseaux, de la sécurité informatique, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence Mathématiques",
+      description:
+        "La Licence Mathématiques est un diplôme universitaire qui forme des mathématiciens capables de modéliser et de résoudre des problèmes mathématiques. Il permet d'acquérir des compétences théoriques et pratiques dans les domaines de l'algèbre, de l'analyse, de la géométrie, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+    },
+    // {
+    //   id: crypto.randomUUID(),
+    //   name: "Physique",
+    //   description:
+    //     "La physique est une discipline scientifique qui étudie les propriétés et les interactions de la matière et de l'énergie. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de modéliser les phénomènes naturels. La physique est présente dans de nombreux domaines tels que l'astronomie, la médecine, l'ingénierie, et bien d'autres.",
+    // },
+    // {
+    //   id: crypto.randomUUID(),
+    //   name: "Chimie",
+    //   description:
+    //     "La chimie est une discipline scientifique qui étudie la composition, les propriétés, et les transformations de la matière. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de manipuler les substances chimiques. La chimie est présente dans de nombreux domaines tels que la pharmacie, l'industrie, l'environnement, et bien d'autres.",
+    // },
+    // {
+    //   id: crypto.randomUUID(),
+    //   name: "Biologie",
+    //   description:
+    //     "La biologie est une discipline scientifique qui étudie les êtres vivants et leurs interactions avec leur environnement. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de modéliser les processus biologiques. La biologie est présente dans de nombreux domaines tels que la médecine, l'agriculture, l'écologie, et bien d'autres.",
+    // },
+    // {
+    //   id: crypto.randomUUID(),
+    //   name: "Économie",
+    //   description:
+    //     "L'économie est une discipline scientifique qui étudie la production, la distribution, et la consommation des biens et des services. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de modéliser les comportements économiques. L'économie est présente dans de nombreux domaines tels que la finance, la gestion, les politiques publiques, et bien d'autres.",
+    // },
+    // {
+    //   id: crypto.randomUUID(),
+    //   name: "Droit",
+    //   description:
+    //     "Le droit est une discipline scientifique qui étudie les règles et les principes régissant les relations entre les individus et les institutions. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et d'appliquer les normes juridiques. Le droit est présent dans de nombreux domaines tels que la justice, les affaires, les droits de l'homme, et bien d'autres.",
+    // },
+  ],
 };
+
+const higherAuthorities = {
+  "Département Informatique": "IUT Robert Schuman",
+  "Département Mathématiques":
+    "UFR Mathématiques et Informatique de Paris Cité",
+  "IUT Robert Schuman": "Université de Strasbourg",
+  "UFR Mathématiques et Informatique de Paris Cité": "Université de Paris Cité",
+  "Université de Strasbourg": "Académie de Strasbourg",
+  "Université de Paris Cité": "Académie de Paris",
+  "Académie de Strasbourg": "HCERES",
+  "Académie de Paris": "HCERES",
+  HCERES: "DGESIP",
+};
+
+const responsibleAuthorities = {
+  "BUT Informatique": "Département Informatique",
+  "Licence Mathématiques": "Département Mathématiques",
+};
+
+// Set the higher_instance property of each authority
+database.university_authorities.forEach((authority) => {
+  const higherAuthoriryName = higherAuthorities[authority.name];
+  if (higherAuthoriryName) {
+    authority.higher_authority = database.university_authorities.find(
+      (a) => a.name === higherAuthoriryName
+    )?.id;
+  }
+});
+
+// Set the responsible_authoritie property of each speciality
+database.university_diplomas.forEach((diploma) => {
+  const responsibleAuthorityName = responsibleAuthorities[diploma.name];
+  if (responsibleAuthorityName) {
+    diploma.responsible_authority = database.university_authorities.find(
+      (a) => a.name === responsibleAuthorityName
+    )?.id;
+  }
+});
 
 export default database;

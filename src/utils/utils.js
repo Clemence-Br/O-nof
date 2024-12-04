@@ -1,5 +1,7 @@
 export const getAuthoritieLabel = (value) => {
   switch (value) {
+    case "teaching_staff":
+      return "Equipe pédagogique";
     case "establishment":
       return "Établissement";
     case "university":
@@ -23,115 +25,49 @@ export const getAuthoritieLabel = (value) => {
     }
   ]
 */
-export const getInstancesAndCards = (gameModeData) => {
-  // Develop the algorithm to determine which instances to face and with which cards | For now, just return with example values
+export const getAuthorities = (gameModeData) => {
+  // Collect the different instances to face (base on the diplomas | the first instance is the responsible_autoritity of the diploma, after follow the higher instances in the hierarchy)
+  const authorities = [];
+  let currentAuthority = window.api.selectFromDatabase({
+    table: "university_diplomas",
+    selectedColumns: ["responsible_authority"],
+    condition: [{ column: "id", value: gameModeData.diploma }],
+  })[0].responsible_authority;
 
-  // Get authorities id from the database
-  const authorities = window.api.selectFromDatabase({
-    table: "university_authorities",
-    selectedColumns: ["id"],
-    condition: null,
-  });
+  authorities.push(currentAuthority);
+
+  for (let i = 0; i < 5; i++) {
+    currentAuthority = window.api.selectFromDatabase({
+      table: "university_authorities",
+      selectedColumns: ["higher_authority"],
+      condition: [{ column: "id", value: currentAuthority }],
+    })[0].higher_authority;
+    authorities.push(currentAuthority);
+  }
+
+  console.log(authorities);
 
   // For now, only the easy mode is implemented | The other modes will maybe cause the game crash (need to be implemented)
-  switch (gameModeData.difficulty) {
-    case "Facile":
-      return [
-        {
-          authoritiesId: authorities[0].id,
-          cardsToGive: [1, 2, 3, 4, 5, 6],
-          nbCardsGiven: 0,
-          defeaded: false,
-        },
-        {
-          authoritiesId: authorities[1].id,
-          cardsToGive: [7, 8, 9, 10, 11, 12],
-          nbCardsGiven: 0,
-          defeaded: false,
-        },
-        {
-          authoritiesId: authorities[2].id,
-          cardsToGive: [13, 14, 15, 16, 17, 18],
-          nbCardsGiven: 0,
-          defeaded: false,
-        },
-      ];
-    case "Moyen":
-      return [
-        {
-          authoritiesId: authorities[0].id,
-          cards: [1, 2, 3],
-        },
-        {
-          authoritiesId: authorities[1].id,
-          cards: [4, 5, 6],
-        },
-        {
-          authoritiesId: authorities[2].id,
-          cards: [7, 8, 9],
-        },
-      ];
-    case "Difficile":
-      return [
-        {
-          authoritiesId: authorities[0].id,
-          cards: [1, 2, 3],
-        },
-        {
-          authoritiesId: authorities[1].id,
-          cards: [4, 5, 6],
-        },
-        {
-          authoritiesId: authorities[2].id,
-          cards: [7, 8, 9],
-        },
-      ];
-    case "Extreme":
-      return [
-        {
-          authoritiesId: authorities[0].id,
-          cards: [1, 2, 3],
-        },
-        {
-          authoritiesId: authorities[1].id,
-          cards: [4, 5, 6],
-        },
-        {
-          authoritiesId: authorities[2].id,
-          cards: [7, 8, 9],
-        },
-      ];
-    case "Impossible":
-      return [
-        {
-          authoritiesId: authorities[0].id,
-          cards: [1, 2, 3],
-        },
-        {
-          authoritiesId: authorities[1].id,
-          cards: [4, 5, 6],
-        },
-        {
-          authoritiesId: authorities[2].id,
-          cards: [7, 8, 9],
-        },
-      ];
-    default:
-      return [
-        {
-          authoritiesId: authorities[0].id,
-          cards: [1, 2, 3],
-        },
-        {
-          authoritiesId: authorities[1].id,
-          cards: [4, 5, 6],
-        },
-        {
-          authoritiesId: authorities[2].id,
-          cards: [7, 8, 9],
-        },
-      ];
-  }
+  return [
+    {
+      authoritiesId: authorities[0],
+      cardsToGive: [1, 2, 3, 4, 5, 6],
+      nbCardsGiven: 0,
+      defeaded: false,
+    },
+    {
+      authoritiesId: authorities[1],
+      cardsToGive: [7, 8, 9, 10, 11, 12],
+      nbCardsGiven: 0,
+      defeaded: false,
+    },
+    {
+      authoritiesId: authorities[2],
+      cardsToGive: [13, 14, 15, 16, 17, 18],
+      nbCardsGiven: 0,
+      defeaded: false,
+    },
+  ];
 };
 
 export const getDifficultyFromCustomCriteria = (criteria) => {
