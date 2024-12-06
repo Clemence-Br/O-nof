@@ -30,7 +30,12 @@ export const getAuthorities = (gameModeData) => {
   // Get the responsible authority and the 5 higher authorities
   let authority = window.api.selectFromDatabase({
     table: "university_authorities",
-    selectedColumns: ["id", "higher_authority", "cardsToGive"],
+    selectedColumns: [
+      "id",
+      "higher_authority",
+      "cardsToGiveVictory",
+      "cardsToGiveDefeat",
+    ],
     condition: [{ column: "id", value: responsible_authorityId }],
   })[0];
 
@@ -44,7 +49,12 @@ export const getAuthorities = (gameModeData) => {
   for (let i = 0; i < 5; i++) {
     authority = window.api.selectFromDatabase({
       table: "university_authorities",
-      selectedColumns: ["id", "higher_authority", "cardsToGive"],
+      selectedColumns: [
+        "id",
+        "higher_authority",
+        "cardsToGiveVictory",
+        "cardsToGiveDefeat",
+      ],
       condition: [{ column: "id", value: authority.higher_authority }],
     })[0];
     authority.nbCardsGiven = 0;
@@ -58,6 +68,8 @@ export const getAuthorities = (gameModeData) => {
   authorities.forEach((authority) => {
     delete authority.higher_authority;
   });
+
+  console.log(authorities);
 
   return authorities;
 };

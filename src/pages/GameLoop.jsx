@@ -60,16 +60,26 @@ export default function GameLoop() {
     }, {})
   );
 
-  const giveGard = () => {
+  const giveGard = (mode) => {
+    const cardsToGive =
+      mode === "victory"
+        ? gameModeData[fightId].cardsToGiveVictory
+        : gameModeData[fightId].cardsToGiveDefeat;
     const indexCardToGive =
-      gameModeData[fightId].cardsToGive[
-        Math.floor(Math.random() * (6 - gameModeData[fightId].nbCardsGiven))
-      ];
-    gameModeData[fightId].cardsToGive = gameModeData[
-      fightId
-    ].cardsToGive.filter((card) => card !== indexCardToGive);
+      cardsToGive[Math.floor(Math.random() * cardsToGive.length)];
+    if (mode === "victory") {
+      gameModeData[fightId].cardsToGiveVictory = cardsToGive.filter(
+        (card) => card !== indexCardToGive
+      );
+    } else {
+      gameModeData[fightId].cardsToGiveDefeat = cardsToGive.filter(
+        (card) => card !== indexCardToGive
+      );
+    }
+    console.log(gameModeData[fightId].cardsToGiveVictory);
+    console.log(gameModeData[fightId].cardsToGiveDefeat);
     gameModeData[fightId].nbCardsGiven += 1;
-    sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData)); // Save the new nbCardsGiven
+    sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
     gameModeDeckStock.deck.length < 9
       ? gameModeDeckStock.deck.push(indexCardToGive)
@@ -77,19 +87,19 @@ export default function GameLoop() {
     sessionStorage.setItem(
       "gameModeDeckStock",
       JSON.stringify(gameModeDeckStock)
-    ); // Save the new deck or stock
+    );
   };
 
   // Cath the victory or defeat
   useEffect(() => {
     if (hp <= 0 && motivation > 0) {
       gameModeData[fightId].defeaded = true;
-      gameModeData[fightId].nbCardsGiven != 3 && giveGard(); // Give a card only if the authority did not give these 3 cards
+      gameModeData[fightId].nbCardsGiven != 3 && giveGard("victory"); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
       navigate(`/game_loop/${parseInt(fightId)}/victory`);
     } else if (motivation <= 0) {
-      gameModeData[fightId].nbCardsGiven != 3 && giveGard(); // Give a card only if the authority did not give these 3 cards
+      gameModeData[fightId].nbCardsGiven != 3 && giveGard("defeat"); // Give a card only if the authority did not give these 3 cards
       navigate(`/game_loop/${parseInt(fightId)}/defeat`);
     }
   }, [hp, motivation]);
