@@ -489,3 +489,50 @@ database.university_diplomas.forEach((diploma) => {
 });
 
 export default database;
+
+/*
+Nom de l'université (un truc générique qui fait référence)
+  La composante décrit l'origine de l'univers
+    La spécialité de la composante -> le personnage qu'on connaît à propos
+
+BUT pour devenir Aurore : Il faut d'abord avoir validé la BUSE et avoir reçu la mention excellente à l'ASPIC et un casier judiciaire vierge
+BTS dresseur Pokemon : 
+Master d'astrologie : 
+Master en bullshit quantique : 
+
+
+unistra :
+  iutrs : 
+    departement informatique -> z : 
+
+  ufr :
+    departement mathématique -> Olivier Guichard 
+  
+  Faculté de théologie catholique :
+
+
+  ibmc : 
+
+
+artois : 
+  langue
+  art
+  lettre
+  histoire
+
+toulouse : 
+  cinéma, ensav
+  institut de formation des musiciens intervenants
+
+rennes : 
+  philosophie
+  droit
+  pharmacie
+
+bordeux : 
+  Chimie
+  Physique
+  maieutique
+  sport
+  biologie
+*/
