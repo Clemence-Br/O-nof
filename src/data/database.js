@@ -4,6 +4,7 @@ const database = {
     {
       id: 0,
       name: "ONE",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 10,
       cost: 15,
       cooldown: 0,
@@ -12,6 +13,7 @@ const database = {
     {
       id: 1,
       name: "TWO",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 10,
       cost: 15,
       cooldown: 1,
@@ -20,6 +22,7 @@ const database = {
     {
       id: 2,
       name: "THREE",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 40,
       cost: 15,
       cooldown: 1,
@@ -28,6 +31,7 @@ const database = {
     {
       id: 3,
       name: "FOUR",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 20,
       cost: 60,
       cooldown: 4,
@@ -36,6 +40,7 @@ const database = {
     {
       id: 4,
       name: "FIVE",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 0,
       cooldown: 0,
@@ -44,6 +49,7 @@ const database = {
     {
       id: 5,
       name: "SIX",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 0,
       cooldown: 4,
@@ -52,6 +58,7 @@ const database = {
     {
       id: 6,
       name: "SEVEN",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 0,
       cooldown: 0,
@@ -60,6 +67,7 @@ const database = {
     {
       id: 7,
       name: "EIGHT",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 40,
       cooldown: 1,
@@ -68,6 +76,7 @@ const database = {
     {
       id: 8,
       name: "NINE",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 30,
       cooldown: 4,
@@ -76,6 +85,7 @@ const database = {
     {
       id: 9,
       name: "TEN",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 40,
       cooldown: 1,
@@ -84,6 +94,7 @@ const database = {
     {
       id: 10,
       name: "ELEVEN",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 30,
       cost: 20,
       cooldown: 2,
@@ -92,6 +103,7 @@ const database = {
     {
       id: 11,
       name: "TWELVE",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 35,
       cost: 25,
       cooldown: 3,
@@ -100,6 +112,7 @@ const database = {
     {
       id: 12,
       name: "THIRTEEN",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 40,
       cost: 30,
       cooldown: 1,
@@ -108,6 +121,7 @@ const database = {
     {
       id: 13,
       name: "FOURTEEN",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 45,
       cost: 35,
       cooldown: 2,
@@ -116,6 +130,7 @@ const database = {
     {
       id: 14,
       name: "FIFTEEN",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 40,
       cooldown: 1,
@@ -124,6 +139,7 @@ const database = {
     {
       id: 15,
       name: "SIXTEEN",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 55,
       cost: 45,
       cooldown: 2,
@@ -132,6 +148,7 @@ const database = {
     {
       id: 16,
       name: "SEVENTEEN",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 60,
       cost: 70,
       cooldown: 0,
@@ -140,6 +157,7 @@ const database = {
     {
       id: 17,
       name: "EIGHTEEN",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 65,
       cost: 55,
       cooldown: 1,
@@ -148,6 +166,7 @@ const database = {
     {
       id: 18,
       name: "NINETEEN",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 70,
       cost: 60,
       cooldown: 2,
@@ -156,6 +175,7 @@ const database = {
     {
       id: 19,
       name: "TWENTY",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 0,
       cooldown: 1,
@@ -164,6 +184,7 @@ const database = {
     {
       id: 20,
       name: "TWENTY-ONE",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 30,
       cooldown: 2,
@@ -172,6 +193,7 @@ const database = {
     {
       id: 21,
       name: "TWENTY-TWO",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 40,
       cost: 40,
       cooldown: 1,
@@ -180,6 +202,7 @@ const database = {
     {
       id: 22,
       name: "TWENTY-THREE",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 10,
       cost: 50,
       cooldown: 2,
@@ -188,6 +211,7 @@ const database = {
     {
       id: 23,
       name: "TWENTY-FOUR",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 15,
       cost: 20,
       cooldown: 1,
@@ -196,6 +220,7 @@ const database = {
     {
       id: 24,
       name: "TWENTY-FIVE",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 100,
       cost: 100,
       cooldown: 2,
@@ -204,6 +229,7 @@ const database = {
     {
       id: 25,
       name: "TWENTY-SIX",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 35,
       cost: 25,
       cooldown: 2,
@@ -212,6 +238,7 @@ const database = {
     {
       id: 26,
       name: "TWENTY-SEVEN",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 80,
       cooldown: 2,
@@ -220,6 +247,7 @@ const database = {
     {
       id: 27,
       name: "TWENTY-EIGHT",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 0,
       cost: 5,
       cooldown: 0,
@@ -228,6 +256,7 @@ const database = {
     {
       id: 28,
       name: "TWENTY-NINE",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 100,
       cost: 0,
       cooldown: 2,
@@ -236,6 +265,7 @@ const database = {
     {
       id: 29,
       name: "THIRTY",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 60,
       cooldown: 2,
@@ -244,6 +274,7 @@ const database = {
     {
       id: 30,
       name: "THIRTY-ONE",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 10,
       cooldown: 2,
@@ -252,6 +283,7 @@ const database = {
     {
       id: 31,
       name: "THIRTY-TWO",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 70,
       cooldown: 0,
@@ -260,6 +292,7 @@ const database = {
     {
       id: 32,
       name: "THIRTY-THREE",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 50,
       cooldown: 2,
@@ -268,6 +301,7 @@ const database = {
     {
       id: 33,
       name: "THIRTY-FOUR",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 20,
       cost: 0,
       cooldown: 2,
@@ -276,6 +310,7 @@ const database = {
     {
       id: 34,
       name: "THIRTY-FIVE",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 30,
       cost: 30,
       cooldown: 2,
@@ -284,6 +319,7 @@ const database = {
     {
       id: 35,
       name: "THIRTY-SIX",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 10,
       cost: 0,
       cooldown: 0,
@@ -292,6 +328,7 @@ const database = {
     {
       id: 36,
       name: "THIRTY-SEVEN",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 15,
       cost: 5,
       cooldown: 1,
@@ -308,6 +345,13 @@ const database = {
       description:
         "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
@@ -319,6 +363,13 @@ const database = {
       description:
         "Le département Mathématiques de l'UFR Mathématiques et Informatique de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines des mathématiques. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 0,
+        teacher: 1,
+        structure: 2,
+        employment_pool: 2,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
@@ -332,6 +383,13 @@ const database = {
       description:
         "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 1,
+        structure: 0.5,
+        employment_pool: 2,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [7, 8, 9],
       cardsToGiveDefeat: [10, 11, 12],
     },
@@ -343,6 +401,13 @@ const database = {
       description:
         "L'UFR Mathématiques et Informatique de Paris Cité est une composante de l'Université de Paris Cité, située à Paris et en Île-de-France. Elle propose une variété de formations dans les domaines des mathématiques et de l'informatique, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 2,
+        teacher: 1,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [7, 8, 9],
       cardsToGiveDefeat: [10, 11, 12],
     },
@@ -356,6 +421,13 @@ const database = {
       description:
         "L'Université de Strasbourg est un établissement d'enseignement supérieur situé à Strasbourg, en Alsace. Elle propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 2,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
     },
@@ -367,6 +439,13 @@ const database = {
       description:
         "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 0,
+        student: 2,
+        teacher: 1,
+        structure: 2,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
     },
@@ -380,6 +459,13 @@ const database = {
       description:
         "Le rectorat de l'Académie de Strasbourg est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Strasbourg, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 0.5,
+        teacher: 1,
+        structure: 2,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
       cardsToGiveDefeat: [22, 23, 24],
     },
@@ -391,6 +477,13 @@ const database = {
       description:
         "Le rectorat de l'Académie de Paris est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Paris, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
       cardsToGiveDefeat: [22, 23, 24],
     },
@@ -404,6 +497,13 @@ const database = {
       description:
         "Le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) est un organisme indépendant chargé d'évaluer la qualité de la recherche et de l'enseignement supérieur en France. Il évalue les établissements d'enseignement supérieur, les laboratoires de recherche, les écoles doctorales, les formations, et bien d'autres. L'HCERES est reconnu pour son expertise et sa rigueur, garantissant ainsi la qualité de l'enseignement et de la recherche en France.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 2,
+        teacher: 1,
+        structure: 1,
+        employment_pool: 2,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [25, 26, 27],
       cardsToGiveDefeat: [28, 29, 30],
     },
@@ -416,6 +516,13 @@ const database = {
       image: "logo_dgesip.jpg", // link to image
       description:
         "La Direction générale de l'enseignement supérieur et de l'insertion professionnelle (DGESIP) est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Elle est chargée de mettre en œuvre la politique de l'enseignement supérieur et de la recherche, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. La DGESIP est reconnue pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 1,
+        structure: 0.5,
+        employment_pool: 2,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [31, 32, 33],
       cardsToGiveDefeat: [34, 35, 36],
     },

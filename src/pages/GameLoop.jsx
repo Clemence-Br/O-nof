@@ -37,6 +37,8 @@ export default function GameLoop() {
     ],
   })[0];
 
+  console.log(authority);
+
   const [cards, setCards] = useState(
     window.api
       .selectFromDatabase({
@@ -130,8 +132,32 @@ export default function GameLoop() {
       }, {})
     );
 
+    console.log(card);
+
     // Decrease the hp and motivation
-    setHp(hp - card.damage);
+    const damage_coefficient = (() => {
+      switch (card.type) {
+        case "money":
+          console.log(authority.damage_coefficient_table.money);
+          return authority.damage_coefficient_table.money;
+        case "student":
+          console.log(authority.damage_coefficient_table.student);
+          return authority.damage_coefficient_table.student;
+        case "teacher":
+          console.log(authority.damage_coefficient_table.teacher);
+          return authority.damage_coefficient_table.teacher;
+        case "structure":
+          console.log(authority.damage_coefficient_table.structure);
+          return authority.damage_coefficient_table.structure;
+        case "employment_pool":
+          console.log(authority.damage_coefficient_table.employment_pool);
+          return authority.damage_coefficient_table.employment_pool;
+        default:
+          return 1;
+      }
+    })();
+    console.log(Math.floor(card.damage * damage_coefficient));
+    setHp(hp - Math.floor(card.damage * damage_coefficient));
     setMotivation(motivation - card.cost);
   };
 
