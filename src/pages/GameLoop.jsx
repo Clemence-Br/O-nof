@@ -125,7 +125,7 @@ export default function GameLoop() {
   })[0];
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
+    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <h2 className="text-white">
         {authority.name} - {getAuthoritieLabel(authority.type)}
       </h2>

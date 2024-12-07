@@ -7,12 +7,25 @@ export default function Credit() {
   useDocumentTitle("Crédit");
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
+    <div className="text-white flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <BackButton destination="/main_window" />
-      <div className="font-bold text-white">Clément CHRETIEN</div>
-      <div className="font-bold text-white">Clémence BOUCHER</div>
-      <div className="font-bold text-white">Arno PAUMIER</div>
-      <div className="font-bold text-white">Justine FRIEDRICH</div>
+      <div className="flex flex-col justify-center items-center text-lg italic m-8">
+        <p class="text-2xl not-italic font-bold m-2">Développé par</p>
+        <p>Clément CHRETIEN</p>
+        <p>Clémence BOUCHER</p>
+        <p>Arno PAUMIER</p>
+      </div>
+
+      <div className="flex flex-col justify-center items-center text-lg italic m-8">
+        <p class="text-2xl not-italic font-bold m-2">Technologies</p>
+        <p>Electron</p>
+        <p>React</p>
+        <p>Node</p>
+        <p>Babel</p>
+        <p>PostCSS</p>
+        <p>Webpack</p>
+        <p>Tailwind CSS</p>
+      </div>
     </div>
   );
 }

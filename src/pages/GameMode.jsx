@@ -37,7 +37,7 @@ export default function ModeSelection() {
   };
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
+    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <BackButton destination="/main_window" />
       <div className="font-bold text-white mb-1">Diplôme</div>
       <DropDownList

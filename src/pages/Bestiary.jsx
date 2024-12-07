@@ -71,7 +71,7 @@ export default function Bestiary() {
   const authorities = separateAuthoritiesByTypes(data);
 
   return (
-    <div className="flex flex-col items-center min-h-screen max-h-screen bg-zinc-950">
+    <div className="flex flex-col items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <BackButton destination="/main_window" />
       <SearchBar value={searchText} onChange={setSearchText} />
       <DropDownList

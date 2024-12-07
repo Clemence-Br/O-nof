@@ -114,7 +114,7 @@ export default function Library() {
   };
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
+    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <BackButton destination="/battle_choice" />
       <h2 className="text-white">Ma séléction</h2>
       <CardLibraryPanel cards={deck} onCardClick={handleDeckCardClick} />
