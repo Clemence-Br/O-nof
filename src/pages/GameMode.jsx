@@ -105,13 +105,21 @@ export default function ModeSelection() {
           to="/battle_choice"
           className="cursor-pointer bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-8"
           onClick={() => {
+            const authorities = getAuthorities({
+              diploma: selectedDiploma,
+            });
+
+            const shuffledAuthoritiesId = authorities
+              .map((authority) => authority.authorityId)
+              .sort(() => Math.random() - 0.5);
+
+            console.log(authorities);
+            console.log(shuffledAuthoritiesId);
+
+            sessionStorage.setItem("gameModeData", JSON.stringify(authorities));
             sessionStorage.setItem(
-              "gameModeData",
-              JSON.stringify(
-                getAuthorities({
-                  diploma: selectedDiploma,
-                })
-              )
+              "shuffledAuthoritiesId",
+              JSON.stringify(shuffledAuthoritiesId)
             );
             sessionStorage.setItem(
               "gameModeDeckStock",

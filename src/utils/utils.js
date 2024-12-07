@@ -40,7 +40,7 @@ export const getAuthorities = (gameModeData) => {
   })[0];
 
   authority.nbCardsGiven = 0;
-  authority.defeaded = false;
+  authority.defeaded = "notDefeaded";
   authority.authorityId = authority.id;
   delete authority.id;
 
@@ -58,7 +58,7 @@ export const getAuthorities = (gameModeData) => {
       condition: [{ column: "id", value: authority.higher_authority }],
     })[0];
     authority.nbCardsGiven = 0;
-    authority.defeaded = false;
+    authority.defeaded = "notDefeaded";
     authority.authorityId = authority.id;
     delete authority.id;
     authorities.push(authority);
@@ -69,7 +69,7 @@ export const getAuthorities = (gameModeData) => {
     delete authority.higher_authority;
   });
 
-  console.log(authorities);
+  //console.log(authorities);
 
   return authorities;
 };

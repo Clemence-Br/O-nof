@@ -24,20 +24,20 @@ export default function GameLoop() {
     sessionStorage.getItem("gameModeDeckStock")
   );
 
+  console.log(fightId);
+  console.log(gameModeData);
+
   const authority = window.api.selectFromDatabase({
     table: "university_authorities",
     selectedColumns: null,
     condition: [
       {
         column: "id",
-        value: JSON.parse(sessionStorage.getItem("gameModeData"))[fightId]
-          .authorityId,
+        value: gameModeData[fightId].authorityId,
         comparisonFunction: "equalTest",
       },
     ],
   })[0];
-
-  console.log(authority);
 
   const [cards, setCards] = useState(
     window.api
@@ -78,8 +78,8 @@ export default function GameLoop() {
         (card) => card !== indexCardToGive
       );
     }
-    console.log(gameModeData[fightId].cardsToGiveVictory);
-    console.log(gameModeData[fightId].cardsToGiveDefeat);
+    //console.log(gameModeData[fightId].cardsToGiveVictory);
+    //console.log(gameModeData[fightId].cardsToGiveDefeat);
     gameModeData[fightId].nbCardsGiven += 1;
     sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
@@ -95,7 +95,10 @@ export default function GameLoop() {
   // Cath the victory or defeat
   useEffect(() => {
     if (hp <= 0 && motivation > 0) {
-      gameModeData[fightId].defeaded = true;
+      const previousDefeat =
+        fightId > 0 ? gameModeData[fightId - 1].defeaded : "defeaded";
+      gameModeData[fightId].defeaded =
+        previousDefeat === "defeaded" ? "defeaded" : "waiting_previous";
       gameModeData[fightId].nbCardsGiven != 3 && giveGard("victory"); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
@@ -132,31 +135,25 @@ export default function GameLoop() {
       }, {})
     );
 
-    console.log(card);
+    //console.log(card);
 
     // Decrease the hp and motivation
     const damage_coefficient = (() => {
       switch (card.type) {
         case "money":
-          console.log(authority.damage_coefficient_table.money);
           return authority.damage_coefficient_table.money;
         case "student":
-          console.log(authority.damage_coefficient_table.student);
           return authority.damage_coefficient_table.student;
         case "teacher":
-          console.log(authority.damage_coefficient_table.teacher);
           return authority.damage_coefficient_table.teacher;
         case "structure":
-          console.log(authority.damage_coefficient_table.structure);
           return authority.damage_coefficient_table.structure;
         case "employment_pool":
-          console.log(authority.damage_coefficient_table.employment_pool);
           return authority.damage_coefficient_table.employment_pool;
         default:
           return 1;
       }
     })();
-    console.log(Math.floor(card.damage * damage_coefficient));
     setHp(hp - Math.floor(card.damage * damage_coefficient));
     setMotivation(motivation - card.cost);
   };
