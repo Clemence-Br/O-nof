@@ -17,15 +17,15 @@ export default function GameLoop() {
 
   const [actionText, setActionText] = useState("");
   const [modalExitOpen, setModalExitOpen] = useState(false);
-  const [hp, setHp] = useState(100);
+  const [persuasion, setPersuasion] = useState(0);
   const [motivation, setMotivation] = useState(100);
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
   const gameModeDeckStock = JSON.parse(
     sessionStorage.getItem("gameModeDeckStock")
   );
 
-  console.log(fightId);
-  console.log(gameModeData);
+  //console.log(fightId);
+  //console.log(gameModeData);
 
   const authority = window.api.selectFromDatabase({
     table: "university_authorities",
@@ -94,7 +94,7 @@ export default function GameLoop() {
 
   // Cath the victory or defeat
   useEffect(() => {
-    if (hp <= 0 && motivation > 0) {
+    if (persuasion >= 100 && motivation > 0) {
       const previousDefeat =
         fightId > 0 ? gameModeData[fightId - 1].defeaded : "defeaded";
       gameModeData[fightId].defeaded =
@@ -107,7 +107,7 @@ export default function GameLoop() {
       gameModeData[fightId].nbCardsGiven != 3 && giveGard("defeat"); // Give a card only if the authority did not give these 3 cards
       navigate(`/game_loop/${parseInt(fightId)}/defeat`);
     }
-  }, [hp, motivation]);
+  }, [persuasion, motivation]);
 
   useEffect(() => {
     setCards(
@@ -137,7 +137,7 @@ export default function GameLoop() {
 
     //console.log(card);
 
-    // Decrease the hp and motivation
+    // Decrease the persuasion and motivation
     const damage_coefficient = (() => {
       switch (card.type) {
         case "money":
@@ -154,7 +154,14 @@ export default function GameLoop() {
           return 1;
       }
     })();
-    setHp(hp - Math.floor(card.damage * damage_coefficient));
+
+    console.log(damage_coefficient);
+    setPersuasion(
+      persuasion +
+        Math.round(
+          (card.damage * damage_coefficient * 100) / authority.persuasionNeeded
+        )
+    );
     setMotivation(motivation - card.cost);
   };
 
@@ -163,7 +170,7 @@ export default function GameLoop() {
       <h2 className="text-white">
         {authority.name} - {getAuthoritieLabel(authority.type)}
       </h2>
-      <ProgressBar progress={hp} color="red-500" />
+      <ProgressBar progress={persuasion} color="red-500" />
       <ActionConsole actionText={actionText} />
       <CardPanel
         cards={cards}

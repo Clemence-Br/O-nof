@@ -11,7 +11,7 @@ export default function AuthorityBattlePanel({ authorities }) {
     authorities.find((authority) => authority.id === id)
   );
 
-  console.log(shuffledAuthorities);
+  //console.log(shuffledAuthorities);
 
   return (
     <div className="flex flex-wrap gap-4">
