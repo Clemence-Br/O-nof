@@ -5,24 +5,28 @@ import Modal from "../components/Modal.jsx";
 export default function VictoryFight() {
   const { fightId } = useParams();
   const navigate = useNavigate();
-  const lastFight =
-    JSON.parse(sessionStorage.getItem("gameModeData")).length - 1 ===
-    parseInt(fightId);
+  const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
+  const lastFight = gameModeData.length - 1 === parseInt(fightId);
+  const defeaded = gameModeData[fightId].defeaded;
+
+  //console.log(lastFight, defeaded);
+
   return (
     <Modal>
       <div className="flex flex-col items-center justify-center">
         <h1 className="text-white text-4xl">
-          {lastFight
+          {lastFight && defeaded === "defeaded"
             ? "Victoire, vous avez réussi à créer votre formation"
             : "Bravo, vous avez convaincu cette autorité"}
         </h1>
         <button
           className={`text-white ${
-            lastFight ? "bg-red-500" : "bg-green-500"
+            lastFight && defeaded === "defeaded" ? "bg-red-500" : "bg-green-500"
           } py-1 px-2 rounded m-4`}
           onClick={() => {
-            if (lastFight) {
+            if (lastFight && defeaded === "defeaded") {
               sessionStorage.removeItem("gameModeData");
+              sessionStorage.removeItem("shuffledAuthoritiesId");
               sessionStorage.removeItem("gameModeDeckStock");
               navigate(`/main_window`);
             } else {
@@ -30,7 +34,9 @@ export default function VictoryFight() {
             }
           }}
         >
-          {lastFight ? "Quitter" : "Revenir au menu de choix d'instances"}
+          {lastFight && defeaded === "defeaded"
+            ? "Quitter"
+            : "Revenir au menu de choix d'instances"}
         </button>
       </div>
     </Modal>

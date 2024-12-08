@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  getInstancesAndCards,
+  getAuthorities,
   getDifficultyFromCustomCriteria,
 } from "../utils/utils.js";
 import BackButton from "../components/BackButton.jsx";
@@ -109,7 +109,7 @@ export default function CustomMode() {
           sessionStorage.setItem(
             "gameModeData",
             JSON.stringify(
-              getInstancesAndCards({
+              getAuthorities({
                 degree: JSON.parse(sessionStorage.getItem("gameModeCriteria"))
                   .degree,
                 specialty: JSON.parse(

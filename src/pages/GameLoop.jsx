@@ -17,12 +17,28 @@ export default function GameLoop() {
 
   const [actionText, setActionText] = useState("");
   const [modalExitOpen, setModalExitOpen] = useState(false);
-  const [hp, setHp] = useState(100);
+  const [persuasion, setPersuasion] = useState(0);
   const [motivation, setMotivation] = useState(100);
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
   const gameModeDeckStock = JSON.parse(
     sessionStorage.getItem("gameModeDeckStock")
   );
+
+  //console.log(fightId);
+  //console.log(gameModeData);
+
+  const authority = window.api.selectFromDatabase({
+    table: "university_authorities",
+    selectedColumns: null,
+    condition: [
+      {
+        column: "id",
+        value: gameModeData[fightId].authorityId,
+        comparisonFunction: "equalTest",
+      },
+    ],
+  })[0];
+
   const [cards, setCards] = useState(
     window.api
       .selectFromDatabase({
@@ -46,16 +62,26 @@ export default function GameLoop() {
     }, {})
   );
 
-  const giveGard = () => {
+  const giveGard = (mode) => {
+    const cardsToGive =
+      mode === "victory"
+        ? gameModeData[fightId].cardsToGiveVictory
+        : gameModeData[fightId].cardsToGiveDefeat;
     const indexCardToGive =
-      gameModeData[fightId].cardsToGive[
-        Math.floor(Math.random() * (6 - gameModeData[fightId].nbCardsGiven))
-      ];
-    gameModeData[fightId].cardsToGive = gameModeData[
-      fightId
-    ].cardsToGive.filter((card) => card !== indexCardToGive);
+      cardsToGive[Math.floor(Math.random() * cardsToGive.length)];
+    if (mode === "victory") {
+      gameModeData[fightId].cardsToGiveVictory = cardsToGive.filter(
+        (card) => card !== indexCardToGive
+      );
+    } else {
+      gameModeData[fightId].cardsToGiveDefeat = cardsToGive.filter(
+        (card) => card !== indexCardToGive
+      );
+    }
+    //console.log(gameModeData[fightId].cardsToGiveVictory);
+    //console.log(gameModeData[fightId].cardsToGiveDefeat);
     gameModeData[fightId].nbCardsGiven += 1;
-    sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData)); // Save the new nbCardsGiven
+    sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
     gameModeDeckStock.deck.length < 9
       ? gameModeDeckStock.deck.push(indexCardToGive)
@@ -63,22 +89,25 @@ export default function GameLoop() {
     sessionStorage.setItem(
       "gameModeDeckStock",
       JSON.stringify(gameModeDeckStock)
-    ); // Save the new deck or stock
+    );
   };
 
   // Cath the victory or defeat
   useEffect(() => {
-    if (hp <= 0 && motivation > 0) {
-      gameModeData[fightId].defeaded = true;
-      gameModeData[fightId].nbCardsGiven != 3 && giveGard(); // Give a card only if the authority did not give these 3 cards
+    if (persuasion >= 100 && motivation > 0) {
+      const previousDefeat =
+        fightId > 0 ? gameModeData[fightId - 1].defeaded : "defeaded";
+      gameModeData[fightId].defeaded =
+        previousDefeat === "defeaded" ? "defeaded" : "waiting_previous";
+      gameModeData[fightId].nbCardsGiven != 3 && giveGard("victory"); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
       navigate(`/game_loop/${parseInt(fightId)}/victory`);
     } else if (motivation <= 0) {
-      gameModeData[fightId].nbCardsGiven != 3 && giveGard(); // Give a card only if the authority did not give these 3 cards
+      gameModeData[fightId].nbCardsGiven != 3 && giveGard("defeat"); // Give a card only if the authority did not give these 3 cards
       navigate(`/game_loop/${parseInt(fightId)}/defeat`);
     }
-  }, [hp, motivation]);
+  }, [persuasion, motivation]);
 
   useEffect(() => {
     setCards(
@@ -106,30 +135,42 @@ export default function GameLoop() {
       }, {})
     );
 
-    // Decrease the hp and motivation
-    setHp(hp - card.damage);
+    //console.log(card);
+
+    // Decrease the persuasion and motivation
+    const damage_coefficient = (() => {
+      switch (card.type) {
+        case "money":
+          return authority.damage_coefficient_table.money;
+        case "student":
+          return authority.damage_coefficient_table.student;
+        case "teacher":
+          return authority.damage_coefficient_table.teacher;
+        case "structure":
+          return authority.damage_coefficient_table.structure;
+        case "employment_pool":
+          return authority.damage_coefficient_table.employment_pool;
+        default:
+          return 1;
+      }
+    })();
+
+    console.log(damage_coefficient);
+    setPersuasion(
+      persuasion +
+        Math.round(
+          (card.damage * damage_coefficient * 100) / authority.persuasionNeeded
+        )
+    );
     setMotivation(motivation - card.cost);
   };
-
-  const authority = window.api.selectFromDatabase({
-    table: "university_authorities",
-    selectedColumns: null,
-    condition: [
-      {
-        column: "id",
-        value: JSON.parse(sessionStorage.getItem("gameModeData"))[fightId]
-          .authoritiesId,
-        comparisonFunction: "equalTest",
-      },
-    ],
-  })[0];
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <h2 className="text-white">
         {authority.name} - {getAuthoritieLabel(authority.type)}
       </h2>
-      <ProgressBar progress={hp} color="red-500" />
+      <ProgressBar progress={persuasion} color="red-500" />
       <ActionConsole actionText={actionText} />
       <CardPanel
         cards={cards}
