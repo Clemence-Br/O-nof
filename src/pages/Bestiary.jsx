@@ -72,7 +72,7 @@ export default function Bestiary() {
 
   return (
     <div className="flex flex-col items-center bg-gradient-to-br from-zinc-900 to-purple-900">
-      <BackButton destination="/main_window" />
+      <BackButton destination="/" />
       <SearchBar value={searchText} onChange={setSearchText} />
       <DropDownList
         list={authorities_types}

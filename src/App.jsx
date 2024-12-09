@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 import SplashScreen from "./pages/SplashScreen.jsx";
 import Home from "./pages/Home.jsx";
 import Settings from "./pages/Settings.jsx";
@@ -31,9 +31,9 @@ export default function App() {
   // }
 
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
-        <Route path="/main_window" element={<Home />} />
+        <Route path="/" element={<Home />} />
         <Route path="/settings" element={<Settings />} />
         <Route path="/credit" element={<Credit />} />
         <Route path="/bestiary" element={<Bestiary />} />
@@ -48,6 +48,6 @@ export default function App() {
         <Route path="/game_loop/:fightId/defeat" element={<DefeatFight />} />
         <Route path="/other_page" element={<OtherPage />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }

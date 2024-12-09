@@ -8,7 +8,7 @@ export default function Credit() {
 
   return (
     <div className="text-white flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <BackButton destination="/main_window" />
+      <BackButton destination="/" />
       <div className="flex flex-col justify-center items-center text-lg italic m-8">
         <p className="text-2xl not-italic font-bold m-2">Développé par</p>
         <p>Clément CHRETIEN</p>

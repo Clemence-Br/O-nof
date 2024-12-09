@@ -9,7 +9,7 @@ export default function OtherPage() {
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-zinc-950">
       <div className="font-bold text-white">OtherPage</div>
-      <Link to="/main_window" className="font-bold text-blue-600">
+      <Link to="/" className="font-bold text-blue-600">
         Home
       </Link>
     </div>

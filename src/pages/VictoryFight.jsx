@@ -28,7 +28,7 @@ export default function VictoryFight() {
               sessionStorage.removeItem("gameModeData");
               sessionStorage.removeItem("shuffledAuthoritiesId");
               sessionStorage.removeItem("gameModeDeckStock");
-              navigate(`/main_window`);
+              navigate(`/`);
             } else {
               navigate(`/battle_choice`);
             }

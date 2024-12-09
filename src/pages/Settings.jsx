@@ -36,7 +36,7 @@ export default function Settings() {
 
   return (
     <div className="flex flex-row bg-gradient-to-br from-zinc-900 to-purple-900 min-h-screen max-h-screen">
-      <BackButton destination="/main_window" />
+      <BackButton destination="/" />
       <SettingsMenu panelOpen={panelOpen} setPanelOpen={setPanelOpen} />
       {getPanelScreen(panelOpen)}
     </div>
