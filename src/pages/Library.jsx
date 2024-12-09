@@ -41,7 +41,6 @@ export default function Library() {
     gameModeDeckStock.deck = gameModeDeckStock.deck.filter(
       (id) => id !== idDel
     );
-    // Faire juste la suppression de la carte dans le deck (Dans une premier temps)
     gameModeDeckStock.stock.push(idDel);
     sessionStorage.setItem(
       "gameModeDeckStock",
@@ -113,24 +112,34 @@ export default function Library() {
     );
   };
 
+  const handleValidation = () => {
+    console.log("Valider");
+  };
+
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <BackButton destination="/battle_choice" />
       <div className="flex justify-between items-center space-x-4">
-        <div className="border-4 border-sky-500 p-4 m-10 overflow-auto h-[32rem]">
+        <div className="border-2 rounded-lg border-sky-500 p-4 m-10 overflow-auto h-[32rem]">
           <h2 className="text-xl font-bold mb-4 text-center text-white">
             Ma sélection actuelle
           </h2>
           <CardLibraryPanel cards={deck} onCardClick={handleDeckCardClick} />
         </div>
 
-        <div className="border-4 border-sky-500 p-4 m-10 overflow-auto h-[32rem]">
+        <div className="border-2 rounded-lg border-sky-500 p-4 m-10 overflow-auto h-[32rem]">
           <h2 className="text-xl font-bold mb-4 text-center text-white">
             Cartes en réserve
           </h2>
           <CardLibraryPanel cards={stock} onCardClick={handleStockCardClick} />
         </div>
       </div>
+      <button
+        className="absolute bottom-0 text-white bg-green-500 py-1 px-2 rounded m-4"
+        onClick={handleValidation}
+      >
+        Valider mes cartes
+      </button>
     </div>
   );
 }
