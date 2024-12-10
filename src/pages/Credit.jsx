@@ -21,9 +21,6 @@ export default function Credit() {
         <p>Electron</p>
         <p>React</p>
         <p>Node</p>
-        <p>Babel</p>
-        <p>PostCSS</p>
-        <p>Webpack</p>
         <p>Tailwind CSS</p>
       </div>
     </div>

@@ -1,3 +1,14 @@
+import {
+  faScaleBalanced,
+  faCode,
+  faCalculator,
+  faComment,
+  faHelmetSafety,
+  faAtom,
+  faEarthAmerica,
+  faCartShopping,
+} from "@fortawesome/free-solid-svg-icons";
+
 const database = {
   cards: [
     // Card with specific value for testing only | Will be removed in the final version
@@ -339,7 +350,7 @@ const database = {
     // Teaching staff authorities
     {
       id: crypto.randomUUID(),
-      name: "Département Informatique",
+      name: "Département Informatique de l'IUT Robert Schuman",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_iut_robert_schuman.jpg", // link to image
       description:
@@ -352,6 +363,101 @@ const database = {
         teacher: 0.5,
         structure: 1,
         employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Techniques de Commercialisation de l'IUT Robert Schuman",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Techniques de Commercialisation de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de la gestion des entreprises et des administrations. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 2,
+        teacher: 1,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Information et Communication de l'IUT Robert Schuman",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Information et Communication de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de la communication. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Génie Civil de l'IUT Robert Schuman",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Génie Civil de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines du génie civil. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Chimie de l'IUT Robert Schuman",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Chimie de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de la chimie. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Informatique",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_ufr_math_info_paris_cite.jpg", // link to image
+      description:
+        "Le département Informatique de l'UFR Mathématiques et Informatique de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
@@ -371,6 +477,82 @@ const database = {
         teacher: 1,
         structure: 2,
         employment_pool: 2,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Langues",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_ufr_eila_paris_cite.jpg", // link to image
+      description:
+        "Le département Langues de l'UFR Études interculturelles de langues appliquées de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines des langues. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 1,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Information et Communication",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_ufr_sciences_sociales_strasbourg.jpg", // link to image
+      description:
+        "Le département Information et Communication de l'UFR Sciences sociales de Strasbourg est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de la communication. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Droit",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_ufr_droit_economie_gestion_paris_cite.jpg", // link to image
+      description:
+        "Le département Droit de l'UFR Droit Économie Gestion de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines du droit. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département Commerce International",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_em_strasbourg.jpg", // link to image
+      description:
+        "Le département Commerce International de l'EM Strasbourg est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines du commerce international. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
@@ -411,6 +593,82 @@ const database = {
         teacher: 1,
         structure: 1,
         employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR Études interculturelles de langues appliquées de Paris Cité",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_ufr_eila_paris_cite.jpg", // link to image
+      description:
+        "L'UFR Études interculturelles de langues appliquées de Paris Cité est une composante de l'Université de Paris Cité, située à Paris et en Île-de-France. Elle propose une variété de formations dans les domaines des langues et des cultures, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR Sciences sociales de Strasbourg",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_ufr_sciences_sociales_paris_cite.jpg", // link to image
+      description:
+        "L'UFR Sciences sociales de Strasbourg est une composante de l'Université de Strasbourg, située à Strasbourg, en Alsace. Elle propose une variété de formations dans les domaines des sciences sociales, de la communication, et de la gestion, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR Droit Économie Gestion de Paris Cité",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_ufr_droit_economie_gestion_paris_cite.jpg", // link to image
+      description:
+        "L'UFR Droit Économie Gestion de Paris Cité est une composante de l'Université de Paris Cité, située à Paris et en Île-de-France. Elle propose une variété de formations dans les domaines du droit, de l'économie et de la gestion, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 2,
+        structure: 1,
+        employment_pool: 0.5,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "EM Strasbourg",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_em_strasbourg.jpg", // link to image
+      description:
+        "EM Strasbourg est une école de management située à Strasbourg, en Alsace. Elle propose une variété de formations en commerce, management, et gestion, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'école est reconnue pour son excellence académique et ses liens étroits avec le monde professionnel, garantissant ainsi une formation en phase avec les besoins du marché.",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 1,
+        structure: 0.5,
+        employment_pool: 2,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [7, 8, 9],
       cardsToGiveDefeat: [10, 11, 12],
@@ -544,6 +802,7 @@ const database = {
       description:
         "Le BUT Informatique est un diplôme universitaire de technologie qui forme des techniciens supérieurs en informatique. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la programmation, des réseaux, de la sécurité informatique, et bien d'autres.",
       responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faCode,
     },
     {
       id: crypto.randomUUID(),
@@ -551,56 +810,200 @@ const database = {
       description:
         "La Licence Mathématiques est un diplôme universitaire qui forme des mathématiciens capables de modéliser et de résoudre des problèmes mathématiques. Il permet d'acquérir des compétences théoriques et pratiques dans les domaines de l'algèbre, de l'analyse, de la géométrie, et bien d'autres.",
       responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faCalculator,
     },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Physique",
-    //   description:
-    //     "La physique est une discipline scientifique qui étudie les propriétés et les interactions de la matière et de l'énergie. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de modéliser les phénomènes naturels. La physique est présente dans de nombreux domaines tels que l'astronomie, la médecine, l'ingénierie, et bien d'autres.",
-    // },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Chimie",
-    //   description:
-    //     "La chimie est une discipline scientifique qui étudie la composition, les propriétés, et les transformations de la matière. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de manipuler les substances chimiques. La chimie est présente dans de nombreux domaines tels que la pharmacie, l'industrie, l'environnement, et bien d'autres.",
-    // },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Biologie",
-    //   description:
-    //     "La biologie est une discipline scientifique qui étudie les êtres vivants et leurs interactions avec leur environnement. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de modéliser les processus biologiques. La biologie est présente dans de nombreux domaines tels que la médecine, l'agriculture, l'écologie, et bien d'autres.",
-    // },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Économie",
-    //   description:
-    //     "L'économie est une discipline scientifique qui étudie la production, la distribution, et la consommation des biens et des services. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de modéliser les comportements économiques. L'économie est présente dans de nombreux domaines tels que la finance, la gestion, les politiques publiques, et bien d'autres.",
-    // },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Droit",
-    //   description:
-    //     "Le droit est une discipline scientifique qui étudie les règles et les principes régissant les relations entre les individus et les institutions. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et d'appliquer les normes juridiques. Le droit est présent dans de nombreux domaines tels que la justice, les affaires, les droits de l'homme, et bien d'autres.",
-    // },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence Langues Étrangères Appliquées",
+      description:
+        "La Licence Langues Étrangères Appliquées est un diplôme universitaire qui forme des spécialistes des langues étrangères et de leur application dans le monde professionnel. Il permet d'acquérir des compétences linguistiques, culturelles, et professionnelles dans les domaines de la traduction, de l'interprétariat, du commerce international, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faEarthAmerica,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence Droit",
+      description:
+        "La Licence Droit est un diplôme universitaire qui forme des juristes capables d'analyser et de résoudre des problèmes juridiques. Il permet d'acquérir des compétences théoriques et pratiques dans les domaines du droit civil, du droit pénal, du droit des affaires, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faScaleBalanced,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master Informatique",
+      description:
+        "Le Master Informatique est un diplôme universitaire qui forme des informaticiens capables de concevoir et de développer des systèmes informatiques complexes. Il permet d'acquérir des compétences avancées dans les domaines de l'intelligence artificielle, du big data, de la cybersécurité, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faCode,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master Mathématiques",
+      description:
+        "Le Master Mathématiques est un diplôme universitaire qui forme des mathématiciens capables de mener des recherches avancées en mathématiques. Il permet d'acquérir des compétences théoriques et pratiques dans les domaines de l'analyse, de la géométrie, de la théorie des nombres, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faCalculator,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master Langues Étrangères Appliquées",
+      description:
+        "Le Master Langues Étrangères Appliquées est un diplôme universitaire qui forme des spécialistes des langues étrangères et de leur application dans le monde professionnel. Il permet d'acquérir des compétences avancées dans les domaines de la traduction, de l'interprétariat, du commerce international, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faEarthAmerica,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master Droit",
+      description:
+        "Le Master Droit est un diplôme universitaire qui forme des juristes capables d'analyser et de résoudre des problèmes juridiques complexes. Il permet d'acquérir des compétences avancées dans les domaines du droit international, du droit des affaires, du droit public, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faScaleBalanced,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Doctorat Informatique",
+      description:
+        "Le Doctorat Informatique est un diplôme universitaire de troisième cycle qui forme des chercheurs en informatique. Il permet d'acquérir des compétences avancées dans les domaines de la recherche, de l'innovation, de la publication, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faCode,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Doctorat Mathématiques",
+      description:
+        "Le Doctorat Mathématiques est un diplôme universitaire de troisième cycle qui forme des chercheurs en mathématiques. Il permet d'acquérir des compétences avancées dans les domaines de la recherche, de l'innovation, de la publication, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faCalculator,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Doctorat Langues Étrangères Appliquées",
+      description:
+        "Le Doctorat Langues Étrangères Appliquées est un diplôme universitaire de troisième cycle qui forme des chercheurs en langues étrangères. Il permet d'acquérir des compétences avancées dans les domaines de la recherche, de l'innovation, de la publication, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faEarthAmerica,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Doctorat Droit",
+      description:
+        "Le Doctorat Droit est un diplôme universitaire de troisième cycle qui forme des chercheurs en droit. Il permet d'acquérir des compétences avancées dans les domaines de la recherche, de l'innovation, de la publication, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faScaleBalanced,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "BUT Techniques de Commercialisation",
+      description:
+        "Le BUT Techniques de Commercialisation est un diplôme universitaire de technologie qui forme des techniciens supérieurs en commerce et marketing. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la vente, de la négociation, de la communication, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faCartShopping,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "BUT Information et Communication",
+      description:
+        "Le BUT Information et Communication est un diplôme universitaire de technologie qui forme des techniciens supérieurs en communication. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la communication, de la publicité, du journalisme, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faComment,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "BUT Génie Civil",
+      description:
+        "Le BUT Génie Civil est un diplôme universitaire de technologie qui forme des techniciens supérieurs en génie civil. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la construction, de l'urbanisme, de l'environnement, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faHelmetSafety,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "BUT Chimie",
+      description:
+        "Le BUT Chimie est un diplôme universitaire de technologie qui forme des techniciens supérieurs en chimie. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la chimie organique, de la chimie inorganique, de la chimie analytique, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faAtom,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master Communication",
+      description:
+        "Le Master Communication est un diplôme universitaire qui forme des spécialistes de la communication. Il permet d'acquérir des compétences avancées dans les domaines de la communication d'entreprise, de la communication politique, de la communication digitale, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faComment,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master Commerce International",
+      description:
+        "Le Master Commerce International est un diplôme universitaire qui forme des spécialistes du commerce international. Il permet d'acquérir des compétences avancées dans les domaines du marketing international, de la logistique, du commerce électronique, et bien d'autres.",
+      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      logo: faCartShopping,
+    },
   ],
 };
 
 const higherAuthorities = {
-  "Département Informatique": "IUT Robert Schuman",
+  // teaching staff authorities
+  "Département Informatique de l'IUT Robert Schuman": "IUT Robert Schuman",
+  "Département Techniques de Commercialisation de l'IUT Robert Schuman":
+    "IUT Robert Schuman",
+  "Département Information et Communication de l'IUT Robert Schuman":
+    "IUT Robert Schuman",
+  "Département Génie Civil de l'IUT Robert Schuman": "IUT Robert Schuman",
+  "Département Chimie de l'IUT Robert Schuman": "IUT Robert Schuman",
+  "Département Informatique": "UFR Mathématiques et Informatique de Paris Cité",
   "Département Mathématiques":
     "UFR Mathématiques et Informatique de Paris Cité",
+  "Département Langues":
+    "UFR Études interculturelles de langues appliquées de Paris Cité",
+  "Département Information et Communication":
+    "UFR Sciences sociales de Strasbourg",
+  "Département Droit": "UFR Droit Économie Gestion de Paris Cité",
+  "Département Commerce International": "EM Strasbourg",
+
+  // establishment authorities
   "IUT Robert Schuman": "Université de Strasbourg",
   "UFR Mathématiques et Informatique de Paris Cité": "Université de Paris Cité",
+  "UFR Études interculturelles de langues appliquées de Paris Cité":
+    "Université de Paris Cité",
+  "UFR Sciences sociales de Strasbourg": "Université de Strasbourg",
+  "UFR Droit Économie Gestion de Paris Cité": "Université de Paris Cité",
+  "EM Strasbourg": "Université de Strasbourg",
+
+  // university authorities
   "Université de Strasbourg": "Académie de Strasbourg",
   "Université de Paris Cité": "Académie de Paris",
+
+  // rectorate authorities
   "Académie de Strasbourg": "HCERES",
   "Académie de Paris": "HCERES",
+
+  // HCERES authority
   HCERES: "DGESIP",
 };
 
 const responsibleAuthorities = {
-  "BUT Informatique": "Département Informatique",
+  "BUT Informatique": "Département Informatique de l'IUT Robert Schuman",
   "Licence Mathématiques": "Département Mathématiques",
+  "Licence Langues Étrangères Appliquées": "Département Langues",
+  "Licence Droit": "Département Droit",
+  "Master Informatique": "Département Informatique",
+  "Master Mathématiques": "Département Mathématiques",
+  "Master Langues Étrangères Appliquées": "Département Langues",
+  "Master Droit": "Département Droit",
+  "Doctorat Informatique": "Département Informatique",
+  "Doctorat Mathématiques": "Département Mathématiques",
+  "Doctorat Langues Étrangères Appliquées": "Département Langues",
+  "Doctorat Droit": "Département Droit",
+  "BUT Techniques de Commercialisation":
+    "Département Techniques de Commercialisation de l'IUT Robert Schuman",
+  "BUT Information et Communication":
+    "Département Information et Communication de l'IUT Robert Schuman",
+  "BUT Génie Civil": "Département Génie Civil de l'IUT Robert Schuman",
+  "BUT Chimie": "Département Chimie de l'IUT Robert Schuman",
+  "Master Communication": "Département Information et Communication",
+  "Master Commerce International": "Département Commerce International",
 };
 
 // Set the higher_instance property of each authority
