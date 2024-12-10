@@ -294,7 +294,7 @@ const database = {
     // Teaching staff authorities
     {
       id: crypto.randomUUID(),
-      name: "Département Informatique",
+      name: "maugrey fol oeil",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_iut_robert_schuman.jpg", // link to image
       description:
@@ -304,11 +304,201 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Département Mathématiques",
+      name: "Sibylle Trelawney",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_math_info_paris_cite.jpg", // link to image
+      image: "logo_iut_robert_schuman.jpg", // link to image
       description:
-        "Le département Mathématiques de l'UFR Mathématiques et Informatique de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines des mathématiques. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Samuel Chen",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Z",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Z",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Olivier Guichard",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Dumas Bertrand",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "ZJean-Marc MANGIANTE",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Martine LAVAUD",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Jean-Marc Mangiante ",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Anne Lejot",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Delphine Hanquiez",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Jérôme LAGEISTE ",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Amanda Robles",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Christophe SERRA-MALLOL",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "MOISDON-CHATAIGNER Sylvie",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Luca Paltrinieri",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Eric Bellissant",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Stéphanie MARCHAND-MARION ",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Severine Barandon",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [0, 1, 2, 3, 4, 5],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "David Cochard",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       cardsToGive: [0, 1, 2, 3, 4, 5],
     },
@@ -316,7 +506,7 @@ const database = {
     // Establishment authorities
     {
       id: crypto.randomUUID(),
-      name: "IUT Robert Schuman",
+      name: "poudlard",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_iut_robert_schuman.jpg", // link to image
       description:
@@ -326,15 +516,154 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "UFR Mathématiques et Informatique de Paris Cité",
+      name: "celadopole",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_math_info_paris_cite.jpg", // link to image
+      image: "logo_iut_robert_schuman.jpg", // link to image
       description:
-        "L'UFR Mathématiques et Informatique de Paris Cité est une composante de l'Université de Paris Cité, située à Paris et en Île-de-France. Elle propose une variété de formations dans les domaines des mathématiques et de l'informatique, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       cardsToGive: [6, 7, 8, 9, 10, 11],
     },
-
+    {
+      id: crypto.randomUUID(),
+      name: "iutrs",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "ufr de mathinfo",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Faculté de théologie catholique",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "ufr de lettres et arts",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "ufr staps",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "ufr histoire",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "ensav",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "ufr de philosophie",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: " Faculté de droit et de science politique",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Faculté de pharmacie",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Institut des Sciences de la Vigne et du Vin",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR des Sciences médicales Collège Sciences de la santé",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Collège Sciences et technologies",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description:
+        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [6, 7, 8, 9, 10, 11],
+    },
     // University authorities
     {
       id: crypto.randomUUID(),
@@ -348,7 +677,47 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Université de Paris Cité",
+      name: "Université d'Artois",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description:
+        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Université des moldus",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description:
+        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Université de Toulouse Jean Jaurès",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description:
+        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Université de Rennes",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description:
+        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Université de Bordeaux",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_paris_cite.jpg", // link to image
       description:
@@ -360,23 +729,63 @@ const database = {
     // Rectorate authorities
     {
       id: crypto.randomUUID(),
-      name: "Académie de Strasbourg",
+      name: "Académie du Grand Est",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_rectorat_strasbourg.jpg", // link to image
+      image: "logo_unistra.jpg", // link to image
       description:
-        "Le rectorat de l'Académie de Strasbourg est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Strasbourg, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
+        "L'Université de Strasbourg est un établissement d'enseignement supérieur situé à Strasbourg, en Alsace. Elle propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [18, 19, 20, 21, 22, 23],
+      cardsToGive: [12, 13, 14, 15, 16, 17],
     },
     {
       id: crypto.randomUUID(),
-      name: "Académie de Paris",
+      name: "Académie des Hauts-de-France",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_rectorat_paris.jpg", // link to image
+      image: "logo_paris_cite.jpg", // link to image
       description:
-        "Le rectorat de l'Académie de Paris est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Paris, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
+        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [18, 19, 20, 21, 22, 23],
+      cardsToGive: [12, 13, 14, 15, 16, 17],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie du monde magique",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description:
+        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie de Occitanie",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description:
+        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie de Bretagne",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description:
+        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie de Nouvelle-Aquitaine",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description:
+        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      cardsToGive: [12, 13, 14, 15, 16, 17],
     },
 
     // HCERES authority | Only one because its a notional entity
@@ -405,48 +814,150 @@ const database = {
   university_diplomas: [
     {
       id: crypto.randomUUID(),
-      name: "BUT Informatique",
+      name: "BUT pour devenir Aurore",
       description:
-        "Le BUT Informatique est un diplôme universitaire de technologie qui forme des techniciens supérieurs en informatique. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la programmation, des réseaux, de la sécurité informatique, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+        "Il faut d'abord avoir validé la BUSE et avoir reçu la mention excellente à l'ASPIC et un casier judiciaire vierge      ",
+      color: "orange",
+      responsible_authority: null,
     },
     {
       id: crypto.randomUUID(),
-      name: "Licence Mathématiques",
-      description:
-        "La Licence Mathématiques est un diplôme universitaire qui forme des mathématiciens capables de modéliser et de résoudre des problèmes mathématiques. Il permet d'acquérir des compétences théoriques et pratiques dans les domaines de l'algèbre, de l'analyse, de la géométrie, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+      name: "Master d'astrologie",
+      description: "Dis moi quand tu es né je te dirai qui tu es",
+      color: "orange",
+      responsible_authority: null,
     },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Physique",
-    //   description:
-    //     "La physique est une discipline scientifique qui étudie les propriétés et les interactions de la matière et de l'énergie. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de modéliser les phénomènes naturels. La physique est présente dans de nombreux domaines tels que l'astronomie, la médecine, l'ingénierie, et bien d'autres.",
-    // },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Chimie",
-    //   description:
-    //     "La chimie est une discipline scientifique qui étudie la composition, les propriétés, et les transformations de la matière. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de manipuler les substances chimiques. La chimie est présente dans de nombreux domaines tels que la pharmacie, l'industrie, l'environnement, et bien d'autres.",
-    // },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Biologie",
-    //   description:
-    //     "La biologie est une discipline scientifique qui étudie les êtres vivants et leurs interactions avec leur environnement. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de modéliser les processus biologiques. La biologie est présente dans de nombreux domaines tels que la médecine, l'agriculture, l'écologie, et bien d'autres.",
-    // },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Économie",
-    //   description:
-    //     "L'économie est une discipline scientifique qui étudie la production, la distribution, et la consommation des biens et des services. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et de modéliser les comportements économiques. L'économie est présente dans de nombreux domaines tels que la finance, la gestion, les politiques publiques, et bien d'autres.",
-    // },
-    // {
-    //   id: crypto.randomUUID(),
-    //   name: "Droit",
-    //   description:
-    //     "Le droit est une discipline scientifique qui étudie les règles et les principes régissant les relations entre les individus et les institutions. Elle regroupe un ensemble de connaissances et de techniques permettant de comprendre et d'appliquer les normes juridiques. Le droit est présent dans de nombreux domaines tels que la justice, les affaires, les droits de l'homme, et bien d'autres.",
-    // },
+    {
+      id: crypto.randomUUID(),
+      name: "BTS dresseur Pokemon",
+      description:
+        "Aidez la communauté scientifique à ramasser des données sur les Pokemon",
+      color: "orange",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "BUT informatique parcours developpement dark web",
+      description:
+        "apprenez à developper des sites qui seront uitlisé sur le dark web",
+      color: "pink",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence math quotidienne",
+      description: "application des maths dans la vie quotidienne",
+      color: "purple",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence de théologie Shintoïste",
+      description:
+        " partez à la découverte d'une nouvelle religion au fil de son histoire",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence de langues régionales",
+      description: "les dérives didactiques des langues regionales",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence Monsieur Loyal",
+      description: "devenir monsieur loyal",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence création de langues",
+      description: "etudes approndie des langues créées",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence avoir une vie sédentaire et en bonne santé",
+      description: "mettre en place des entrainements pour être sédentaire",
+      color: "purple",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence guide touristique viédoludique",
+      description: "guide dans les mondes videoludiques",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence étude des micros nations",
+      description: "comment les micros nations font-elles pour naître",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence mise en oeuvre d'une scène vidéoludique",
+      description:
+        "mettre en oeuvre des scènes de jeux-vidéos pour offrir la meilleur immersion",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence alimentation des humanoïdes",
+      description: " étudier comment des êtres humanoïdes pourraient se nourir",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence sur le nihilisme",
+      description: "etudier les causes de la perte de motivation des individus",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence de critiques européennes",
+      description: "découvrez comment les directives européennes nous ... ",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence pour lutter contre les lobbies",
+      description: "apprennez à tenir une pharmacie loin de big pharma",
+      color: "yellow",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence sciences du cidre",
+      description: "le cidre c'est sous côté en vrai",
+      color: "purple",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "licence techniques ancestrales",
+      description: " venir découvrir les techniques utilisés il y a longtemps",
+      color: "purple",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "master spécialisé théorie des grands astronautes",
+      description:
+        "etudiez la théorie que la Terre a deja connu une civilisation aussi avancé que la notre",
+      color: "purple",
+      responsible_authority: null,
+    },
   ],
 };
 
@@ -463,10 +974,7 @@ const higherAuthorities = {
   HCERES: "DGESIP",
 };
 
-const responsibleAuthorities = {
-  "BUT Informatique": "Département Informatique",
-  "Licence Mathématiques": "Département Mathématiques",
-};
+const responsibleAuthorities = {};
 
 // Set the higher_instance property of each authority
 database.university_authorities.forEach((authority) => {
@@ -489,50 +997,3 @@ database.university_diplomas.forEach((diploma) => {
 });
 
 export default database;
-
-/*
-Nom de l'université (un truc générique qui fait référence)
-  La composante décrit l'origine de l'univers
-    La spécialité de la composante -> le personnage qu'on connaît à propos
-
-BUT pour devenir Aurore : Il faut d'abord avoir validé la BUSE et avoir reçu la mention excellente à l'ASPIC et un casier judiciaire vierge
-BTS dresseur Pokemon : 
-Master d'astrologie : 
-Master en bullshit quantique : 
-
-
-unistra :
-  iutrs : 
-    departement informatique -> z : 
-
-  ufr :
-    departement mathématique -> Olivier Guichard 
-  
-  Faculté de théologie catholique :
-
-
-  ibmc : 
-
-
-artois : 
-  langue
-  art
-  lettre
-  histoire
-
-toulouse : 
-  cinéma, ensav
-  institut de formation des musiciens intervenants
-
-rennes : 
-  philosophie
-  droit
-  pharmacie
-
-bordeux : 
-  Chimie
-  Physique
-  maieutique
-  sport
-  biologie
-*/
