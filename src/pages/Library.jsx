@@ -2,13 +2,21 @@ import React, { useState, useEffect } from "react";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import BackButton from "../components/BackButton.jsx";
 import CardLibraryPanel from "../components/CardLibraryPanel.jsx";
+import { useNavigate } from "react-router-dom";
 
 export default function Library() {
   // Only if we do not put a custom bar
   useDocumentTitle("Bibliothèque");
+
+  const navigate = useNavigate();
+
   const gameModeDeckStock = JSON.parse(
     sessionStorage.getItem("gameModeDeckStock")
   );
+
+  const [tempGameModeDeckStock, setTempGameModeDeckStock] =
+    useState(gameModeDeckStock);
+
   const [deck, setDeck] = useState(
     window.api.selectFromDatabase({
       table: "cards",
@@ -16,7 +24,7 @@ export default function Library() {
       condition: [
         {
           column: "id",
-          value: gameModeDeckStock.deck,
+          value: tempGameModeDeckStock.deck,
           comparisonFunction: "inTest",
         },
       ],
@@ -29,7 +37,7 @@ export default function Library() {
       condition: [
         {
           column: "id",
-          value: gameModeDeckStock.stock,
+          value: tempGameModeDeckStock.stock,
           comparisonFunction: "inTest",
         },
       ],
@@ -38,14 +46,8 @@ export default function Library() {
 
   const handleDeckCardClick = (idDel) => {
     if (deck.length <= 1) return;
-    gameModeDeckStock.deck = gameModeDeckStock.deck.filter(
-      (id) => id !== idDel
-    );
-    gameModeDeckStock.stock.push(idDel);
-    sessionStorage.setItem(
-      "gameModeDeckStock",
-      JSON.stringify(gameModeDeckStock)
-    );
+    const updatedDeck = tempGameModeDeckStock.deck.filter((id) => id !== idDel);
+    const updatedStock = [...tempGameModeDeckStock.stock, idDel];
     setDeck(
       window.api.selectFromDatabase({
         table: "cards",
@@ -53,7 +55,7 @@ export default function Library() {
         condition: [
           {
             column: "id",
-            value: gameModeDeckStock.deck,
+            value: updatedDeck,
             comparisonFunction: "inTest",
           },
         ],
@@ -66,24 +68,24 @@ export default function Library() {
         condition: [
           {
             column: "id",
-            value: gameModeDeckStock.stock,
+            value: updatedStock,
             comparisonFunction: "inTest",
           },
         ],
       })
     );
+    setTempGameModeDeckStock({
+      deck: updatedDeck,
+      stock: updatedStock,
+    });
   };
 
   const handleStockCardClick = (idAdd) => {
     if (deck.length >= 9) return;
-    gameModeDeckStock.stock = gameModeDeckStock.stock.filter(
+    const updatedStock = tempGameModeDeckStock.stock.filter(
       (id) => id !== idAdd
     );
-    gameModeDeckStock.deck.push(idAdd);
-    sessionStorage.setItem(
-      "gameModeDeckStock",
-      JSON.stringify(gameModeDeckStock)
-    );
+    const updatedDeck = [...tempGameModeDeckStock.deck, idAdd];
     setDeck(
       window.api.selectFromDatabase({
         table: "cards",
@@ -91,7 +93,7 @@ export default function Library() {
         condition: [
           {
             column: "id",
-            value: gameModeDeckStock.deck,
+            value: updatedDeck,
             comparisonFunction: "inTest",
           },
         ],
@@ -104,16 +106,24 @@ export default function Library() {
         condition: [
           {
             column: "id",
-            value: gameModeDeckStock.stock,
+            value: updatedStock,
             comparisonFunction: "inTest",
           },
         ],
       })
     );
+    setTempGameModeDeckStock({
+      deck: updatedDeck,
+      stock: updatedStock,
+    });
   };
 
   const handleValidation = () => {
-    console.log("Valider");
+    sessionStorage.setItem(
+      "gameModeDeckStock",
+      JSON.stringify(tempGameModeDeckStock)
+    );
+    navigate("/battle_choice");
   };
 
   return (
