@@ -25,12 +25,9 @@ export default function BestiaryDetail() {
       <p className="text-center text-gray-200 text-base sm:text-lg leading-relaxed max-w-xl mb-3 mt-3">
         {data[0].description}
       </p>
-      <div className="flex items-center">
-        <label className="inline-block bg-purple-700 text-white font-medium rounded-full px-4 py-2 m-3">
-          {getAuthoritieLabel(data[0].type)}
-        </label>
-        <p className="text-white">{data[0].image}</p>
-      </div>
+      <p className="bg-purple-700 text-white font-medium rounded-full px-4 py-2 m-3">
+        {getAuthoritieLabel(data[0].type)}
+      </p>
     </div>
   );
 }

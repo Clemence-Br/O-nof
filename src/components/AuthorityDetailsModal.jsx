@@ -1,0 +1,25 @@
+import React from "react";
+import { getAuthoritieLabel } from "../utils/utils.js";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faXmark } from "@fortawesome/free-solid-svg-icons";
+
+export default function AuthorityDetailsModal({ authority, setModalDetails }) {
+  return (
+    <div className="relative flex flex-col items-center justify-center px-8 py-12 rounded-lg border-2 border-purple-700 bg-gradient-to-br from-zinc-900 to-purple-900">
+      <FontAwesomeIcon
+        icon={faXmark}
+        className="cursor-pointer absolute top-3 right-3 text-purple-700 text-3xl"
+        onClick={() => setModalDetails(false)}
+      />
+      <h2 className="text-4xl font-bold text-white mb-3 mt-3">
+        {authority.name}
+      </h2>
+      <p className="text-center text-gray-200 text-base sm:text-lg leading-relaxed max-w-xl mb-3 mt-3">
+        {authority.description}
+      </p>
+      <p className="bg-purple-700 text-white font-medium rounded-full px-4 py-2 m-3">
+        {getAuthoritieLabel(authority.type)}
+      </p>
+    </div>
+  );
+}

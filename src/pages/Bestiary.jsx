@@ -3,8 +3,10 @@ import BackButton from "../components/BackButton.jsx";
 import SearchBar from "../components/SearchBar.jsx";
 import DropDownList from "../components/DropDownList.jsx";
 import AuthorityCategory from "../components/AuthorityCategory.jsx";
+import Modal from "../components/Modal.jsx";
 import { getAuthoritieLabel } from "../utils/utils.js";
 import useDocumentTitle from "../hooks/useDocumentTitle";
+import AuthorityDetailsModal from "../components/AuthorityDetailsModal.jsx";
 
 export default function Bestiary() {
   // Only if we do not put a custom bar
@@ -19,7 +21,9 @@ export default function Bestiary() {
     { value: "DGESIP", label: getAuthoritieLabel("DGESIP") },
   ];
 
+  const [modalDetails, setModalDetails] = useState(false);
   const [data, setData] = useState([]);
+  const [selectedAuthority, setSelectedAuthority] = useState(null);
   const [searchText, setSearchText] = useState("");
   const [selectedType, setSelectedType] = useState(authorities_types[0].value);
 
@@ -57,6 +61,23 @@ export default function Bestiary() {
     );
   };
 
+  useEffect(() => {
+    if (modalDetails) {
+      document.body.classList.add("no-scroll");
+    } else {
+      document.body.classList.remove("no-scroll");
+    }
+
+    return () => {
+      document.body.classList.remove("no-scroll");
+    };
+  }, [modalDetails]);
+
+  const handleItemClick = (id) => {
+    setSelectedAuthority(data.find((item) => item.id === id));
+    setModalDetails(true);
+  };
+
   const separateAuthoritiesByTypes = (data) => {
     const authorities = {};
     data.forEach((item) => {
@@ -71,7 +92,7 @@ export default function Bestiary() {
   const authorities = separateAuthoritiesByTypes(data);
 
   return (
-    <div className="flex flex-col items-center bg-gradient-to-br from-zinc-900 to-purple-900">
+    <div className="flex flex-col items-center bg-gradient-to-br from-zinc-900 to-purple-900 min-h-screen">
       <BackButton destination="/" />
       <SearchBar value={searchText} onChange={setSearchText} />
       <DropDownList
@@ -81,9 +102,23 @@ export default function Bestiary() {
       />
       <div className="m-4 grid grid-cols-1 gap-4">
         {Object.keys(authorities).map((type) => (
-          <AuthorityCategory type={type} data={authorities[type]} key={type} />
+          <AuthorityCategory
+            type={type}
+            data={authorities[type]}
+            handleItemClick={handleItemClick}
+            key={type}
+          />
         ))}
       </div>
+
+      {modalDetails && (
+        <Modal>
+          <AuthorityDetailsModal
+            authority={selectedAuthority}
+            setModalDetails={setModalDetails}
+          />
+        </Modal>
+      )}
     </div>
   );
 }
