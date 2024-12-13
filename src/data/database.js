@@ -589,6 +589,57 @@ const database = {
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
+    {
+      id: crypto.randomUUID(),
+      name: "Stéphanie MARCHAND-MARION",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Severine Barandon",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "David Cochard",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
     // Establishment authorities
     {
       id: crypto.randomUUID(),
@@ -845,6 +896,57 @@ const database = {
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
+    {
+      id: crypto.randomUUID(),
+      name: "Département des Sciences Archéologiques",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR des Sciences médicales",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Institut des Sciences de la Vigne et du Vin",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
     // University authorities
     {
       id: crypto.randomUUID(),
@@ -931,6 +1033,23 @@ const database = {
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
+    {
+      id: crypto.randomUUID(),
+      name: "Université de Bordeaux",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
     // Rectorate authorities
     {
       id: crypto.randomUUID(),
@@ -1003,6 +1122,23 @@ const database = {
     {
       id: crypto.randomUUID(),
       name: "Académie de Bretagne",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie de Nouvelle Aquitaine",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_paris_cite.jpg", // link to image
       description: "",
@@ -1184,6 +1320,28 @@ const database = {
       color: "green",
       responsible_authority: null,
     },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence : Sciences de la vigne et du vin",
+      description: "guide dans les mondes videoludiques",
+      color: "purple",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Diplôme d'Etat : de sage-femme":"Severine Barandon",
+      description:
+        "mettre en oeuvre des scènes de jeux-vidéos pour offrir la meilleur immersion",
+      color: "green",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master : Archéologie, sciences pour l'archéologie",
+      description: " étudier comment des êtres humanoïdes pourraient se nourir",
+      color: "green",
+      responsible_authority: null,
+    },
   ],
 };
 const higherAuthorities = {
@@ -1227,6 +1385,24 @@ const higherAuthorities = {
   "Ecole Nationale Supérieure d'Audiovisuel": "Université Toulouse Jean Jaurès",
   "Université Toulouse Jean Jaurès": "Académie d'Occitanie",
   "Académie d'Occitanie": "HCERES",
+  // Rennes
+  "Luca Paltrinieri": "UFR de Philosophie",
+  "Xavier VOLMERANGE": "Faculté de droit et de science politique",
+  "Odile SERGENT": "Faculté des Sciences pharmaceutiques et biologiques",
+  "UFR de Philosophie": "Université de Rennes",
+  "Faculté de droit et de science politique": "Université de Rennes",
+  "Faculté des Sciences pharmaceutiques et biologiques": "Université de Rennes",
+  "Université de Rennes": "Académie de Bretagne",
+  "Académie de Bretagne": "HCERES",
+  // Bordeaux
+  "Stéphanie MARCHAND-MARION": "Institut des Sciences de la Vigne et du Vin",
+  "Severine Barandon": "UFR des Sciences médicales",
+  "David Cochard": "Département des Sciences Archéologiques",
+  "Institut des Sciences de la Vigne et du Vin": "Université de Bordeaux",
+  "UFR des Sciences médicales": "Université de Bordeaux",
+  "Département des Sciences Archéologiques": "Université de Bordeaux",
+  "Université de Bordeaux": "Académie de Nouvelle Aquitaine",
+  "Académie de Nouvelle Aquitaine": "HCERES",
   // Nationnal
   HCERES: "DGESIP",
 };
@@ -1247,6 +1423,13 @@ const responsibleAuthorities = {
   "Master 1 REX": "Isabelle Labrouillère",
   "Licence 3 Sociologie et Anthropologie de l’Alimentation":
     "Christophe SERRA-MALLOL",
+  "Licence Philosophie, parcours Généraliste": "Luca Paltrinieri",
+  "Licence mention Droit, parcours Juriste Franco-Allemand":
+    "Xavier VOLMERANGE",
+  "Diplôme de formation générale en sciences pharmaceutiques": "Odile SERGENT",
+  "Licence : Sciences de la vigne et du vin": "Stéphanie MARCHAND-MARION",
+  "Diplôme d'Etat : de sage-femme": "Severine Barandon",
+  "Master : Archéologie, sciences pour l'archéologie": "David Cochard",
 };
 
 // Set the higher_instance property of each authority
