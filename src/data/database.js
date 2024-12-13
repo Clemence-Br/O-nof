@@ -300,7 +300,17 @@ const database = {
       description:
         "M. Maugrey est connu à travers le monde pour son excentricité, il tire de cette dernière la meilleure partie afin de vous fournir le meilleur enseignement possible",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -310,7 +320,17 @@ const database = {
       description:
         "La divination est une discipline trop méconnu vous découvrirez avec elle comment lire l'avenir à travers les astres",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -320,7 +340,15 @@ const database = {
       description:
         "Ce professeur saura vous guider à travers le bon chemin pour devenir un dresseur respectueux de l'environnemnt",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -330,7 +358,15 @@ const database = {
       description:
         "Vous connaissez d'hors et déjà cet incroyable professeur qui brille autant par ces connaissances que par sa barbe",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -339,7 +375,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -348,7 +392,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -357,7 +409,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -366,7 +426,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -375,7 +443,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -384,7 +460,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -393,7 +477,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -402,7 +494,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -411,7 +511,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -420,7 +528,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [0, 1, 2, 3, 4, 5],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     // Establishment authorities
     {
@@ -430,7 +546,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -439,7 +563,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -448,7 +580,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -457,7 +597,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -466,7 +614,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -475,7 +631,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -484,7 +648,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -493,7 +665,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -502,7 +682,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -511,7 +699,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -520,7 +716,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -529,7 +733,15 @@ const database = {
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [6, 7, 8, 9, 10, 11],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     // University authorities
     {
@@ -539,7 +751,15 @@ const database = {
       image: "logo_unistra.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [12, 13, 14, 15, 16, 17],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -548,7 +768,15 @@ const database = {
       image: "logo_paris_cite.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [12, 13, 14, 15, 16, 17],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -557,7 +785,15 @@ const database = {
       image: "logo_paris_cite.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [12, 13, 14, 15, 16, 17],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -566,7 +802,15 @@ const database = {
       image: "logo_paris_cite.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [12, 13, 14, 15, 16, 17],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     // Rectorate authorities
     {
@@ -576,7 +820,15 @@ const database = {
       image: "logo_unistra.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [12, 13, 14, 15, 16, 17],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -585,7 +837,15 @@ const database = {
       image: "logo_paris_cite.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [12, 13, 14, 15, 16, 17],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -594,7 +854,15 @@ const database = {
       image: "logo_paris_cite.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [12, 13, 14, 15, 16, 17],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
@@ -603,7 +871,15 @@ const database = {
       image: "logo_paris_cite.jpg", // link to image
       description: "",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [12, 13, 14, 15, 16, 17],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     // HCERES authority | Only one because its a notional entity
     {
@@ -614,7 +890,15 @@ const database = {
       description:
         "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      cardsToGive: [24, 25, 26, 27, 28, 29],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
 
     // DGESIP authority | Only one because its a notional entity
@@ -625,7 +909,15 @@ const database = {
       image: "logo_dgesip.jpg", // link to image
       description:
         "Direction générale de l'enseignement supérieur et de l'insertion professionnelle",
-      cardsToGive: [30, 31, 32, 33, 34, 35],
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
   ],
   // Speciality
