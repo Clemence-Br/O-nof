@@ -780,6 +780,68 @@ const database = {
     },
   ],
 };
+const higherAuthorities = {
+  // Fun
+  "Alastor Maugrey": "Poudlard",
+  "Sibylle Trelawney": "Poudlard",
+  "Samuel Chen": "Céladopole",
+  Raak: "Université de la microfrancophonie",
+  "Université de la microfrancophonie": "Université du Listenbourg",
+  Poudlard: "Université du Listenbourg",
+  Céladopole: "Université du Listenbourg",
+  "Université du Listenbourg": "Académie du monde magique",
+  "Académie du monde magique": "HCERES",
+  // Strasbourg
+  "Frederic Trautmann": "Faculté de théologie catholique",
+  "Carlo Gasbarri": "UFR de mathématique et d'informatique",
+  Z: "IUT Robert Schuman",
+  "IUT Robert Schuman": "Unistra",
+  "UFR de mathématique et d'informatique": "Unistra",
+  "Faculté de théologie catholique": "Unistra",
+  Unistra: "Académie du Grand Est",
+  "Académie de Strasbourg": "HCERES",
+  // Artois
+  "Serge Chaumier": "UFR de Lettres et Arts",
+  "Amandine MERCIER": "UFR de Lettres et Arts",
+  "Delphine Hanquiez": "UFR d'Histoire Géographie Patrimoines",
+  "Véronique Vandenberghe": "UFR staps",
+  "Ludovic Chaveriat": "IUT de Béthune",
+  "UFR de Lettres et Arts": "Université d'Artois",
+  "UFR d'Histoire Géographie Patrimoines": "Université d'Artois",
+  "UFR staps": "Université d'Artois",
+  "IUT de Béthune": "Université d'Artois",
+  "Université d'Artois": "Académie des Hauts-de-France",
+  "Académie des Hauts-de-France": "HCERES",
+  // Toulouse
+  "Isabelle Labrouillère": "Ecole Nationale Supérieure d'Audiovisuel",
+  "Christophe SERRA-MALLOL":
+    "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
+  "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation":
+    "Université Toulouse Jean Jaurès",
+  "Ecole Nationale Supérieure d'Audiovisuel": "Université Toulouse Jean Jaurès",
+  "Université Toulouse Jean Jaurès": "Académie d'Occitanie",
+  "Académie d'Occitanie": "HCERES",
+  // Nationnal
+  HCERES: "DGESIP",
+};
+
+const responsibleAuthorities = {
+  "BUT pour devenir Aurore": "Alastor Maugrey",
+  "Master d'astrologie": "Sibylle Trelawney",
+  "BTS dresseur Pokemon": "Samuel Chen",
+  "Licence étude des micros nations": "Raak",
+  "BUT informatique": "Z",
+  "Licence Mathématiques": "Carlo Gasbarri",
+  "Licence Théologie catholique": "Frederic Trautmann",
+  "Master Expographie - Muséographie Ecoresponsable": "Serge Chaumier",
+  "Licence Arts du spectacle": "Amandine MERCIER",
+  "LP Guide-conférencier : Monuments, musées et sites": "Delphine Hanquiez",
+  "Licence STAPS - Education et Motricité": "Véronique Vandenberghe",
+  "BUT Chimie": "Ludovic Chaveriat",
+  "Master 1 REX": "Isabelle Labrouillère",
+  "Licence 3 Sociologie et Anthropologie de l’Alimentation":
+    "Christophe SERRA-MALLOL",
+};
 
 // Set the higher_instance property of each authority
 database.university_authorities.forEach((authority) => {
