@@ -37,6 +37,31 @@ const higherAuthorities = {
     "Ecole Nationale Supérieure d'Audiovisuel":"Université Toulouse Jean Jaurès",
     "Université Toulouse Jean Jaurès":"Académie d'Occitanie",
     "Académie d'Occitanie":"HCERES",
+    // Rennes
+    "Luca Paltrinieri":"UFR de Philosophie",
+    "Xavier VOLMERANGE":"Faculté de droit et de science politique",  
+    "Odile SERGENT":"Faculté des Sciences pharmaceutiques et biologiques",
+    "UFR de Philosophie":"Université de Rennes",
+    "Faculté de droit et de science politique":"Université de Rennes",
+    "Faculté des Sciences pharmaceutiques et biologiques":"Université de Rennes",
+    "Université de Rennes":"Académie de Bretagne",
+    "Académie de Bretagne":"HCERES",
+    // Bordeaux
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
+    "":"",
     // Nationnal
     "HCERES": "DGESIP",
 };
@@ -56,5 +81,11 @@ const responsibleAuthorities = {
   "BUT Chimie":"Ludovic Chaveriat",
   "Master 1 REX":"Isabelle Labrouillère",
   "Licence 3 Sociologie et Anthropologie de l’Alimentation":"Christophe SERRA-MALLOL",
+  
+  "Licence Philosophie, parcours Généraliste":"Luca Paltrinieri",
+  "Licence mention Droit, parcours Juriste Franco-Allemand":"Xavier VOLMERANGE",
+  "Diplôme de formation générale en sciences pharmaceutiques":"Odile SERGENT",
+  "":"",
+  "":"",
+  "":"",
 };
-    

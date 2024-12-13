@@ -538,6 +538,57 @@ const database = {
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
+    {
+      id: crypto.randomUUID(),
+      name: "Odile SERGENT",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Xavier VOLMERANGE",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Luca Paltrinieri",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
     // Establishment authorities
     {
       id: crypto.randomUUID(),
@@ -728,7 +779,58 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: " Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
+      name: "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Faculté des Sciences pharmaceutiques et biologiques",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Faculté de droit et de science politique",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR de Philosophie",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
@@ -812,6 +914,23 @@ const database = {
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
+    {
+      id: crypto.randomUUID(),
+      name: "Université de Rennes",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
     // Rectorate authorities
     {
       id: crypto.randomUUID(),
@@ -867,6 +986,23 @@ const database = {
     {
       id: crypto.randomUUID(),
       name: "Académie d'Occitanie",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_paris_cite.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie de Bretagne",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_paris_cite.jpg", // link to image
       description: "",
@@ -1026,48 +1162,26 @@ const database = {
       color: "green",
       responsible_authority: null,
     },
-    //
     {
       id: crypto.randomUUID(),
-      name: "licence sur le nihilisme",
-      description: "etudier les causes de la perte de motivation des individus",
-      color: "yellow",
-      responsible_authority: null,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "licence de critiques européennes",
-      description: "découvrez comment les directives européennes nous ... ",
-      color: "yellow",
-      responsible_authority: null,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "licence pour lutter contre les lobbies",
-      description: "apprennez à tenir une pharmacie loin de big pharma",
-      color: "yellow",
-      responsible_authority: null,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "licence sciences du cidre",
-      description: "le cidre c'est sous côté en vrai",
+      name: "Licence Philosophie, parcours Généraliste",
+      description: "guide dans les mondes videoludiques",
       color: "purple",
       responsible_authority: null,
     },
     {
       id: crypto.randomUUID(),
-      name: "licence techniques ancestrales",
-      description: " venir découvrir les techniques utilisés il y a longtemps",
-      color: "purple",
-      responsible_authority: null,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "master spécialisé théorie des grands bâtisseurs",
+      name: "Licence mention Droit, parcours Juriste Franco-Allemand",
       description:
-        "etudiez la théorie que la Terre a deja connu une civilisation aussi avancé que la notre",
-      color: "purple",
+        "mettre en oeuvre des scènes de jeux-vidéos pour offrir la meilleur immersion",
+      color: "green",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Diplôme de formation générale en sciences pharmaceutiques",
+      description: " étudier comment des êtres humanoïdes pourraient se nourir",
+      color: "green",
       responsible_authority: null,
     },
   ],
