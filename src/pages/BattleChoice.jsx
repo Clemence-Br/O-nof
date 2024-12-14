@@ -64,25 +64,31 @@ export default function BattleChoice() {
       </h1>
       <AuthorityBattlePanel authorities={authorities} />
 
-      <h3 className="text-white font-bold mt-4">Ma séléction :</h3>
-      <div className="flex flex-wrap gap-4 border-2 border-sky-500 rounded-lg p-4 m-4">
-        {deck.map((card) => (
-          <CardLibrary key={card.id} {...card} />
-        ))}
+      <div className="flex flex-col items-start justify-center">
+        <h3 className="text-white font-bold mt-4 ml-4">Ma séléction :</h3>
+        <div className="flex flex-wrap gap-3 border-2 border-sky-500 rounded-lg p-4 m-4">
+          {deck.map((card) => (
+            <CardLibrary key={card.id} {...card} />
+          ))}
+        </div>
       </div>
 
-      <button
-        className={`absolute bottom-0 text-white py-1 px-2 rounded m-4 ${
-          stock.length === 0 ? "bg-gray-500 cursor-default" : "bg-pink-600"
-        }`}
-        onClick={() => {
-          if (stock.length !== 0) {
-            navigate("/library");
-          }
-        }}
-      >
-        Gérer ma séléction
-      </button>
+      <div className="flex justify-end w-full">
+        <button
+          className={`relative text-white py-1 px-2 rounded m-4 mt-0 ${
+            stock.length === 0
+              ? "bg-gray-500 cursor-default"
+              : "bg-pink-600 animate-pulse"
+          }`}
+          onClick={() => {
+            if (stock.length !== 0) {
+              navigate("/library");
+            }
+          }}
+        >
+          Gérer ma séléction
+        </button>
+      </div>
       <button
         className="absolute bottom-0 left-0 text-white bg-red-500 py-1 px-2 rounded m-4"
         onClick={() => setModalExitOpen(true)}
