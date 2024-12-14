@@ -1,6 +1,10 @@
 import React, { useState } from "react";
 import Checkbox from "./Checkbox.jsx";
 
+/**
+ * SoundPanel component renders a UI for controlling sound settings.
+ * @returns {JSX.Element} The SoundPanel component.
+ */
 export default function SoundPanel() {
   const playSound = () => {
     console.log("Jouer un son");

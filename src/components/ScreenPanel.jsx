@@ -2,6 +2,17 @@ import React, { useEffect, useState } from "react";
 import Checkbox from "./Checkbox.jsx";
 import SaveButton from "./SaveButton.jsx";
 
+/**
+ * ScreenPanel component allows users to toggle fullscreen mode and select a screen resolution.
+ *
+ * @param {Object} props - The component props.
+ * @param {Object} props.settings - The current settings.
+ * @param {boolean} props.settings.fullscreen - The current fullscreen setting.
+ * @param {string} props.settings.resolution - The current screen resolution setting.
+ * @param {Function} props.saveSettings - Function to save the updated settings.
+ *
+ * @returns {JSX.Element} The ScreenPanel component.
+ */
 export default function ScreenPanel({ settings, saveSettings }) {
   const [isFullScreen, setIsFullScreen] = useState(settings.fullscreen);
   const [selectedResolution, setSelectedResolution] = useState(

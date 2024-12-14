@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import { Link } from "react-router-dom";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import SettingsMenu from "../components/SettingsMenu.jsx";
 import ScreenPanel from "../components/ScreenPanel.jsx";
@@ -7,6 +6,11 @@ import SoundPanel from "../components/SoundPanel.jsx";
 import KeyboardControlsPanel from "../components/KeyboardControlsPanel.jsx";
 import BackButton from "../components/BackButton.jsx";
 
+/**
+ * Settings component that renders the settings page.
+ *
+ * @returns {JSX.Element} The rendered settings page.
+ */
 export default function Settings() {
   // Only if we do not put a custom bar
   useDocumentTitle("Paramètres");
@@ -16,6 +20,12 @@ export default function Settings() {
 
   const settings = window.api.getSettings();
 
+  /**
+   * Returns the appropriate panel component based on the provided panel name.
+   *
+   * @param {"screen" | "sound" | "keyboard_controls"} panelOpen - The name of the panel to open
+   * @returns {JSX.Element} The corresponding panel component or a default message if the panel name is unknown.
+   */
   const getPanelScreen = (panelOpen) => {
     switch (panelOpen) {
       case "screen":

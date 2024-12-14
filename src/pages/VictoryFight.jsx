@@ -2,6 +2,12 @@ import React from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import Modal from "../components/Modal.jsx";
 
+/**
+ * VictoryFight component displays the victory message and a button to navigate
+ * based on the game state.
+ *
+ * @returns {JSX.Element} The rendered component.
+ */
 export default function VictoryFight() {
   const { fightId } = useParams();
   const navigate = useNavigate();

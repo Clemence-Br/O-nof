@@ -1,5 +1,14 @@
 import React from "react";
 
+/**
+ * Checkbox component renders a labeled checkbox input.
+ *
+ * @param {Object} props - The component props.
+ * @param {string} props.label - The label for the checkbox.
+ * @param {boolean} props.value - The checked state of the checkbox.
+ * @param {function} props.onChange - The function to call when the checkbox state changes.
+ * @returns {JSX.Element} The rendered checkbox component.
+ */
 export default function Checkbox({ label, value, onChange }) {
   return (
     <div className="flex">

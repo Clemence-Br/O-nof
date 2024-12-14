@@ -2,6 +2,12 @@ import React from "react";
 import BackButton from "../components/BackButton.jsx";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 
+/**
+ * Credit component displays the credits for the application.
+ * Shows the developers and technologies used.
+ *
+ * @returns {JSX.Element} The rendered component.
+ */
 export default function Credit() {
   // Only if we do not put a custom bar
   useDocumentTitle("Crédit");

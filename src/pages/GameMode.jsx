@@ -6,7 +6,19 @@ import DiplomasGrid from "../components/DiplomasGrid.jsx";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import ActionConsole from "../components/ActionConsole.jsx";
 
-export default function ModeSelection() {
+/**
+ * GameMode component that allows users to select a university diploma and start creating a formation.
+ *
+ * @returns {JSX.Element} The rendered component.
+ *
+ * @description
+ * This component fetches the list of university diplomas from the database and allows the user to select one.
+ * It displays the diplomas in a grid and shows the description of the selected diploma.
+ * When the user clicks the link to start creating the formation, it shuffles the authorities and stores the necessary data in sessionStorage.
+ *
+ * @returns {JSX.Element} The rendered component.
+ */
+export default function GameMode() {
   useDocumentTitle("GameMode");
 
   const diplomas = window.api.selectFromDatabase({
@@ -39,12 +51,6 @@ export default function ModeSelection() {
             .description
         }
       />
-      {/* <div className="font-bold text-lg text-white mt-4 mb-1">
-        {
-          diplomas.filter((diploma) => diploma.id === selectedDiploma)[0]
-            .description
-        }
-      </div> */}
       <Link
         to="/battle_choice"
         className="cursor-pointer bg-blue-600 hover:bg-blue-700 text-white text-lg font-bold py-2 px-4 rounded mt-4"
@@ -53,6 +59,7 @@ export default function ModeSelection() {
             diploma: selectedDiploma,
           });
 
+          // Shuffle the authorities id to randomize their order
           const shuffledAuthoritiesId = authorities
             .map((authority) => authority.authorityId)
             .sort(() => Math.random() - 0.5);
@@ -69,7 +76,7 @@ export default function ModeSelection() {
             "gameModeDeckStock",
             JSON.stringify({
               deck: [0, 1, 2, 3, 4, 5, 6, 7, 8],
-              stock: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+              stock: [],
             })
           );
         }}

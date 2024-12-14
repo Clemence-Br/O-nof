@@ -8,6 +8,11 @@ import { getAuthoritieLabel } from "../utils/utils.js";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import AuthorityDetailsModal from "../components/AuthorityDetailsModal.jsx";
 
+/**
+ * Bestiary component that displays a list of university authorities with search and filter functionalities.
+ *
+ * @returns {JSX.Element} The rendered component.
+ */
 export default function Bestiary() {
   // Only if we do not put a custom bar
   useDocumentTitle("Les institutions");

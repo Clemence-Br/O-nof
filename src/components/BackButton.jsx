@@ -3,6 +3,13 @@ import { Link } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowLeft } from "@fortawesome/free-solid-svg-icons";
 
+/**
+ * BackButton component renders a link that navigates to the specified destination.
+ *
+ * @param {Object} props - The component props.
+ * @param {string} props.destination - The path to navigate to when the button is clicked.
+ * @returns {JSX.Element} The rendered BackButton component.
+ */
 export default function BackButton({ destination }) {
   return (
     // Back to the previous page

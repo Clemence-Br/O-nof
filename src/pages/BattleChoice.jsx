@@ -4,9 +4,16 @@ import AuthorityBattlePanel from "../components/AuthorityBattlePanel.jsx";
 import Modal from "../components/Modal.jsx";
 import ExitBattleChoiceModal from "../components/ExitBattleChoiceModal.jsx";
 import { useNavigate } from "react-router-dom";
+import CardLibrary from "../components/CardLibrary.jsx";
 
+/**
+ * BattleChoice component renders the battle choice screen where users can select an institution to present their project.
+ * It fetches game mode data and authorities from session storage and database respectively.
+ * It also displays the user's selected deck and provides options to abandon the game.
+ *
+ * @returns {JSX.Element} The BattleChoice component.
+ */
 export default function BattleChoice() {
-  // Only if we do not put a custom bar
   useDocumentTitle("BattleChoice");
 
   const navigate = useNavigate();
@@ -34,15 +41,39 @@ export default function BattleChoice() {
       defeat: authoritiesAlreadyDefeat[authoritiesId.indexOf(authority.id)],
     }));
 
+  const gameModeDeckStock = JSON.parse(
+    sessionStorage.getItem("gameModeDeckStock")
+  );
+
+  const deck = window.api.selectFromDatabase({
+    table: "cards",
+    selectedColumns: null,
+    condition: [
+      {
+        column: "id",
+        value: gameModeDeckStock.deck,
+        comparisonFunction: "inTest",
+      },
+    ],
+  });
+
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <h1 className="text-white">
-        Choisisez l'instance que vous voulez affronter
+      <h1 className="text-white font-bold mb-4">
+        A quelle institution voulez-vous présenter votre projet ?
       </h1>
       <AuthorityBattlePanel authorities={authorities} />
+
+      <h3 className="text-white font-bold mt-4">Ma séléction :</h3>
+      <div className="flex flex-wrap gap-4 border-2 border-sky-500 rounded-lg p-4 m-4">
+        {deck.map((card) => (
+          <CardLibrary key={card.id} {...card} />
+        ))}
+      </div>
+
       <button
         className={`absolute bottom-0 text-white py-1 px-2 rounded m-4 ${
-          stock.length === 0 ? "bg-gray-500 cursor-default" : "bg-blue-500"
+          stock.length === 0 ? "bg-gray-500 cursor-default" : "bg-pink-600"
         }`}
         onClick={() => {
           if (stock.length !== 0) {

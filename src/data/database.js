@@ -11,7 +11,6 @@ import {
 
 const database = {
   cards: [
-    // Card with specific value for testing only | Will be removed in the final version
     {
       id: 0,
       name: "ONE",
