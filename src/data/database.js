@@ -407,6 +407,7 @@ const database = {
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
         "Ce professeur saura vous guider à travers le bon chemin pour devenir un dresseur respectueux de l'environnemnt",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -424,6 +425,7 @@ const database = {
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
         "Vous connaissez d'hors et déjà cet incroyable professeur qui brille autant par ces connaissances que par sa barbe",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -440,6 +442,7 @@ const database = {
       name: "Frederic Trautmann",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -456,6 +459,7 @@ const database = {
       name: "Carlo Gasbarri",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -472,6 +476,7 @@ const database = {
       name: "Z",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -488,6 +493,7 @@ const database = {
       name: "Amandine MERCIER",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -504,6 +510,7 @@ const database = {
       name: "Delphine Hanquiez",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -520,6 +527,7 @@ const database = {
       name: "Serge Chaumier",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -536,6 +544,7 @@ const database = {
       name: "Véronique Vandenberghe",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -552,6 +561,7 @@ const database = {
       name: "Ludovic Chaveriat",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -568,6 +578,7 @@ const database = {
       name: "Isabelle Labrouillère",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -584,6 +595,7 @@ const database = {
       name: "Christophe SERRA-MALLOL",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -600,6 +612,7 @@ const database = {
       name: "Odile SERGENT",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -616,6 +629,7 @@ const database = {
       name: "Xavier VOLMERANGE",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -632,6 +646,7 @@ const database = {
       name: "Luca Paltrinieri",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -648,6 +663,7 @@ const database = {
       name: "Stéphanie MARCHAND-MARION",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -664,6 +680,7 @@ const database = {
       name: "Severine Barandon",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -680,6 +697,7 @@ const database = {
       name: "David Cochard",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -696,6 +714,7 @@ const database = {
       name: "Pierre-Louis Teissedre",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -712,6 +731,7 @@ const database = {
       name: "Agnès Feurtet-Mazel",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -728,6 +748,7 @@ const database = {
       name: "Frédéric BAUDUER",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -744,6 +765,7 @@ const database = {
       name: "Yves LE DREAN",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -762,6 +784,7 @@ const database = {
       name: "Poudlard",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -778,6 +801,7 @@ const database = {
       name: "Céladopole",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -794,6 +818,7 @@ const database = {
       name: "Université de la microfrancophonie",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -810,6 +835,7 @@ const database = {
       name: "IUT Robert Schuman",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -826,6 +852,7 @@ const database = {
       name: "Faculté de théologie catholique",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -842,6 +869,7 @@ const database = {
       name: "UFR de mathématique et d'informatique",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -858,6 +886,7 @@ const database = {
       name: "UFR de Lettres et Arts",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -874,6 +903,7 @@ const database = {
       name: "UFR d'Histoire Géographie Patrimoines",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -890,6 +920,7 @@ const database = {
       name: "UFR staps",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -906,6 +937,7 @@ const database = {
       name: "IUT de Béthune",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -922,6 +954,7 @@ const database = {
       name: "Ecole Nationale Supérieure d'Audiovisuel",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -938,6 +971,7 @@ const database = {
       name: "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -954,6 +988,7 @@ const database = {
       name: "Faculté des Sciences pharmaceutiques et biologiques",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -970,6 +1005,7 @@ const database = {
       name: "Faculté de droit et de science politique",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -986,6 +1022,7 @@ const database = {
       name: "UFR de Philosophie",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1002,6 +1039,7 @@ const database = {
       name: "Département des Sciences Archéologiques",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1018,6 +1056,7 @@ const database = {
       name: "UFR des Sciences médicales",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1034,6 +1073,7 @@ const database = {
       name: "Institut des Sciences de la Vigne et du Vin",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1050,6 +1090,7 @@ const database = {
       name: "UFR Sciences de la vie & de l'environnement",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1066,6 +1107,7 @@ const database = {
       name: "Unité de formation de sciences chimiques",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1082,6 +1124,7 @@ const database = {
       name: "Institut du Thermalisme Campus Santé Dax",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1100,6 +1143,7 @@ const database = {
       name: "Unistra",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 150,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1116,6 +1160,7 @@ const database = {
       name: "Université d'Artois",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 150,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1132,6 +1177,7 @@ const database = {
       name: "Université du Listenbourg",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 150,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1148,6 +1194,7 @@ const database = {
       name: "Université Toulouse Jean Jaurès",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 150,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1164,6 +1211,7 @@ const database = {
       name: "Université de Rennes",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 150,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1180,6 +1228,7 @@ const database = {
       name: "Université de Bordeaux",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 150,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1198,6 +1247,7 @@ const database = {
       name: "Académie du monde magique",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1214,6 +1264,7 @@ const database = {
       name: "Académie de Strasbourg",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1230,6 +1281,7 @@ const database = {
       name: "Académie des Hauts-de-France",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1246,6 +1298,7 @@ const database = {
       name: "Académie d'Occitanie",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1262,6 +1315,7 @@ const database = {
       name: "Académie de Bretagne",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1278,6 +1332,7 @@ const database = {
       name: "Académie de Nouvelle Aquitaine",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1297,6 +1352,7 @@ const database = {
       type: "HCERES", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
         "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur",
+      persuasionNeeded: 250,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
@@ -1316,6 +1372,7 @@ const database = {
       type: "DGESIP", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
         "Direction générale de l'enseignement supérieur et de l'insertion professionnelle",
+      persuasionNeeded: 300,
       damage_coefficient_table: {
         money: 2,
         student: 1,
