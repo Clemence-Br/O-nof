@@ -1,103 +1,41 @@
-Lien web :
+Sources : 
 
-https://www.unistra.fr/
-https://www.univ-artois.fr/
+Nous
+Nous
+Nous
+Nous
+Nous
 
-https://www.ensav.fr/formations/licences/licence-3-generaliste/
-https://www.isthia.fr/formation/licence-3-saa/
+https://iut-bethune.univ-artois.fr/?page_id=4163
+https://mathinfo.unistra.fr/formations/licence/mathematiques/?tab=presentation
+https://biologie.u-bordeaux.fr/formation/master/master-toxicologie-et-eco-toxicologie
+https://www.isvv.u-bordeaux.fr/fr/diplome-national-doenologue.html
+https://www.isvv.u-bordeaux.fr/fr/licence-sciences-de-la-vigne-et-du-vin.html
 
-https://www.irset.org/fr/formation-initiale#p-594
-https://philo.univ-rennes.fr/la-licence-de-philosophie-de-luniversite-de-rennes
-https://iode.univ-rennes.fr/presentation-de-linstitut-de-louest-droit-et-europe-iode
+https://formations.univ-artois.fr/fr/formations/feuilleter-le-catalogue/licence-lmd-XA/licence-staps-education-et-motricite-LJ6UH688.html
+https://formations.univ-rennes.fr/parcours/licence-mention-sciences-de-la-vie-parcours-biologie-moleculaire-cellulaire-et-physiologie
+https://formations.unistra.fr/fr/formations/licence-LIG/licence-theologie-catholique-ME25.html
+https://www.univ-tlse2.fr/accueil/formation-insertion/licence-sociologie-et-anthropologie-de-lalimentation
+https://formations.univ-rennes.fr/parcours/licence-mention-philosophie
 
-https://formations.u-bordeaux.fr/#/details-formation?type=formation&id=43459
-https://formations.u-bordeaux.fr/#/details-formation?type=formation&id=21886    
-https://formations.u-bordeaux.fr/#/details-formation?type=formation&id=117
+https://biologie.u-bordeaux.fr/formation/master/master-archeologie-sciences-pour-larcheologie
+https://sante.u-bordeaux.fr/Formation-continue/Diplomes-d-universite/DU-DIU-Thermalisme
+https://formations.univ-rennes.fr/diplome-de-formation-generale-en-sciences-pharmaceutiques-dfgsp
+https://sante.u-bordeaux.fr/Espace-etudiant/Tout-sur-vos-etudes/Maieutique-sage-femme
+https://formations.univ-artois.fr/fr/formations/feuilleter-le-catalogue/master-lmd-XB/master-expographie-museographie-ecoresponsable-LJ6WGYZJ.html
 
+https://www.lettres.univ-artois.fr/sites/default/files/2024-12/fiche_licence_Arts%20du%20spectacle_2024_BD.pdf
+https://formations.univ-artois.fr/fr/formations/feuilleter-le-catalogue/licence-professionnelle-23/lp-guide-conferencier-monuments-musees-et-sites-LJ6VHVZM.html
+https://www.ensav.fr/formations/masters/master-1-rex/
+https://formations.univ-rennes.fr/parcours/licence-mention-droit-parcours-juriste-franco-allemand-jfa
 
-Instance au niveau du rectorat
-https://www.enseignementsup-recherche.gouv.fr/fr/le-reseau-des-drari
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 code couleur : 
-orange : magique
-pink : iut
-purple : science
-green : art, lettre, langue
-blue: science humaine et sociale
-red : autres
 
-/*
-Académie du monde magique :
-  suniversite des moldu
-    poudlard
-        -> maugrey fol oeil 
-            BUT pour devenir Aurore : Il faut d'abord avoir validé la BUSE et avoir reçu la mention excellente à l'ASPIC et un casier judiciaire vierge
-        -> Sibylle Trelawney
-              Master d'astrologie : Dis moi quand tu es né je te dirai qui tu es
-    celadopole    
-        -> Samuel Chen 
-            BTS dresseur Pokemon : prépare toi à intégrer la pègre 
-
-unistra :
-  iutrs : 
-    departement informatique -> z
-        BUT informatique
-
-  ufr de mathinfo :
-    departement mathématique -> Olivier Guichard
-        licence math quotidienne : application des maths dans la vie quotidienne
-  
-  Faculté de théologie catholique :
-    ipr -> Dumas Bertrand
-        licence de théologie Shintoïste : partez à la découverte d'une nouvelle religion au fil de son histoire
-
-
-artois :
-  ufr de lettres et arts :
-    Centre de recherche en linguistique française et en didactique du français -> Jean-Marc MANGIANTE
-        licence de langues régionales : les dérives didactiques des langues regionales
-    arts du spectacle -> Martine LAVAUD 
-        licence Monsieur Loyal : devenir monsieur loyal
-    centre de recherche grammatica ->  Jean-Marc Mangiante 
-        licence création de langues: etudes approndie des langues créées
-  ufr staps : 
-    entrainement sportif -> Anne Lejot 
-        licence avoir une vie sédentaire et en bonne santé: mettre en place des entrainements pour être sédentaire
-  ufr histoire
-    LP Guide-conférencier : Monuments, musées et sites -> Delphine Hanquiez 
-        licence guide touristique viédoludique: guide dans les mondes videoludiques
-    Licence Géographie et aménagement -> Jérôme LAGEISTE 
-        licence étude des micros nations: comment les micros nations font-elles pour naître
-
-ut2j : 
-  ensav : 
-    licence généraliste -> Amanda Robles :
-        licence mise en oeuvre d'une scène vidéoludique : mettre en oeuvre des scènes de jeux-vidéos pour offrir la meilleur immersion
-  Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation : 
-    Licence 3 Sociologie et Anthropologie de l’Alimentation (SAA) -> Christophe SERRA-MALLOL : 
-        licence alimentation des humanoïdes : étudier comment des êtres humanoïdes pourraient se nourir
-
-rennes : 
-  ufr de philosophie : 
-    licence de philosophie -> Luca Paltrinieri : 
-        licence sur le nihilisme : etudier les causes de la perte de motivation des individus
-  Faculté de droit et de science politique : 
-    Institut de l'Ouest : Droit et Europe (IODE) -> MOISDON-CHATAIGNER Sylvie
-        licence de critique européen : découvrez comment les directives européennes nous ...
-  Faculté de pharmacie :
-    Institut de recherche en santé, environnement et travail -> Eric Bellissant
-        licence pour lutter contre les lobbies :   apprennez à tenir une pharmacie loin de big pharma
-
-bordeux : 
-  Institut des Sciences de la Vigne et du Vin : 
-    Licence Sciences de la vigne et du vin -> Stéphanie MARCHAND-MARION 
-        licence sciences du cidre : le cidre c'est sous côté en vrai
-
-  UFR des Sciences médicales Collège Sciences de la santé : 
-     Diplôme d'Etat : de sage-femme -> Severine Barandon
-           : venir découvrir les techniques utilisés il y a longtemps
-  
-  Collège Sciences et technologies : 
-     Master : Archéologie, sciences pour l'archéologie ->  David Cochard
-        master spécialisé théorie des grands bâtisseurs : etudiez la théorie que la Terre a deja connu une civilisation aussi avancé que la notre
-*/
+magique : amber-500
+iut : pink-300
+science : cyan-400
+médecine : green-500
+science sociale : teal-400
+autre : rose-600
