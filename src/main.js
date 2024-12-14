@@ -37,6 +37,7 @@ const createWindow = () => {
     ),
     autoHideMenuBar: true,
     fullscreen: store.get("settings", true).fullscreen,
+    icon: path.join(__dirname, "assets/icons/icon.png"),
     webPreferences: {
       preload: MAIN_WINDOW_PRELOAD_WEBPACK_ENTRY,
     },

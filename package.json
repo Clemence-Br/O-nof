@@ -1,8 +1,9 @@
 {
-  "name": "app-test",
-  "productName": "app-test",
+  "name": "onof",
+  "productName": "O'nof",
   "version": "1.0.0",
   "description": "My Electron application description",
+  "icon": "src/assets/icon.ico",
   "main": ".webpack/main",
   "scripts": {
     "start": "electron-forge start",
