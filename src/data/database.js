@@ -640,6 +640,74 @@ const database = {
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
+    {
+      id: crypto.randomUUID(),
+      name: "Pierre-Louis Teissedre",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Agnès Feurtet-Mazel",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Frédéric BAUDUER",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Yves LE DREAN",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
     // Establishment authorities
     {
       id: crypto.randomUUID(),
@@ -933,6 +1001,57 @@ const database = {
     {
       id: crypto.randomUUID(),
       name: "Institut des Sciences de la Vigne et du Vin",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR Sciences de la vie & de l'environnement",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Unité de formation de sciences chimiques",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      image: "logo_iut_robert_schuman.jpg", // link to image
+      description: "",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Institut du Thermalisme Campus Santé Dax",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       image: "logo_iut_robert_schuman.jpg", // link to image
       description: "",
@@ -1329,7 +1448,7 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Diplôme d'Etat : de sage-femme":"Severine Barandon",
+      name: "Diplôme d'Etat : de sage-femme",
       description:
         "mettre en oeuvre des scènes de jeux-vidéos pour offrir la meilleur immersion",
       color: "green",
@@ -1338,6 +1457,34 @@ const database = {
     {
       id: crypto.randomUUID(),
       name: "Master : Archéologie, sciences pour l'archéologie",
+      description: " étudier comment des êtres humanoïdes pourraient se nourir",
+      color: "green",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Diplôme national d'oenologuee",
+      description: " étudier comment des êtres humanoïdes pourraient se nourir",
+      color: "green",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master : Toxicologie et éco-toxicologie",
+      description: " étudier comment des êtres humanoïdes pourraient se nourir",
+      color: "green",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Diplôme d'Université Pratique des Soins en Hydrothérapie",
+      description: " étudier comment des êtres humanoïdes pourraient se nourir",
+      color: "green",
+      responsible_authority: null,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "DoctoraLicence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet",
       description: " étudier comment des êtres humanoïdes pourraient se nourir",
       color: "green",
       responsible_authority: null,
@@ -1387,17 +1534,24 @@ const higherAuthorities = {
   "Académie d'Occitanie": "HCERES",
   // Rennes
   "Luca Paltrinieri": "UFR de Philosophie",
+  "Yves LE DREAN": "UFR Sciences de la vie & de l'environnement",
   "Xavier VOLMERANGE": "Faculté de droit et de science politique",
   "Odile SERGENT": "Faculté des Sciences pharmaceutiques et biologiques",
   "UFR de Philosophie": "Université de Rennes",
+  "UFR Sciences de la vie & de l'environnement": "Université de Rennes",
   "Faculté de droit et de science politique": "Université de Rennes",
   "Faculté des Sciences pharmaceutiques et biologiques": "Université de Rennes",
   "Université de Rennes": "Académie de Bretagne",
   "Académie de Bretagne": "HCERES",
   // Bordeaux
   "Stéphanie MARCHAND-MARION": "Institut des Sciences de la Vigne et du Vin",
+  "Pierre-Louis Teissedre": "Institut des Sciences de la Vigne et du Vin",
   "Severine Barandon": "UFR des Sciences médicales",
+  "Frédéric BAUDUER": "Institut du Thermalisme Campus Santé Dax",
   "David Cochard": "Département des Sciences Archéologiques",
+  "Agnès Feurtet-Mazel": "Unité de formation de sciences chimiques",
+  "Institut du Thermalisme Campus Santé Dax": "Université de Bordeaux",
+  "Unité de formation de sciences chimiques": "Université de Bordeaux",
   "Institut des Sciences de la Vigne et du Vin": "Université de Bordeaux",
   "UFR des Sciences médicales": "Université de Bordeaux",
   "Département des Sciences Archéologiques": "Université de Bordeaux",
@@ -1413,23 +1567,33 @@ const responsibleAuthorities = {
   "BTS dresseur Pokemon": "Samuel Chen",
   "Licence étude des micros nations": "Raak",
   "BUT informatique": "Z",
+
   "Licence Mathématiques": "Carlo Gasbarri",
   "Licence Théologie catholique": "Frederic Trautmann",
   "Master Expographie - Muséographie Ecoresponsable": "Serge Chaumier",
   "Licence Arts du spectacle": "Amandine MERCIER",
   "LP Guide-conférencier : Monuments, musées et sites": "Delphine Hanquiez",
+
   "Licence STAPS - Education et Motricité": "Véronique Vandenberghe",
   "BUT Chimie": "Ludovic Chaveriat",
   "Master 1 REX": "Isabelle Labrouillère",
   "Licence 3 Sociologie et Anthropologie de l’Alimentation":
     "Christophe SERRA-MALLOL",
   "Licence Philosophie, parcours Généraliste": "Luca Paltrinieri",
+
   "Licence mention Droit, parcours Juriste Franco-Allemand":
     "Xavier VOLMERANGE",
   "Diplôme de formation générale en sciences pharmaceutiques": "Odile SERGENT",
   "Licence : Sciences de la vigne et du vin": "Stéphanie MARCHAND-MARION",
   "Diplôme d'Etat : de sage-femme": "Severine Barandon",
   "Master : Archéologie, sciences pour l'archéologie": "David Cochard",
+
+  "Diplôme national d'oenologue": "Pierre-Louis Teissedre",
+  "Master : Toxicologie et éco-toxicologie": "Agnès Feurtet-Mazel",
+  "Diplôme d'Université Pratique des Soins en Hydrothérapie":
+    "Frédéric BAUDUER",
+  "DoctoraLicence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet":
+    "Yves LE DREAN",
 };
 
 // Set the higher_instance property of each authority
