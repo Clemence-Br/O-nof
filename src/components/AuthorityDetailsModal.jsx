@@ -3,6 +3,18 @@ import { getAuthoritieLabel } from "../utils/utils.js";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faXmark } from "@fortawesome/free-solid-svg-icons";
 
+/**
+ * AuthorityDetailsModal component displays detailed information about an authority.
+ *
+ * @component
+ * @param {Object} props - The component props.
+ * @param {Object} props.authority - The authority object containing details to display.
+ * @param {string} props.authority.name - The name of the authority.
+ * @param {string} props.authority.type - The type of the authority.
+ * @param {string} props.authority.description - The description of the authority.
+ * @param {Function} props.setModalDetails - Function to set the modal visibility state.
+ * @returns {JSX.Element} The rendered AuthorityDetailsModal component.
+ */
 export default function AuthorityDetailsModal({ authority, setModalDetails }) {
   return (
     <div className="relative flex flex-col items-center justify-center px-8 py-12 rounded-lg border-2 border-purple-700 bg-gradient-to-br from-zinc-900 to-purple-900">

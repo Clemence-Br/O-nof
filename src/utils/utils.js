@@ -1,3 +1,9 @@
+/**
+ * Returns the label corresponding to the given authority value.
+ *
+ * @param {"teaching_staff" | "establishment" | "university" | "rectorate" | "HCERES" | "DGESIP"} value - The value representing the authority.
+ * @returns {"Equipe pédagogique" | "Établissement" | "Université" | "Réctorat" | "HCERES" | "DGESIP" | "Label incorect"} The label corresponding to the given authority value.
+ */
 export const getAuthoritieLabel = (value) => {
   switch (value) {
     case "teaching_staff":
@@ -17,6 +23,82 @@ export const getAuthoritieLabel = (value) => {
   }
 };
 
+/**
+ * Returns the label corresponding to the given authority value.
+ *
+ * @param {"money" | "student" | "teacher" | "structure" | "employment_pool"} type - The type of the card.
+ * @returns {"Argent" | "Attractivité" | "Effectif" | "Infrastructure" | "Bassin d'emploi" | "Type inconnu"} The label corresponding to the given card type.
+ */
+export const getCardType = (type) => {
+  switch (type) {
+    case "money":
+      return "Argent";
+    case "student":
+      return "Attractivité";
+    case "teacher":
+      return "Effectif";
+    case "structure":
+      return "Infrastructure";
+    case "employment_pool":
+      return "Bassin d'emploi";
+    default:
+      return "Type inconnu";
+  }
+};
+
+/**
+ * Returns the corresponding border color class based on the provided type.
+ *
+ * @param {"money" | "student" | "teacher" | "structure" | "employment_pool"} type - The type of the card.
+ * @returns {"border-yellow-400" | "border-red-600" | "border-cyan-400" | "border-amber-500" | "border-green-400" | "border-grey-500"} The border color class corresponding to the provided type.
+ */
+export const getBorderColorType = (type) => {
+  switch (type) {
+    case "money":
+      return "border-yellow-400";
+    case "student":
+      return "border-red-600";
+    case "teacher":
+      return "border-cyan-400";
+    case "structure":
+      return "border-amber-500";
+    case "employment_pool":
+      return "border-green-400";
+    default:
+      return "border-grey-500";
+  }
+};
+
+/**
+ * Returns the corresponding text color class based on the provided type.
+ *
+ * @param {"money" | "student" | "teacher" | "structure" | "employment_pool"} type - The type of the card.
+ * @returns {"text-yellow-400" | "text-red-600" | "text-cyan-400" | "text-amber-500" | "text-green-400" | "text-grey-500"} The text color class corresponding to the provided type.
+ */
+export const getTextColorType = (type) => {
+  switch (type) {
+    case "money":
+      return "text-yellow-400";
+    case "student":
+      return "text-red-600";
+    case "teacher":
+      return "text-cyan-400";
+    case "structure":
+      return "text-amber-500";
+    case "employment_pool":
+      return "text-green-500";
+    default:
+      return "text-grey-500";
+  }
+};
+
+/**
+ * Retrieves the responsible authority and the five higher authorities for a given diploma.
+ *
+ * @param {Object} gameModeData - The data related to the game mode.
+ * @param {number} gameModeData.diploma - The ID of the diploma.
+ * @returns {{authorityId: number, nbCardsGiven: number, defeaded: string, cardsToGiveVictory: number[], cardsToGiveDefeat: number[]}[]} An array of uiversity authorities to fight against.
+ */
 export const getAuthorities = (gameModeData) => {
   const authorities = [];
 
@@ -72,41 +154,4 @@ export const getAuthorities = (gameModeData) => {
   //console.log(authorities);
 
   return authorities;
-};
-
-export const getDifficultyFromCustomCriteria = (criteria) => {
-  const isImpossible =
-    criteria.moneyCriteria === 0 ||
-    criteria.studentCriteria === 0 ||
-    criteria.employmentAreaCriteria === 0 ||
-    criteria.infrastructureCriteria === 0 ||
-    criteria.teacherCriteria === 0;
-  const isSur =
-    (criteria.moneyCriteria === 100 ||
-      criteria.studentCriteria === 100 ||
-      criteria.employmentAreaCriteria === 100 ||
-      criteria.infrastructureCriteria === 100 ||
-      criteria.teacherCriteria === 100) &&
-    !isImpossible;
-  let valCriteria =
-    criteria.moneyCriteria +
-    criteria.studentCriteria +
-    criteria.employmentAreaCriteria +
-    criteria.infrastructureCriteria +
-    criteria.teacherCriteria;
-  valCriteria += 50;
-  valCriteria = Math.floor(valCriteria / 100); // 0 to 5
-  if (valCriteria === 0 || isImpossible) {
-    return "Impossible";
-  } else if (valCriteria === 1) {
-    return "Extreme";
-  } else if (valCriteria === 2) {
-    return "Difficile";
-  } else if (valCriteria === 3) {
-    return "Moyen";
-  } else if (valCriteria === 4) {
-    return "Facile";
-  } else if (valCriteria === 5 || isSur) {
-    return "Sur";
-  }
 };

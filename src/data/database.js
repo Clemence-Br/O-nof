@@ -1,17 +1,32 @@
 import {
-  faScaleBalanced,
+  faWandSparkles,
+  faHatWizard,
+  faMobile,
+  faMapLocationDot,
   faCode,
+  faFlaskVial,
   faCalculator,
-  faComment,
-  faHelmetSafety,
+  faSkullCrossbones,
+  faWineGlass,
+  faLeaf,
+  faDumbbell,
   faAtom,
-  faEarthAmerica,
-  faCartShopping,
+  faCross,
+  faNutritionix,
+  faCommentDots,
+  faMagnifyingGlass,
+  faWater,
+  faStaffSnake,
+  faBaby,
+  faBuildingColumns,
+  faMasksTheater,
+  faCity,
+  faFilm,
+  faScaleBalanced,
 } from "@fortawesome/free-solid-svg-icons";
 
 const database = {
   cards: [
-    // Card with specific value for testing only | Will be removed in the final version
     {
       id: 0,
       name: "ONE",
@@ -350,11 +365,11 @@ const database = {
     // Teaching staff authorities
     {
       id: crypto.randomUUID(),
-      name: "Département Informatique de l'IUT Robert Schuman",
+      name: "Alastor Maugrey",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_iut_robert_schuman.jpg", // link to image
       description:
-        "Le département Informatique de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+        "M. Maugrey est connu à travers le monde pour son excentricité, il tire de cette dernière la meilleure partie afin de vous fournir le meilleur enseignement possible",
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -369,190 +384,395 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Département Techniques de Commercialisation de l'IUT Robert Schuman",
+      name: "Sibylle Trelawney",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_iut_robert_schuman.jpg", // link to image
       description:
-        "Le département Techniques de Commercialisation de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de la gestion des entreprises et des administrations. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 50,
+        "La divination est une discipline trop méconnu vous découvrirez avec elle comment lire l'avenir à travers les astres",
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 2,
-        teacher: 1,
-        structure: 1,
-        employment_pool: 0.5,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Département Information et Communication de l'IUT Robert Schuman",
-      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_iut_robert_schuman.jpg", // link to image
-      description:
-        "Le département Information et Communication de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de la communication. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 50,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 1,
-        teacher: 2,
-        structure: 1,
-        employment_pool: 0.5,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Département Génie Civil de l'IUT Robert Schuman",
-      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_iut_robert_schuman.jpg", // link to image
-      description:
-        "Le département Génie Civil de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines du génie civil. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 50,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 1,
-        teacher: 2,
-        structure: 1,
-        employment_pool: 0.5,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Département Chimie de l'IUT Robert Schuman",
-      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_iut_robert_schuman.jpg", // link to image
-      description:
-        "Le département Chimie de l'IUT Robert Schuman est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de la chimie. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 50,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 1,
-        teacher: 2,
-        structure: 1,
-        employment_pool: 0.5,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Département Informatique",
-      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_math_info_paris_cite.jpg", // link to image
-      description:
-        "Le département Informatique de l'UFR Mathématiques et Informatique de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de l'informatique. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 50,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 1,
-        teacher: 2,
-        structure: 1,
-        employment_pool: 0.5,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Département Mathématiques",
-      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_math_info_paris_cite.jpg", // link to image
-      description:
-        "Le département Mathématiques de l'UFR Mathématiques et Informatique de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines des mathématiques. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 50,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 0,
-        teacher: 1,
-        structure: 2,
-        employment_pool: 2,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Département Langues",
-      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_eila_paris_cite.jpg", // link to image
-      description:
-        "Le département Langues de l'UFR Études interculturelles de langues appliquées de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines des langues. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
         student: 1,
-        teacher: 1,
+        teacher: 0.5,
         structure: 1,
-        employment_pool: 0.5,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
-      name: "Département Information et Communication",
+      name: "Samuel Chen",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_sciences_sociales_strasbourg.jpg", // link to image
       description:
-        "Le département Information et Communication de l'UFR Sciences sociales de Strasbourg est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines de la communication. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+        "Ce professeur saura vous guider à travers le bon chemin pour devenir un dresseur respectueux de l'environnemnt",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
-        teacher: 2,
+        teacher: 0.5,
         structure: 1,
-        employment_pool: 0.5,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
-      name: "Département Droit",
+      name: "Raak",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_droit_economie_gestion_paris_cite.jpg", // link to image
       description:
-        "Le département Droit de l'UFR Droit Économie Gestion de Paris Cité est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines du droit. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+        "Vous connaissez d'hors et déjà cet incroyable professeur qui brille autant par ces connaissances que par sa barbe",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
-        teacher: 2,
+        teacher: 0.5,
         structure: 1,
-        employment_pool: 0.5,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
-      name: "Département Commerce International",
+      name: "Frederic Trautmann",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_em_strasbourg.jpg", // link to image
-      description:
-        "Le département Commerce International de l'EM Strasbourg est un des départements phares de l'établissement. Il est composé d'une équipe pédagogique dynamique et expérimentée, offrant aux étudiants une formation de qualité dans le domaines du commerce international. Les enseignants du département sont également impliqués dans la recherche et l'innovation, garantissant ainsi une formation en phase avec les besoins du marché.",
+      description: "",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
-        teacher: 2,
+        teacher: 0.5,
         structure: 1,
-        employment_pool: 0.5,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Carlo Gasbarri",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Z",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Amandine MERCIER",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Delphine Hanquiez",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Serge Chaumier",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Véronique Vandenberghe",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Ludovic Chaveriat",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Isabelle Labrouillère",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Christophe SERRA-MALLOL",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Odile SERGENT",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Xavier VOLMERANGE",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Luca Paltrinieri",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Stéphanie MARCHAND-MARION",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Severine Barandon",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "David Cochard",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Pierre-Louis Teissedre",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Agnès Feurtet-Mazel",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Frédéric BAUDUER",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Yves LE DREAN",
+      type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 50,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [1, 2, 3],
       cardsToGiveDefeat: [4, 5, 6],
@@ -561,218 +781,588 @@ const database = {
     // Establishment authorities
     {
       id: crypto.randomUUID(),
+      name: "Poudlard",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Céladopole",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Université de la microfrancophonie",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
       name: "IUT Robert Schuman",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_iut_robert_schuman.jpg", // link to image
-      description:
-        "L'IUT Robert Schuman est un établissement d'enseignement supérieur situé à Illkirch-Graffenstaden, près de Strasbourg. Il propose une variété de formations techniques et professionnelles dans des domaines tels que l'informatique, les réseaux et télécommunications, la gestion des entreprises et des administrations, et bien d'autres. L'établissement est reconnu pour la qualité de son enseignement et ses liens étroits avec le monde professionnel, offrant ainsi à ses étudiants de nombreuses opportunités de stages et d'emplois.",
+      description: "",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
         student: 1,
-        teacher: 1,
-        structure: 0.5,
-        employment_pool: 2,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "UFR Mathématiques et Informatique de Paris Cité",
-      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_math_info_paris_cite.jpg", // link to image
-      description:
-        "L'UFR Mathématiques et Informatique de Paris Cité est une composante de l'Université de Paris Cité, située à Paris et en Île-de-France. Elle propose une variété de formations dans les domaines des mathématiques et de l'informatique, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 100,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 2,
-        teacher: 1,
+        teacher: 0.5,
         structure: 1,
-        employment_pool: 0.5,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
-      name: "UFR Études interculturelles de langues appliquées de Paris Cité",
+      name: "Faculté de théologie catholique",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_eila_paris_cite.jpg", // link to image
-      description:
-        "L'UFR Études interculturelles de langues appliquées de Paris Cité est une composante de l'Université de Paris Cité, située à Paris et en Île-de-France. Elle propose une variété de formations dans les domaines des langues et des cultures, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 100,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 1,
-        teacher: 2,
-        structure: 1,
-        employment_pool: 0.5,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "UFR Sciences sociales de Strasbourg",
-      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_sciences_sociales_paris_cite.jpg", // link to image
-      description:
-        "L'UFR Sciences sociales de Strasbourg est une composante de l'Université de Strasbourg, située à Strasbourg, en Alsace. Elle propose une variété de formations dans les domaines des sciences sociales, de la communication, et de la gestion, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 100,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 1,
-        teacher: 2,
-        structure: 1,
-        employment_pool: 0.5,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "UFR Droit Économie Gestion de Paris Cité",
-      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_ufr_droit_economie_gestion_paris_cite.jpg", // link to image
-      description:
-        "L'UFR Droit Économie Gestion de Paris Cité est une composante de l'Université de Paris Cité, située à Paris et en Île-de-France. Elle propose une variété de formations dans les domaines du droit, de l'économie et de la gestion, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'UFR est reconnue pour son excellence académique et sa recherche de pointe, garantissant ainsi une formation en phase avec les besoins du marché.",
-      persuasionNeeded: 100,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 1,
-        teacher: 2,
-        structure: 1,
-        employment_pool: 0.5,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "EM Strasbourg",
-      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_em_strasbourg.jpg", // link to image
-      description:
-        "EM Strasbourg est une école de management située à Strasbourg, en Alsace. Elle propose une variété de formations en commerce, management, et gestion, offrant ainsi aux étudiants une formation de qualité et des perspectives de carrière variées. L'école est reconnue pour son excellence académique et ses liens étroits avec le monde professionnel, garantissant ainsi une formation en phase avec les besoins du marché.",
+      description: "",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
         student: 1,
-        teacher: 1,
-        structure: 0.5,
-        employment_pool: 2,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR de mathématique et d'informatique",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR de Lettres et Arts",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR d'Histoire Géographie Patrimoines",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR staps",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "IUT de Béthune",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Ecole Nationale Supérieure d'Audiovisuel",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Faculté des Sciences pharmaceutiques et biologiques",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Faculté de droit et de science politique",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR de Philosophie",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Département des Sciences Archéologiques",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR des Sciences médicales",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Institut des Sciences de la Vigne et du Vin",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "UFR Sciences de la vie & de l'environnement",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Unité de formation de sciences chimiques",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Institut du Thermalisme Campus Santé Dax",
+      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 100,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
 
     // University authorities
     {
       id: crypto.randomUUID(),
-      name: "Université de Strasbourg",
+      name: "Unistra",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_unistra.jpg", // link to image
-      description:
-        "L'Université de Strasbourg est un établissement d'enseignement supérieur situé à Strasbourg, en Alsace. Elle propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      description: "",
       persuasionNeeded: 150,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
-        teacher: 2,
+        teacher: 0.5,
         structure: 1,
-        employment_pool: 2,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [13, 14, 15],
-      cardsToGiveDefeat: [16, 17, 18],
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
-      name: "Université de Paris Cité",
+      name: "Université d'Artois",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_paris_cite.jpg", // link to image
-      description:
-        "L'Université de Paris Cité est un regroupement d'établissements d'enseignement supérieur situés à Paris et en Île-de-France. Il propose une variété de formations dans des domaines tels que les sciences, la médecine, les sciences humaines et sociales, le droit, l'économie, et bien d'autres. L'université est reconnue pour la qualité de son enseignement et sa recherche de pointe, offrant ainsi à ses étudiants de nombreuses opportunités de formation et de carrière.",
+      description: "",
       persuasionNeeded: 150,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 0,
-        student: 2,
-        teacher: 1,
-        structure: 2,
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [13, 14, 15],
-      cardsToGiveDefeat: [16, 17, 18],
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Université du Listenbourg",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 150,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Université Toulouse Jean Jaurès",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 150,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Université de Rennes",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 150,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Université de Bordeaux",
+      type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 150,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
 
     // Rectorate authorities
     {
       id: crypto.randomUUID(),
-      name: "Académie de Strasbourg",
+      name: "Académie du monde magique",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_rectorat_strasbourg.jpg", // link to image
-      description:
-        "Le rectorat de l'Académie de Strasbourg est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Strasbourg, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
+      description: "",
       persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 2,
-        student: 0.5,
-        teacher: 1,
-        structure: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [19, 20, 21],
-      cardsToGiveDefeat: [22, 23, 24],
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
     {
       id: crypto.randomUUID(),
-      name: "Académie de Paris",
+      name: "Académie de Strasbourg",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_rectorat_paris.jpg", // link to image
-      description:
-        "Le rectorat de l'Académie de Paris est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Il est chargé de mettre en œuvre la politique de l'enseignement supérieur et de la recherche dans l'académie de Paris, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. Le rectorat est reconnu pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
+      description: "",
       persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
-        teacher: 2,
+        teacher: 0.5,
         structure: 1,
-        employment_pool: 0.5,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [19, 20, 21],
-      cardsToGiveDefeat: [22, 23, 24],
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie des Hauts-de-France",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 200,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie d'Occitanie",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 200,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie de Bretagne",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 200,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Académie de Nouvelle Aquitaine",
+      type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description: "",
+      persuasionNeeded: 200,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 2,
+        student: 1,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
 
-    // HCERES authority | Only one because its a notional entity
+    // HCERES authority | Only one because its a national entity
     {
       id: crypto.randomUUID(),
       name: "HCERES",
       type: "HCERES", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_hceres.jpg", // link to image
       description:
-        "Le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) est un organisme indépendant chargé d'évaluer la qualité de la recherche et de l'enseignement supérieur en France. Il évalue les établissements d'enseignement supérieur, les laboratoires de recherche, les écoles doctorales, les formations, et bien d'autres. L'HCERES est reconnu pour son expertise et sa rigueur, garantissant ainsi la qualité de l'enseignement et de la recherche en France.",
+        "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur",
       persuasionNeeded: 250,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
-        student: 2,
-        teacher: 1,
+        money: 2,
+        student: 1,
+        teacher: 0.5,
         structure: 1,
-        employment_pool: 2,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [25, 26, 27],
-      cardsToGiveDefeat: [28, 29, 30],
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
 
     // DGESIP authority | Only one because its a notional entity
@@ -780,230 +1370,345 @@ const database = {
       id: crypto.randomUUID(),
       name: "DGESIP",
       type: "DGESIP", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      image: "logo_dgesip.jpg", // link to image
       description:
-        "La Direction générale de l'enseignement supérieur et de l'insertion professionnelle (DGESIP) est un service du ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche en France. Elle est chargée de mettre en œuvre la politique de l'enseignement supérieur et de la recherche, de coordonner les actions des établissements d'enseignement supérieur, et d'assurer le suivi des étudiants et des diplômés. La DGESIP est reconnue pour son expertise et son engagement en faveur de la réussite des étudiants et de l'insertion professionnelle.",
+        "Direction générale de l'enseignement supérieur et de l'insertion professionnelle",
       persuasionNeeded: 300,
       damage_coefficient_table: {
         money: 2,
         student: 1,
-        teacher: 1,
-        structure: 0.5,
-        employment_pool: 2,
+        teacher: 0.5,
+        structure: 1,
+        employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [31, 32, 33],
-      cardsToGiveDefeat: [34, 35, 36],
+      cardsToGiveVictory: [1, 2, 3],
+      cardsToGiveDefeat: [4, 5, 6],
     },
   ],
+
+  // University specialities
   university_diplomas: [
     {
       id: crypto.randomUUID(),
-      name: "BUT Informatique",
+      name: "BUT pour devenir Aurore",
       description:
-        "Le BUT Informatique est un diplôme universitaire de technologie qui forme des techniciens supérieurs en informatique. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la programmation, des réseaux, de la sécurité informatique, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+        "Si vous voulez devenir chasseur de mages noirs il vous faut au préalable être en possession de la mention excellente à l'ASPIC et posséder un casier judiciaire vierge.",
+      color: "amber-500",
+      responsible_authority: null,
+      logo: faWandSparkles,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master d'astrologie",
+      description:
+        "Vous avez une licence en divination et vous voulez approfondir vos connaissances ? alors, venez rejoindre le Master d'Astrologie et apprenez comment prévoir l'avenir grâce aux astres.",
+      color: "amber-500",
+      responsible_authority: null,
+      logo: faHatWizard,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "BTS Dresseur Pokemon",
+      description:
+        "Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon",
+      color: "amber-500",
+      responsible_authority: null,
+      logo: faMobile,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence étude des micros nations",
+      description:
+        "Vous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micros nations est fait pour vous, partez à la découverte des ces Etats reconnus par personnesVous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micro-nations est fait pour vous, partez à la découverte de ces États reconnus par personne",
+      color: "amber-500",
+      responsible_authority: null,
+      logo: faMapLocationDot,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "BUT informatique",
+      description:
+        "Des enseignants qui font de la pédagogie un art et une discipline recherchée, venez tenter l'aventure du cyber",
+      color: "pink-300",
+      responsible_authority: null,
       logo: faCode,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Licence Mathématiques",
-      description:
-        "La Licence Mathématiques est un diplôme universitaire qui forme des mathématiciens capables de modéliser et de résoudre des problèmes mathématiques. Il permet d'acquérir des compétences théoriques et pratiques dans les domaines de l'algèbre, de l'analyse, de la géométrie, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faCalculator,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Licence Langues Étrangères Appliquées",
-      description:
-        "La Licence Langues Étrangères Appliquées est un diplôme universitaire qui forme des spécialistes des langues étrangères et de leur application dans le monde professionnel. Il permet d'acquérir des compétences linguistiques, culturelles, et professionnelles dans les domaines de la traduction, de l'interprétariat, du commerce international, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faEarthAmerica,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Licence Droit",
-      description:
-        "La Licence Droit est un diplôme universitaire qui forme des juristes capables d'analyser et de résoudre des problèmes juridiques. Il permet d'acquérir des compétences théoriques et pratiques dans les domaines du droit civil, du droit pénal, du droit des affaires, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faScaleBalanced,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Master Informatique",
-      description:
-        "Le Master Informatique est un diplôme universitaire qui forme des informaticiens capables de concevoir et de développer des systèmes informatiques complexes. Il permet d'acquérir des compétences avancées dans les domaines de l'intelligence artificielle, du big data, de la cybersécurité, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faCode,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Master Mathématiques",
-      description:
-        "Le Master Mathématiques est un diplôme universitaire qui forme des mathématiciens capables de mener des recherches avancées en mathématiques. Il permet d'acquérir des compétences théoriques et pratiques dans les domaines de l'analyse, de la géométrie, de la théorie des nombres, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faCalculator,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Master Langues Étrangères Appliquées",
-      description:
-        "Le Master Langues Étrangères Appliquées est un diplôme universitaire qui forme des spécialistes des langues étrangères et de leur application dans le monde professionnel. Il permet d'acquérir des compétences avancées dans les domaines de la traduction, de l'interprétariat, du commerce international, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faEarthAmerica,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Master Droit",
-      description:
-        "Le Master Droit est un diplôme universitaire qui forme des juristes capables d'analyser et de résoudre des problèmes juridiques complexes. Il permet d'acquérir des compétences avancées dans les domaines du droit international, du droit des affaires, du droit public, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faScaleBalanced,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Doctorat Informatique",
-      description:
-        "Le Doctorat Informatique est un diplôme universitaire de troisième cycle qui forme des chercheurs en informatique. Il permet d'acquérir des compétences avancées dans les domaines de la recherche, de l'innovation, de la publication, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faCode,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Doctorat Mathématiques",
-      description:
-        "Le Doctorat Mathématiques est un diplôme universitaire de troisième cycle qui forme des chercheurs en mathématiques. Il permet d'acquérir des compétences avancées dans les domaines de la recherche, de l'innovation, de la publication, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faCalculator,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Doctorat Langues Étrangères Appliquées",
-      description:
-        "Le Doctorat Langues Étrangères Appliquées est un diplôme universitaire de troisième cycle qui forme des chercheurs en langues étrangères. Il permet d'acquérir des compétences avancées dans les domaines de la recherche, de l'innovation, de la publication, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faEarthAmerica,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Doctorat Droit",
-      description:
-        "Le Doctorat Droit est un diplôme universitaire de troisième cycle qui forme des chercheurs en droit. Il permet d'acquérir des compétences avancées dans les domaines de la recherche, de l'innovation, de la publication, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faScaleBalanced,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "BUT Techniques de Commercialisation",
-      description:
-        "Le BUT Techniques de Commercialisation est un diplôme universitaire de technologie qui forme des techniciens supérieurs en commerce et marketing. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la vente, de la négociation, de la communication, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faCartShopping,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "BUT Information et Communication",
-      description:
-        "Le BUT Information et Communication est un diplôme universitaire de technologie qui forme des techniciens supérieurs en communication. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la communication, de la publicité, du journalisme, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faComment,
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "BUT Génie Civil",
-      description:
-        "Le BUT Génie Civil est un diplôme universitaire de technologie qui forme des techniciens supérieurs en génie civil. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la construction, de l'urbanisme, de l'environnement, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faHelmetSafety,
     },
     {
       id: crypto.randomUUID(),
       name: "BUT Chimie",
       description:
-        "Le BUT Chimie est un diplôme universitaire de technologie qui forme des techniciens supérieurs en chimie. Il permet d'acquérir des compétences techniques et professionnelles dans les domaines de la chimie organique, de la chimie inorganique, de la chimie analytique, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
+        "Bienvenue aux nouveaux ! Ici vous serez initiés à la chimie fine, aux méthodes physiques et électrochimiques d’analyses grâce au hall de génie chimique.",
+      color: "pink-300",
+      responsible_authority: null,
+      logo: faFlaskVial,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence Mathématiques",
+      description:
+        "Acueqérez des bases solides en mathématiques pour faire valoir vos connaissances dans la suite de vos études",
+      color: "cyan-400",
+      responsible_authority: null,
+      logo: faCalculator,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master : Toxicologie et éco-toxicologie",
+      description:
+        "La formation fournit à l’étudiant un socle de compétences qui lui permet d’aborder les problématiques environnementales actuelles telles que les impacts des activités humaines sur le fonctionnement des systèmes naturels, la compréhension du vivant et de son fonctionnement en relation avec des contraintes environnementales, la gestion des ressources naturelles, l’analyse et la prévention des risques environnementaux tels que la pollution de l’air et des écosystèmes terrestres et aquatiques, la gestion des sites et sols pollués dans une perspective de changement global. ",
+      color: "cyan-400",
+      responsible_authority: null,
+      logo: faSkullCrossbones,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Diplôme national d'oenologuee",
+      description:
+        "Il vous faut 180 crédits européens en sciences biologiques, chimiques, biochimiques, agronomiques ou équivalents.",
+      color: "cyan-400",
+      responsible_authority: null,
+      logo: faWineGlass,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence : Sciences de la vigne et du vin",
+      description:
+        "La licence a pour objectif principal d’accompagner l’orientation des étudiants de niveau Bac vers la filière vitivinicole en développant les compétences nécessaires soit à la poursuite d’étude dans le même secteur soit à l’insertion professionnelle au sein de la filière vigne-vin dans les domaines de l’analyse, le contrôle qualité et l’environnement viti-vinicole.",
+      color: "cyan-400",
+      responsible_authority: null,
+      logo: faLeaf,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence STAPS - Education et Motricité",
+      description:
+        "Cette formation permet l’acquisition de connaissances et compétences permettant d’exercer des fonctions d’encadrement des Activités Physiques et Sportives dans le secteur de l’enseignement et des milieux éducatifs",
+      color: "cyan-400",
+      responsible_authority: null,
+      logo: faDumbbell,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet",
+      description:
+        " Le parcours Biologie moléculaire, cellulaire et physiologie a pour objectif d'apporter aux étudiants des connaissances solides et des compétences pratiques et analytiques, permettant une compréhension du vivant sous différents aspects",
+      color: "cyan-400",
+      responsible_authority: null,
       logo: faAtom,
     },
     {
       id: crypto.randomUUID(),
-      name: "Master Communication",
+      name: "Licence Théologie catholique",
       description:
-        "Le Master Communication est un diplôme universitaire qui forme des spécialistes de la communication. Il permet d'acquérir des compétences avancées dans les domaines de la communication d'entreprise, de la communication politique, de la communication digitale, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faComment,
+        "Scientifique et universitaire, humaine et professionnalisante, alliant tradition et innovation. Notre formation a pour objectif une connaissance panoramique et méthodique de la Tradition chrétienne, de sa genèse et de sa formation dans l’histoire. Elle étudie à cet effet les textes fondateurs et doctrinaux  d’une part et leur réception dans le temps et dans l’espace  d’autre part.",
+      color: "teal-400",
+      responsible_authority: null,
+      logo: faCross,
     },
     {
       id: crypto.randomUUID(),
-      name: "Master Commerce International",
+      name: "Licence 3 Sociologie et Anthropologie de l’Alimentation",
       description:
-        "Le Master Commerce International est un diplôme universitaire qui forme des spécialistes du commerce international. Il permet d'acquérir des compétences avancées dans les domaines du marketing international, de la logistique, du commerce électronique, et bien d'autres.",
-      responsible_authority: null, // link to the responsible authorities (null for avoid circular reference, set to the real value in after the declaration of the university_specialities)
-      logo: faCartShopping,
+        "Cette licence apporte un approfondissement disciplinaire, et la découverte d’un secteur économique et d’une activité humaine – l’alimentation- faisant intervenir des dimensions sociales.",
+      color: "teal-400",
+      responsible_authority: null,
+      logo: faNutritionix,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence Philosophie, parcours Généraliste",
+      description:
+        "Analyser son rapport à son milieu physique, culturel et social et être capable de poser des problèmes, de façon personnelle et argumentée sont les bases de la licence de philosophie. En parcours généraliste, vous explorez tous les domaines d'applications de la philosophie en choisissant deux enseignements complémentaires différents par semestre notamment en Sociologie, Lettres ou Sciences politiques.",
+      color: "teal-400",
+      responsible_authority: null,
+      logo: faCommentDots,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master : Archéologie, sciences pour l'archéologie",
+      description:
+        "L'objectif général de la mention est former de futurs experts dans le domaine de l’anthropologie biologique et de la Préhistoire.",
+      color: "teal-400",
+      responsible_authority: null,
+      logo: faMagnifyingGlass,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Diplôme d'Université Pratique des Soins en Hydrothérapie",
+      description:
+        "Le Diplôme d’Université Pratique des soins en hydrothérapie vise à former des agents capables d’assurer en autonomie des prestations d’hydrothérapie et de massages bien-être. Cette formation permet l’acquisition d’un socle de connaissances solides en anatomie, physiologie,pathologies, techniques d’hydrothérapie, indications et contre-indications, autres soins, hygiène, prise en charge du client et gestion des conflits, relations interpersonnelles",
+      color: "green-500",
+      responsible_authority: null,
+      logo: faWater,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Diplôme de formation générale en sciences pharmaceutiques",
+      description:
+        "Le DFGSP permet aux étudiants d'acquérir progressivement un socle commun de connaissances indispensables quelle que soit l'orientation ultérieure. Il conduit les étudiants vers la première année du Diplôme de Formation Approfondie en Science Pharmaceutiques afin de poursuivre des études conduisant au diplôme de Docteur d'État en Pharmacie.",
+      color: "green-500",
+      responsible_authority: null,
+      logo: faStaffSnake,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Diplôme d'Etat : de sage-femme",
+      description:
+        "Praticien(ne) de la physiologie, elle a un rôle essentiel et privilégié auprès des femmes, des parents et de leur enfant, avant, pendant ou après la grossesse et l’accouchement.",
+      color: "green-500",
+      responsible_authority: null,
+      logo: faBaby,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master Expographie - Muséographie Ecoresponsable",
+      description:
+        " Il s’agit de savoir concevoir et administrer un projet d’exposition, d’écrire un programme muséographique en connaissant les impératifs de la conservation et les attendus des publics pour favoriser les médiations culturelles opérantes.",
+      color: "rose-600",
+      responsible_authority: null,
+      logo: faBuildingColumns,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence Arts du spectacle",
+      description:
+        "Les enseignements comprennent des cours théoriques portant sur l’esthétique et l’histoire des arts du spectacle, l’analyse des œuvres dramatiques, les politiques culturelles, ainsi que des ateliers d’écriture dramatique et de pratiques scéniques.",
+      color: "rose-600",
+      responsible_authority: null,
+      logo: faMasksTheater,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "LP Guide-conférencier : Monuments, musées et sites",
+      description:
+        "Cette formation vise à apporter les compétences nécessaires afin que les futurs guides bilingues puissent promouvoir le patrimoine auprès de touristes français et étrangers en assurant un discours interprétatif de qualité et travailler dans les milieux de la culture  mais aussi du tourisme et sur des territoires très diversifiés.",
+      color: "rose-600",
+      responsible_authority: null,
+      logo: faCity,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Master 1 REX",
+      description:
+        " Ce parcours de recherche se propose ainsi d’envisager la recherche théorique en audiovisuel en articulant pensée verbale et pensée manuelle, articulation qui privilégie une démarche où l’analyse et l’étude esthétique, anthropologique, sociologique, philosophique, historique etc. n’est plus séparée de la fabrique et de la pensée du faire.",
+      color: "rose-600",
+      responsible_authority: null,
+      logo: faFilm,
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Licence mention Droit, parcours Juriste Franco-Allemand",
+      description:
+        "Sélectif dès la première année, le parcours juriste franco-allemand offre à ses étudiants la possibilité de poursuivre leurs études jusqu'au master. L’objectif de cette formation est de permettre aux étudiants de maîtriser deux systèmes juridiques et d’avoir ainsi une double approche dans les fonctions qu’ils occuperont.",
+      color: "rose-600",
+      responsible_authority: null,
+      logo: faScaleBalanced,
     },
   ],
 };
 
 const higherAuthorities = {
-  // teaching staff authorities
-  "Département Informatique de l'IUT Robert Schuman": "IUT Robert Schuman",
-  "Département Techniques de Commercialisation de l'IUT Robert Schuman":
-    "IUT Robert Schuman",
-  "Département Information et Communication de l'IUT Robert Schuman":
-    "IUT Robert Schuman",
-  "Département Génie Civil de l'IUT Robert Schuman": "IUT Robert Schuman",
-  "Département Chimie de l'IUT Robert Schuman": "IUT Robert Schuman",
-  "Département Informatique": "UFR Mathématiques et Informatique de Paris Cité",
-  "Département Mathématiques":
-    "UFR Mathématiques et Informatique de Paris Cité",
-  "Département Langues":
-    "UFR Études interculturelles de langues appliquées de Paris Cité",
-  "Département Information et Communication":
-    "UFR Sciences sociales de Strasbourg",
-  "Département Droit": "UFR Droit Économie Gestion de Paris Cité",
-  "Département Commerce International": "EM Strasbourg",
-
-  // establishment authorities
-  "IUT Robert Schuman": "Université de Strasbourg",
-  "UFR Mathématiques et Informatique de Paris Cité": "Université de Paris Cité",
-  "UFR Études interculturelles de langues appliquées de Paris Cité":
-    "Université de Paris Cité",
-  "UFR Sciences sociales de Strasbourg": "Université de Strasbourg",
-  "UFR Droit Économie Gestion de Paris Cité": "Université de Paris Cité",
-  "EM Strasbourg": "Université de Strasbourg",
-
-  // university authorities
-  "Université de Strasbourg": "Académie de Strasbourg",
-  "Université de Paris Cité": "Académie de Paris",
-
-  // rectorate authorities
+  // Fun
+  "Alastor Maugrey": "Poudlard",
+  "Sibylle Trelawney": "Poudlard",
+  "Samuel Chen": "Céladopole",
+  Raak: "Université de la microfrancophonie",
+  "Université de la microfrancophonie": "Université du Listenbourg",
+  Poudlard: "Université du Listenbourg",
+  Céladopole: "Université du Listenbourg",
+  "Université du Listenbourg": "Académie du monde magique",
+  "Académie du monde magique": "HCERES",
+  // Strasbourg
+  "Frederic Trautmann": "Faculté de théologie catholique",
+  "Carlo Gasbarri": "UFR de mathématique et d'informatique",
+  Z: "IUT Robert Schuman",
+  "IUT Robert Schuman": "Unistra",
+  "UFR de mathématique et d'informatique": "Unistra",
+  "Faculté de théologie catholique": "Unistra",
+  Unistra: "Académie du Grand Est",
   "Académie de Strasbourg": "HCERES",
-  "Académie de Paris": "HCERES",
-
-  // HCERES authority
+  // Artois
+  "Serge Chaumier": "UFR de Lettres et Arts",
+  "Amandine MERCIER": "UFR de Lettres et Arts",
+  "Delphine Hanquiez": "UFR d'Histoire Géographie Patrimoines",
+  "Véronique Vandenberghe": "UFR staps",
+  "Ludovic Chaveriat": "IUT de Béthune",
+  "UFR de Lettres et Arts": "Université d'Artois",
+  "UFR d'Histoire Géographie Patrimoines": "Université d'Artois",
+  "UFR staps": "Université d'Artois",
+  "IUT de Béthune": "Université d'Artois",
+  "Université d'Artois": "Académie des Hauts-de-France",
+  "Académie des Hauts-de-France": "HCERES",
+  // Toulouse
+  "Isabelle Labrouillère": "Ecole Nationale Supérieure d'Audiovisuel",
+  "Christophe SERRA-MALLOL":
+    "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
+  "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation":
+    "Université Toulouse Jean Jaurès",
+  "Ecole Nationale Supérieure d'Audiovisuel": "Université Toulouse Jean Jaurès",
+  "Université Toulouse Jean Jaurès": "Académie d'Occitanie",
+  "Académie d'Occitanie": "HCERES",
+  // Rennes
+  "Luca Paltrinieri": "UFR de Philosophie",
+  "Yves LE DREAN": "UFR Sciences de la vie & de l'environnement",
+  "Xavier VOLMERANGE": "Faculté de droit et de science politique",
+  "Odile SERGENT": "Faculté des Sciences pharmaceutiques et biologiques",
+  "UFR de Philosophie": "Université de Rennes",
+  "UFR Sciences de la vie & de l'environnement": "Université de Rennes",
+  "Faculté de droit et de science politique": "Université de Rennes",
+  "Faculté des Sciences pharmaceutiques et biologiques": "Université de Rennes",
+  "Université de Rennes": "Académie de Bretagne",
+  "Académie de Bretagne": "HCERES",
+  // Bordeaux
+  "Stéphanie MARCHAND-MARION": "Institut des Sciences de la Vigne et du Vin",
+  "Pierre-Louis Teissedre": "Institut des Sciences de la Vigne et du Vin",
+  "Severine Barandon": "UFR des Sciences médicales",
+  "Frédéric BAUDUER": "Institut du Thermalisme Campus Santé Dax",
+  "David Cochard": "Département des Sciences Archéologiques",
+  "Agnès Feurtet-Mazel": "Unité de formation de sciences chimiques",
+  "Institut du Thermalisme Campus Santé Dax": "Université de Bordeaux",
+  "Unité de formation de sciences chimiques": "Université de Bordeaux",
+  "Institut des Sciences de la Vigne et du Vin": "Université de Bordeaux",
+  "UFR des Sciences médicales": "Université de Bordeaux",
+  "Département des Sciences Archéologiques": "Université de Bordeaux",
+  "Université de Bordeaux": "Académie de Nouvelle Aquitaine",
+  "Académie de Nouvelle Aquitaine": "HCERES",
+  // Nationnal
   HCERES: "DGESIP",
 };
 
 const responsibleAuthorities = {
-  "BUT Informatique": "Département Informatique de l'IUT Robert Schuman",
-  "Licence Mathématiques": "Département Mathématiques",
-  "Licence Langues Étrangères Appliquées": "Département Langues",
-  "Licence Droit": "Département Droit",
-  "Master Informatique": "Département Informatique",
-  "Master Mathématiques": "Département Mathématiques",
-  "Master Langues Étrangères Appliquées": "Département Langues",
-  "Master Droit": "Département Droit",
-  "Doctorat Informatique": "Département Informatique",
-  "Doctorat Mathématiques": "Département Mathématiques",
-  "Doctorat Langues Étrangères Appliquées": "Département Langues",
-  "Doctorat Droit": "Département Droit",
-  "BUT Techniques de Commercialisation":
-    "Département Techniques de Commercialisation de l'IUT Robert Schuman",
-  "BUT Information et Communication":
-    "Département Information et Communication de l'IUT Robert Schuman",
-  "BUT Génie Civil": "Département Génie Civil de l'IUT Robert Schuman",
-  "BUT Chimie": "Département Chimie de l'IUT Robert Schuman",
-  "Master Communication": "Département Information et Communication",
-  "Master Commerce International": "Département Commerce International",
+  "BUT pour devenir Aurore": "Alastor Maugrey",
+  "Master d'astrologie": "Sibylle Trelawney",
+  "BTS Dresseur Pokemon": "Samuel Chen",
+  "Licence étude des micros nations": "Raak",
+  "BUT informatique": "Z",
+
+  "Licence Mathématiques": "Carlo Gasbarri",
+  "Licence Théologie catholique": "Frederic Trautmann",
+  "Master Expographie - Muséographie Ecoresponsable": "Serge Chaumier",
+  "Licence Arts du spectacle": "Amandine MERCIER",
+  "LP Guide-conférencier : Monuments, musées et sites": "Delphine Hanquiez",
+
+  "Licence STAPS - Education et Motricité": "Véronique Vandenberghe",
+  "BUT Chimie": "Ludovic Chaveriat",
+  "Master 1 REX": "Isabelle Labrouillère",
+  "Licence 3 Sociologie et Anthropologie de l’Alimentation":
+    "Christophe SERRA-MALLOL",
+  "Licence Philosophie, parcours Généraliste": "Luca Paltrinieri",
+
+  "Licence mention Droit, parcours Juriste Franco-Allemand":
+    "Xavier VOLMERANGE",
+  "Diplôme de formation générale en sciences pharmaceutiques": "Odile SERGENT",
+  "Licence : Sciences de la vigne et du vin": "Stéphanie MARCHAND-MARION",
+  "Diplôme d'Etat : de sage-femme": "Severine Barandon",
+  "Master : Archéologie, sciences pour l'archéologie": "David Cochard",
+
+  "Diplôme national d'oenologue": "Pierre-Louis Teissedre",
+  "Master : Toxicologie et éco-toxicologie": "Agnès Feurtet-Mazel",
+  "Diplôme d'Université Pratique des Soins en Hydrothérapie":
+    "Frédéric BAUDUER",
+  "DoctoraLicence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet":
+    "Yves LE DREAN",
 };
 
 // Set the higher_instance property of each authority

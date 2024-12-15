@@ -1,5 +1,16 @@
 import React from "react";
 
+/**
+ * DropdownList component renders a dropdown list with given options.
+ *
+ * @param {Object} props - The component props.
+ * @param {Object[]} props.list - The list of options to display in the dropdown.
+ * @param {string} props.list.value - The value of the option.
+ * @param {string} props.list.label - The label of the option.
+ * @param {string} props.value - The currently selected value.
+ * @param {function} props.onChange - The callback function to handle value change.
+ * @returns {JSX.Element} The rendered dropdown list component.
+ */
 export default function DropdownList({ list, value, onChange }) {
   return (
     <div className="flex flex-col justify-center items-center mb-4">

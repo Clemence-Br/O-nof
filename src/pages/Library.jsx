@@ -4,6 +4,14 @@ import BackButton from "../components/BackButton.jsx";
 import CardLibraryPanel from "../components/CardLibraryPanel.jsx";
 import { useNavigate } from "react-router-dom";
 
+/**
+ * Library component for managing and displaying the user's card deck and stock.
+ *
+ * This component allows users to view their current deck and stock of cards,
+ * move cards between the deck and stock, and validate their selection.
+ *
+ * @returns {JSX.Element} The rendered Library component.
+ */
 export default function Library() {
   // Only if we do not put a custom bar
   useDocumentTitle("Bibliothèque");
@@ -44,6 +52,20 @@ export default function Library() {
     })
   );
 
+  /**
+   * Handles the click event on a deck card.
+   *
+   * @param {number} idDel - The ID of the card to be removed from the deck.
+   * @returns {void}
+   *
+   * This function performs the following actions:
+   * 1. Checks if the deck length is less than or equal to 1 and returns if true.
+   * 2. Filters out the card with the given ID from the deck.
+   * 3. Adds the card with the given ID to the stock.
+   * 4. Updates the deck state by selecting cards from the database based on the updated deck IDs.
+   * 5. Updates the stock state by selecting cards from the database based on the updated stock IDs.
+   * 6. Updates the temporary game mode deck and stock state.
+   */
   const handleDeckCardClick = (idDel) => {
     if (deck.length <= 1) return;
     const updatedDeck = tempGameModeDeckStock.deck.filter((id) => id !== idDel);
@@ -80,6 +102,15 @@ export default function Library() {
     });
   };
 
+  /**
+   * Handles the click event on a stock card.
+   *
+   * This function updates the deck and stock based on the selected card ID.
+   * It ensures that the deck does not exceed 9 cards. The updated deck and stock
+   * are fetched from the database and set in the state.
+   *
+   * @param {number} idAdd - The ID of the card to be added to the deck.
+   */
   const handleStockCardClick = (idAdd) => {
     if (deck.length >= 9) return;
     const updatedStock = tempGameModeDeckStock.stock.filter(
@@ -118,6 +149,13 @@ export default function Library() {
     });
   };
 
+  /**
+   * Handles the validation process by storing the temporary game mode deck stock
+   * in the session storage and navigating to the battle choice page.
+   *
+   * @function handleValidation
+   * @returns {void}
+   */
   const handleValidation = () => {
     sessionStorage.setItem(
       "gameModeDeckStock",

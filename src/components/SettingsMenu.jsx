@@ -1,5 +1,13 @@
 import React from "react";
 
+/**
+ * SettingsMenu component renders a vertical menu with options to select different settings panels.
+ *
+ * @param {Object} props - The component props.
+ * @param {string} props.panelOpen - The currently open panel.
+ * @param {Function} props.setPanelOpen - Function to set the currently open panel.
+ * @returns {JSX.Element} The rendered SettingsMenu component.
+ */
 export default function SettingsMenu({ panelOpen, setPanelOpen }) {
   return (
     <div className="flex flex-col justify-center min-h-screen max-h-screen border-r border-white">

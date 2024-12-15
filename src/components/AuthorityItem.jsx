@@ -1,8 +1,17 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
 
+/**
+ * AuthorityItem component renders an item with a clickable area.
+ *
+ * @param {Object} props - The component props.
+ * @param {Object} props.item - The item to be displayed.
+ * @param {string} props.item.id - The unique identifier of the item.
+ * @param {string} props.item.name - The name of the item.
+ * @param {string} props.item.description - The description of the item.
+ * @param {Function} props.handleItemClick - The function to handle item click events.
+ * @returns {JSX.Element} The rendered AuthorityItem component.
+ */
 export default function AuthorityItem({ item, handleItemClick }) {
-  const navigate = useNavigate();
   const formatDescription = (description) => {
     return description.length > 100
       ? `${description.substring(0, 100)}...`
@@ -11,7 +20,6 @@ export default function AuthorityItem({ item, handleItemClick }) {
 
   return (
     <div
-      //onClick={() => navigate(`/bestiary/${item.id}`)}
       onClick={() => handleItemClick(item.id)}
       className="cursor-pointer bg-purple-700 rounded-lg hover:-translate-y-2 transform transition duration-300"
     >

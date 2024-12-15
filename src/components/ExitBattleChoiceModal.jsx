@@ -1,6 +1,14 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 
+/**
+ * ExitBattleChoiceModal component renders a modal with options to either cancel or confirm exiting the battle creation.
+ *
+ * @param {Object} props - The component props.
+ * @param {Function} props.setModalExitOpen - Function to set the state of the modal visibility.
+ *
+ * @returns {JSX.Element} The rendered component.
+ */
 export default function ExitBattleChoiceModal({ setModalExitOpen }) {
   const navigate = useNavigate();
   return (

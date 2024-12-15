@@ -2,6 +2,12 @@ import React from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import Modal from "../components/Modal.jsx";
 
+/**
+ * DefeatFight component renders a modal that displays a defeat message
+ * and provides options to either restart the fight or quit.
+ *
+ * @returns {JSX.Element} The rendered component.
+ */
 export default function DefeatFight() {
   const { fightId } = useParams();
   const navigate = useNavigate();
