@@ -29,335 +29,335 @@ const database = {
   cards: [
     {
       id: 0,
-      name: "ONE",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 10,
+      name: "Bonjour",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
       cost: 15,
       cooldown: 0,
-      description: "I am a card",
+      description: "J'aimerais créer une nouvelle offre de formation",
     },
     {
       id: 1,
-      name: "TWO",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 10,
-      cost: 15,
-      cooldown: 1,
+      name: "equipe",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 50,
+      cost: 45,
+      cooldown: 0,
       description: "I am a card",
     },
     {
       id: 2,
-      name: "THREE",
-      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 40,
-      cost: 15,
-      cooldown: 1,
+      name: "equipe",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 50,
+      cost: 5,
+      cooldown: 8,
       description: "I am a card",
     },
     {
       id: 3,
-      name: "FOUR",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 20,
-      cost: 60,
-      cooldown: 4,
+      name: "equipe",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 1,
+      cost: 4,
+      cooldown: 2,
       description: "I am a card",
     },
     {
       id: 4,
-      name: "FIVE",
-      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "LOSE",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
-      cost: 0,
-      cooldown: 0,
+      cost: 50,
+      cooldown: 1,
       description: "I am a card",
     },
     {
       id: 5,
-      name: "SIX",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 25,
-      cost: 0,
-      cooldown: 4,
+      name: "LOSE",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 15,
+      cost: 30,
+      cooldown: 1,
       description: "I am a card",
     },
     {
       id: 6,
-      name: "SEVEN",
+      name: "LOSE",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 25,
-      cost: 0,
-      cooldown: 0,
+      damage: 6,
+      cost: 12,
+      cooldown: 1,
       description: "I am a card",
     },
     {
       id: 7,
-      name: "EIGHT",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 25,
+      name: "composante",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 100,
       cost: 40,
-      cooldown: 1,
+      cooldown: 0,
       description: "I am a card",
     },
     {
       id: 8,
-      name: "NINE",
+      name: "composante",
       type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 30,
-      cooldown: 4,
+      cooldown: 0,
       description: "I am a card",
     },
     {
       id: 9,
-      name: "TEN",
-      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "composante",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 40,
-      cooldown: 1,
+      cooldown: 0,
       description: "I am a card",
     },
     {
       id: 10,
-      name: "ELEVEN",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 30,
-      cost: 20,
+      name: "LOSE",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 50,
+      cost: 50,
       cooldown: 2,
       description: "I am a card",
     },
     {
       id: 11,
-      name: "TWELVE",
+      name: "LOSE",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 35,
+      damage: 25,
       cost: 25,
-      cooldown: 3,
+      cooldown: 1,
       description: "I am a card",
     },
     {
       id: 12,
-      name: "THIRTEEN",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 40,
-      cost: 30,
-      cooldown: 1,
-      description: "I am a card",
-    },
-    {
-      id: 13,
-      name: "FOURTEEN",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 45,
-      cost: 35,
-      cooldown: 2,
-      description: "I am a card",
-    },
-    {
-      id: 14,
-      name: "FIFTEEN",
-      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 40,
-      cooldown: 1,
-      description: "I am a card",
-    },
-    {
-      id: 15,
-      name: "SIXTEEN",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 55,
-      cost: 45,
-      cooldown: 2,
-      description: "I am a card",
-    },
-    {
-      id: 16,
-      name: "SEVENTEEN",
+      name: "LOSE",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 60,
-      cost: 70,
+      damage: 10,
+      cost: 10,
       cooldown: 0,
       description: "I am a card",
     },
     {
+      id: 13,
+      name: "université",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 0,
+      cost: -10,
+      cooldown: 5,
+      description: "I am a card",
+    },
+    {
+      id: 14,
+      name: "université",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 50,
+      cost: 40,
+      cooldown: 0,
+      description: "I am a card",
+    },
+    {
+      id: 15,
+      name: "université",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 55,
+      cost: 45,
+      cooldown: 0,
+      description: "I am a card",
+    },
+    {
+      id: 16,
+      name: "LOSE",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 50,
+      cost: 25,
+      cooldown: 2,
+      description: "I am a card",
+    },
+    {
       id: 17,
-      name: "EIGHTEEN",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 65,
-      cost: 55,
+      name: "LOSE",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 10,
+      cost: 5,
       cooldown: 1,
       description: "I am a card",
     },
     {
       id: 18,
-      name: "NINETEEN",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 70,
-      cost: 60,
-      cooldown: 2,
+      name: "LOSE",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 36,
+      cost: 18,
+      cooldown: 3,
       description: "I am a card",
     },
     {
       id: 19,
-      name: "TWENTY",
+      name: "académie",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 25,
-      cost: 0,
-      cooldown: 1,
+      damage: 240,
+      cost: 45,
+      cooldown: 3,
       description: "I am a card",
     },
     {
       id: 20,
-      name: "TWENTY-ONE",
+      name: "académie",
       type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 30,
-      cooldown: 2,
+      cooldown: 3,
       description: "I am a card",
     },
     {
       id: 21,
-      name: "TWENTY-TWO",
+      name: "académie",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 40,
-      cost: 40,
-      cooldown: 1,
+      damage: 250,
+      cost: 60,
+      cooldown: 3,
       description: "I am a card",
     },
     {
       id: 22,
-      name: "TWENTY-THREE",
+      name: "LOSE",
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 10,
-      cost: 50,
-      cooldown: 2,
+      damage: 14,
+      cost: 3,
+      cooldown: 3,
       description: "I am a card",
     },
     {
       id: 23,
-      name: "TWENTY-FOUR",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 15,
-      cost: 20,
+      name: "LOSE",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 3,
+      cost: 1,
       cooldown: 1,
       description: "I am a card",
     },
     {
       id: 24,
-      name: "TWENTY-FIVE",
-      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 100,
-      cost: 100,
-      cooldown: 2,
+      name: "LOSE",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 7,
+      cost: 2,
+      cooldown: 1,
       description: "I am a card",
     },
     {
       id: 25,
-      name: "TWENTY-SIX",
+      name: "HCRES",
       type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 35,
-      cost: 25,
-      cooldown: 2,
+      damage: 100,
+      cost: 5,
+      cooldown: 6,
       description: "I am a card",
     },
     {
       id: 26,
-      name: "TWENTY-SEVEN",
+      name: "HCERES",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 80,
-      cooldown: 2,
+      damage: 100,
+      cost: 5,
+      cooldown: 9,
       description: "I am a card",
     },
     {
       id: 27,
-      name: "TWENTY-EIGHT",
+      name: "HCERES",
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 0,
+      damage: 100,
       cost: 5,
-      cooldown: 0,
+      cooldown: 3,
       description: "I am a card",
     },
     {
       id: 28,
-      name: "TWENTY-NINE",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 100,
-      cost: 0,
-      cooldown: 2,
+      name: "LOSE",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
+      cost: 1,
+      cooldown: 0,
       description: "I am a card",
     },
     {
       id: 29,
-      name: "THIRTY",
+      name: "LOSE",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 60,
-      cooldown: 2,
+      damage: 100,
+      cost: 20,
+      cooldown: 6,
       description: "I am a card",
     },
     {
       id: 30,
-      name: "THIRTY-ONE",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "LOSE",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 10,
-      cooldown: 2,
+      cooldown: 4,
       description: "I am a card",
     },
     {
       id: 31,
-      name: "THIRTY-TWO",
+      name: "DGESIP",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 70,
+      damage: 0,
+      cost: 0,
       cooldown: 0,
       description: "I am a card",
     },
     {
       id: 32,
-      name: "THIRTY-THREE",
+      name: "DGESIP",
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 50,
-      cooldown: 2,
+      damage: 0,
+      cost: -25,
+      cooldown: 10,
       description: "I am a card",
     },
     {
       id: 33,
-      name: "THIRTY-FOUR",
+      name: "DGESIP",
       type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 20,
+      damage: -10,
       cost: 0,
       cooldown: 2,
       description: "I am a card",
     },
     {
       id: 34,
-      name: "THIRTY-FIVE",
+      name: "LOSE",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 30,
-      cost: 30,
-      cooldown: 2,
+      damage: 1000,
+      cost: 100,
+      cooldown: 999,
       description: "I am a card",
     },
     {
       id: 35,
-      name: "THIRTY-SIX",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "LOSE",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 10,
-      cost: 0,
-      cooldown: 0,
+      cost: 1,
+      cooldown: 5,
       description: "I am a card",
     },
     {
       id: 36,
-      name: "THIRTY-SEVEN",
-      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 15,
+      name: "LOSE",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 50,
       cost: 5,
-      cooldown: 1,
+      cooldown: 10,
       description: "I am a card",
     },
   ],
@@ -373,9 +373,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -392,9 +392,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -406,13 +406,13 @@ const database = {
       name: "Samuel Chen",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
-        "Ce professeur saura vous guider à travers le bon chemin pour devenir un dresseur respectueux de l'environnemnt",
+        "Ce professeur saura vous guider à travers le bon chemin pour devenir un dresseur respectueux de la faune et de la flore",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -424,13 +424,13 @@ const database = {
       name: "Raak",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
-        "Vous connaissez d'hors et déjà cet incroyable professeur qui brille autant par ces connaissances que par sa barbe",
+        "Ce youtuber excentrique vous fera visité les lieux les plus insolite du monde avec des anecdotes tout aussi loufoques les unes que les autres",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -441,13 +441,14 @@ const database = {
       id: crypto.randomUUID(),
       name: "Frederic Trautmann",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Frédéric Trautmann est maître de conférences en théologie morale et en éthique théologique à la faculté de théologie catholique de l’Université de Strasbourg",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -462,9 +463,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -475,13 +476,14 @@ const database = {
       id: crypto.randomUUID(),
       name: "Z",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Vous connaissez d'hors et déjà cet incroyable professeur qui brille autant de par ces connaissances que de par sa barbe",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -496,9 +498,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -513,9 +515,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -530,9 +532,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -547,9 +549,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -564,9 +566,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -581,9 +583,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -598,9 +600,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -615,9 +617,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -632,9 +634,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -649,9 +651,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -666,9 +668,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -683,9 +685,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -700,9 +702,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -717,9 +719,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -734,9 +736,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -751,9 +753,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -768,9 +770,9 @@ const database = {
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -787,14 +789,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -804,14 +806,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -821,14 +823,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -838,14 +840,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -855,14 +857,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -872,14 +874,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -889,14 +891,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -906,14 +908,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -923,14 +925,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -940,14 +942,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -957,14 +959,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -974,14 +976,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -991,14 +993,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -1008,14 +1010,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -1025,14 +1027,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -1042,14 +1044,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -1059,14 +1061,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -1076,14 +1078,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -1093,14 +1095,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -1110,14 +1112,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
     {
       id: crypto.randomUUID(),
@@ -1127,14 +1129,14 @@ const database = {
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [7, 8, 9],
+      cardsToGiveDefeat: [10, 11, 12],
     },
 
     // University authorities
@@ -1142,103 +1144,109 @@ const database = {
       id: crypto.randomUUID(),
       name: "Unistra",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 150,
+      description:
+        "L'histoire de l'université épouse celle de sa ville et de sa région. C'est ainsi à l'appel de la ville de Strasbourg que Jean Sturm crée, en 1538, le Gymnase protestant, élevé au rang d'Académie en 1556 avant d'être transformé successivement en Université (1621), puis en Université royale (1631).",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [13, 14, 15],
+      cardsToGiveDefeat: [16, 17, 18],
     },
     {
       id: crypto.randomUUID(),
       name: "Université d'Artois",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 150,
+      description:
+        "L’Université d'Artois est implantée sur différents points du territoire du Nord-Pas de Calais : Arras (siège), Béthune, Douai, Lens et Liévin. Elle comprend huit UFR, deux IUT, une école d'ingénieurs, un service de formation continue (FCU) et dix-sept centres de recherche. Depuis sa création en 1992, l’Université d’Artois s’impose comme un acteur de promotion sociale et bénéficie d’un environnement convivial et stimulant propice aux études et à la culture.",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [13, 14, 15],
+      cardsToGiveDefeat: [16, 17, 18],
     },
     {
       id: crypto.randomUUID(),
       name: "Université du Listenbourg",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 150,
+      description:
+        "Quoi de plus glorieux pour un pays que d'accueillir la plus université magique du monde ?",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [13, 14, 15],
+      cardsToGiveDefeat: [16, 17, 18],
     },
     {
       id: crypto.randomUUID(),
       name: "Université Toulouse Jean Jaurès",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 150,
+      description:
+        "L’Université Toulouse - Jean Jaurès, université d’arts, lettres et langues et sciences humaines et sociales, est membre fondateur de l'Université de Toulouse. Héritière de la faculté des lettres, elle s’enracine dans une tradition de plusieurs siècles et s’inscrit dans une longue tradition d’humanisme et d’ouverture disciplinaire. Créée en 1229, elle connaît au XVIème siècle, une grande renommée, puisqu’elle accueille des humanistes prestigieux tels Michel Servet, Étienne Dolet, Michel de l'Hospital, Rabelais et probablement Montaigne. En 1808, devenue Université impériale, elle regroupe les Facultés de Théologie Catholique et Protestante, des Lettres, de Droit, des Sciences et une école de Médecine. Au XXe siècle, l'Université des Lettres atteint son plein développement : elle quitte le centre ville en 1968 pour s'installer définitivement en 1971 dans le nouveau quartier du Mirail.",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [13, 14, 15],
+      cardsToGiveDefeat: [16, 17, 18],
     },
     {
       id: crypto.randomUUID(),
       name: "Université de Rennes",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 150,
+      description:
+        "L’Université de Rennes est un établissement public expérimental. Ouverte sur l’Europe et le monde, au cœur de la Région Bretagne et en lien avec Rennes Métropole et son écosystème, elle est bâtie sur une histoire commune et les atouts de ses membres fondateurs. Elle poursuit une ambition : relever les grands défis sociétaux d’un monde en transition en particulier dans les domaines de l’environnement, de la santé globale et du numérique. ",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [13, 14, 15],
+      cardsToGiveDefeat: [16, 17, 18],
     },
     {
       id: crypto.randomUUID(),
       name: "Université de Bordeaux",
       type: "university", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 150,
+      description:
+        "Rejoindre l’université de Bordeaux, c’est intégrer l’une des premières universités de France. C’est travailler dans un cadre privilégié, au sein d’une communauté diverse et ouverte. C’est s’engager à relever les défis scientifiques et sociétaux du XXIe siècle.",
+      persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [13, 14, 15],
+      cardsToGiveDefeat: [16, 17, 18],
     },
 
     // Rectorate authorities
@@ -1246,103 +1254,109 @@ const database = {
       id: crypto.randomUUID(),
       name: "Académie du monde magique",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 200,
+      description:
+        "Tout le monde sait au fond de lui qu'il existe quelque part assez de magie pour faire naître les univers de fiction.",
+      persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [19, 20, 21],
+      cardsToGiveDefeat: [22, 23, 24],
     },
     {
       id: crypto.randomUUID(),
-      name: "Académie du Grand Est",
+      name: "Région académique Grand Est",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 200,
+      description:
+        "Avec 908 280 élèves, 218 088 étudiants et 95 262 personnels, la Région académique Grand Est est , depuis le 1er janvier 2020, le nouvel échelon stratégique régional de l’administration déconcentrée des ministères de l’Éducation nationale et de la Jeunesse, et du ministère de l’Enseignement supérieur et de la Recherche. Son recteur est Pierre-François Mourier",
+      persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [19, 20, 21],
+      cardsToGiveDefeat: [22, 23, 24],
     },
     {
       id: crypto.randomUUID(),
-      name: "Académie des Hauts-de-France",
+      name: "Région académique Hauts-de-France",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 200,
+      description:
+        "256 026 Étudiants, 117 248 Personnels, 5 Universités publics La région académique Hauts-de-France est constituée des académies d'Amiens (départements de l'Aisne, de l'Oise et de la Somme) et de Lille (départements du Nord et du Pas-de-Calais). ",
+      persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [19, 20, 21],
+      cardsToGiveDefeat: [22, 23, 24],
     },
     {
       id: crypto.randomUUID(),
-      name: "Académie d'Occitanie",
+      name: "Région Académique Occitanie",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 200,
+      description:
+        "72 724 km², 6 millions d'habitants, 13 départements et près de 4 500 communes. La région académique Occitanie est composée des académies de Montpellier et de Toulouse. Elle constitue l’échelon de mise en cohérence des politiques éducatives régionales. ",
+      persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [19, 20, 21],
+      cardsToGiveDefeat: [22, 23, 24],
     },
     {
       id: crypto.randomUUID(),
-      name: "Académie de Bretagne",
+      name: "Région Académique Bretagne",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 200,
+      description:
+        "La région académique découle de l’application du cadre régional fixé par la loi du 16 janvier 2015, avec la création de 17 régions. L’académie de Rennes conserve par ailleurs son organisation et ses missions.",
+      persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [19, 20, 21],
+      cardsToGiveDefeat: [22, 23, 24],
     },
     {
       id: crypto.randomUUID(),
-      name: "Académie de Nouvelle Aquitaine",
+      name: "Région académique Nouvelle-Aquitaine",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 200,
+      description:
+        "71 999 apprentis, 4 868 écoles maternelles et primaires, la région académique Nouvelle-Aquitaine comprend les académies de Bordeaux, Limoges et Poitiers. Ce rapprochement des trois académies découle de l’application du cadre régional fixé par la loi du 16 janvier 2015, avec la création de 18 régions académiques. ",
+      persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [19, 20, 21],
+      cardsToGiveDefeat: [22, 23, 24],
     },
 
     // HCERES authority | Only one because its a national entity
@@ -1351,18 +1365,18 @@ const database = {
       name: "HCERES",
       type: "HCERES", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
-        "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur",
-      persuasionNeeded: 250,
+        "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur. C’est l'autorité publique indépendante (créée en 2013) chargée d’évaluer l’ensemble des structures de l’enseignement supérieur et de la recherche, ou de valider les procédures d’évaluations conduites par d’autres instances. Par ses analyses, ses évaluations, et ses recommandations, il accompagne, conseille et soutient la démarche d’amélioration de la qualité de l’enseignement supérieur et de la recherche en France.",
+      persuasionNeeded: 1000,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [25, 26, 27],
+      cardsToGiveDefeat: [28, 29, 30],
     },
 
     // DGESIP authority | Only one because its a notional entity
@@ -1371,17 +1385,17 @@ const database = {
       name: "DGESIP",
       type: "DGESIP", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
-        "Direction générale de l'enseignement supérieur et de l'insertion professionnelle",
-      persuasionNeeded: 300,
+        "Direction générale de l'enseignement supérieur et de l'insertion professionnelle. C’est une direction du Ministère de l'Enseignement supérieur, de la Recherche et de l'Innovation en France. Elle est chargée de définir, coordonner et mettre en œuvre la politique nationale en matière d’enseignement supérieur et d’insertion professionnelle des étudiants. Ses actions visent à garantir la qualité et l’adéquation de l'offre de formation universitaire avec les besoins de la société et de l'économie.",
+      persuasionNeeded: 2000,
       damage_coefficient_table: {
-        money: 2,
+        money: 1,
         student: 1,
-        teacher: 0.5,
+        teacher: 1,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [31, 32, 33],
+      cardsToGiveDefeat: [34, 35, 36],
     },
   ],
 
@@ -1624,8 +1638,8 @@ const higherAuthorities = {
   "IUT Robert Schuman": "Unistra",
   "UFR de mathématique et d'informatique": "Unistra",
   "Faculté de théologie catholique": "Unistra",
-  Unistra: "Académie du Grand Est",
-  "Académie du Grand Est": "HCERES",
+  Unistra: "Région académique Grand Est",
+  "Région académique Grand Est": "HCERES",
   // Artois
   "Serge Chaumier": "UFR de Lettres et Arts",
   "Amandine MERCIER": "UFR de Lettres et Arts",
@@ -1636,8 +1650,8 @@ const higherAuthorities = {
   "UFR d'Histoire Géographie Patrimoines": "Université d'Artois",
   "UFR staps": "Université d'Artois",
   "IUT de Béthune": "Université d'Artois",
-  "Université d'Artois": "Académie des Hauts-de-France",
-  "Académie des Hauts-de-France": "HCERES",
+  "Université d'Artois": "Région académique Hauts-de-France",
+  "Région académique Hauts-de-France": "HCERES",
   // Toulouse
   "Isabelle Labrouillère": "Ecole Nationale Supérieure d'Audiovisuel",
   "Christophe SERRA-MALLOL":
@@ -1645,8 +1659,8 @@ const higherAuthorities = {
   "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation":
     "Université Toulouse Jean Jaurès",
   "Ecole Nationale Supérieure d'Audiovisuel": "Université Toulouse Jean Jaurès",
-  "Université Toulouse Jean Jaurès": "Académie d'Occitanie",
-  "Académie d'Occitanie": "HCERES",
+  "Université Toulouse Jean Jaurès": "Région Académique Occitanie",
+  "Région Académique Occitanie": "HCERES",
   // Rennes
   "Luca Paltrinieri": "UFR de Philosophie",
   "Yves LE DREAN": "UFR Sciences de la vie & de l'environnement",
@@ -1656,8 +1670,8 @@ const higherAuthorities = {
   "UFR Sciences de la vie & de l'environnement": "Université de Rennes",
   "Faculté de droit et de science politique": "Université de Rennes",
   "Faculté des Sciences pharmaceutiques et biologiques": "Université de Rennes",
-  "Université de Rennes": "Académie de Bretagne",
-  "Académie de Bretagne": "HCERES",
+  "Université de Rennes": "Région Académique Bretagne",
+  "Région Académique Bretagne": "HCERES",
   // Bordeaux
   "Stéphanie MARCHAND-MARION": "Institut des Sciences de la Vigne et du Vin",
   "Pierre-Louis Teissedre": "Institut des Sciences de la Vigne et du Vin",
@@ -1670,8 +1684,8 @@ const higherAuthorities = {
   "Institut des Sciences de la Vigne et du Vin": "Université de Bordeaux",
   "UFR des Sciences médicales": "Université de Bordeaux",
   "Département des Sciences Archéologiques": "Université de Bordeaux",
-  "Université de Bordeaux": "Académie de Nouvelle Aquitaine",
-  "Académie de Nouvelle Aquitaine": "HCERES",
+  "Université de Bordeaux": "Région académique Nouvelle-Aquitaine",
+  "Région académique Nouvelle-Aquitaine": "HCERES",
   // Nationnal
   HCERES: "DGESIP",
 };
