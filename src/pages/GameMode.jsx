@@ -23,7 +23,7 @@ export default function GameMode() {
 
   const diplomas = window.api.selectFromDatabase({
     table: "university_diplomas",
-    selectedColumns: ["id", "name", "description", "logo"],
+    selectedColumns: ["id", "name", "description", "color", "logo"],
     condition: null,
   });
 

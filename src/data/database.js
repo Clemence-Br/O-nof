@@ -12,7 +12,7 @@ import {
   faDumbbell,
   faAtom,
   faCross,
-  faNutritionix,
+  faSeedling,
   faCommentDots,
   faMagnifyingGlass,
   faWater,
@@ -968,7 +968,7 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
+      name: "Institut Supérieur du Tourisme de l'hôtellerie et de l'Alimentation",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
       persuasionNeeded: 100,
@@ -1392,7 +1392,7 @@ const database = {
       name: "BUT pour devenir Aurore",
       description:
         "Si vous voulez devenir chasseur de mages noirs il vous faut au préalable être en possession de la mention excellente à l'ASPIC et posséder un casier judiciaire vierge.",
-      color: "amber-500",
+      color: "bg-amber-500",
       responsible_authority: null,
       logo: faWandSparkles,
     },
@@ -1401,7 +1401,7 @@ const database = {
       name: "Master d'astrologie",
       description:
         "Vous avez une licence en divination et vous voulez approfondir vos connaissances ? alors, venez rejoindre le Master d'Astrologie et apprenez comment prévoir l'avenir grâce aux astres.",
-      color: "amber-500",
+      color: "bg-amber-500",
       responsible_authority: null,
       logo: faHatWizard,
     },
@@ -1410,7 +1410,7 @@ const database = {
       name: "BTS Dresseur Pokemon",
       description:
         "Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon",
-      color: "amber-500",
+      color: "bg-amber-500",
       responsible_authority: null,
       logo: faMobile,
     },
@@ -1419,7 +1419,7 @@ const database = {
       name: "Licence étude des micros nations",
       description:
         "Vous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micros nations est fait pour vous, partez à la découverte des ces Etats reconnus par personnesVous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micro-nations est fait pour vous, partez à la découverte de ces États reconnus par personne",
-      color: "amber-500",
+      color: "bg-amber-500",
       responsible_authority: null,
       logo: faMapLocationDot,
     },
@@ -1428,7 +1428,7 @@ const database = {
       name: "BUT informatique",
       description:
         "Des enseignants qui font de la pédagogie un art et une discipline recherchée, venez tenter l'aventure du cyber",
-      color: "pink-300",
+      color: "bg-pink-300",
       responsible_authority: null,
       logo: faCode,
     },
@@ -1436,8 +1436,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "BUT Chimie",
       description:
-        "Bienvenue aux nouveaux ! Ici vous serez initiés à la chimie fine, aux méthodes physiques et électrochimiques d’analyses grâce au hall de génie chimique.",
-      color: "pink-300",
+        "Bienvenue aux nouveaux ! Ici vous serez initiés à la chimie fine, aux méthodes physiques et électrochimiques d'analyses grâce au hall de génie chimique.",
+      color: "bg-pink-300",
       responsible_authority: null,
       logo: faFlaskVial,
     },
@@ -1446,7 +1446,7 @@ const database = {
       name: "Licence Mathématiques",
       description:
         "Acueqérez des bases solides en mathématiques pour faire valoir vos connaissances dans la suite de vos études",
-      color: "cyan-400",
+      color: "bg-cyan-400",
       responsible_authority: null,
       logo: faCalculator,
     },
@@ -1454,8 +1454,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Master : Toxicologie et éco-toxicologie",
       description:
-        "La formation fournit à l’étudiant un socle de compétences qui lui permet d’aborder les problématiques environnementales actuelles telles que les impacts des activités humaines sur le fonctionnement des systèmes naturels, la compréhension du vivant et de son fonctionnement en relation avec des contraintes environnementales, la gestion des ressources naturelles, l’analyse et la prévention des risques environnementaux tels que la pollution de l’air et des écosystèmes terrestres et aquatiques, la gestion des sites et sols pollués dans une perspective de changement global. ",
-      color: "cyan-400",
+        "La formation fournit à l'étudiant un socle de compétences qui lui permet d'aborder les problématiques environnementales actuelles telles que les impacts des activités humaines sur le fonctionnement des systèmes naturels, la compréhension du vivant et de son fonctionnement en relation avec des contraintes environnementales, la gestion des ressources naturelles, l'analyse et la prévention des risques environnementaux tels que la pollution de l'air et des écosystèmes terrestres et aquatiques, la gestion des sites et sols pollués dans une perspective de changement global. ",
+      color: "bg-cyan-400",
       responsible_authority: null,
       logo: faSkullCrossbones,
     },
@@ -1464,7 +1464,7 @@ const database = {
       name: "Diplôme national d'oenologuee",
       description:
         "Il vous faut 180 crédits européens en sciences biologiques, chimiques, biochimiques, agronomiques ou équivalents.",
-      color: "cyan-400",
+      color: "bg-cyan-400",
       responsible_authority: null,
       logo: faWineGlass,
     },
@@ -1472,8 +1472,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence : Sciences de la vigne et du vin",
       description:
-        "La licence a pour objectif principal d’accompagner l’orientation des étudiants de niveau Bac vers la filière vitivinicole en développant les compétences nécessaires soit à la poursuite d’étude dans le même secteur soit à l’insertion professionnelle au sein de la filière vigne-vin dans les domaines de l’analyse, le contrôle qualité et l’environnement viti-vinicole.",
-      color: "cyan-400",
+        "La licence a pour objectif principal d'accompagner l'orientation des étudiants de niveau Bac vers la filière vitivinicole en développant les compétences nécessaires soit à la poursuite d'étude dans le même secteur soit à l'insertion professionnelle au sein de la filière vigne-vin dans les domaines de l'analyse, le contrôle qualité et l'environnement viti-vinicole.",
+      color: "bg-cyan-400",
       responsible_authority: null,
       logo: faLeaf,
     },
@@ -1481,8 +1481,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence STAPS - Education et Motricité",
       description:
-        "Cette formation permet l’acquisition de connaissances et compétences permettant d’exercer des fonctions d’encadrement des Activités Physiques et Sportives dans le secteur de l’enseignement et des milieux éducatifs",
-      color: "cyan-400",
+        "Cette formation permet l'acquisition de connaissances et compétences permettant d'exercer des fonctions d'encadrement des Activités Physiques et Sportives dans le secteur de l'enseignement et des milieux éducatifs",
+      color: "bg-cyan-400",
       responsible_authority: null,
       logo: faDumbbell,
     },
@@ -1491,7 +1491,7 @@ const database = {
       name: "Licence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet",
       description:
         " Le parcours Biologie moléculaire, cellulaire et physiologie a pour objectif d'apporter aux étudiants des connaissances solides et des compétences pratiques et analytiques, permettant une compréhension du vivant sous différents aspects",
-      color: "cyan-400",
+      color: "bg-cyan-400",
       responsible_authority: null,
       logo: faAtom,
     },
@@ -1499,26 +1499,26 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence Théologie catholique",
       description:
-        "Scientifique et universitaire, humaine et professionnalisante, alliant tradition et innovation. Notre formation a pour objectif une connaissance panoramique et méthodique de la Tradition chrétienne, de sa genèse et de sa formation dans l’histoire. Elle étudie à cet effet les textes fondateurs et doctrinaux  d’une part et leur réception dans le temps et dans l’espace  d’autre part.",
-      color: "teal-400",
+        "Scientifique et universitaire, humaine et professionnalisante, alliant tradition et innovation. Notre formation a pour objectif une connaissance panoramique et méthodique de la Tradition chrétienne, de sa genèse et de sa formation dans l'histoire. Elle étudie à cet effet les textes fondateurs et doctrinaux  d'une part et leur réception dans le temps et dans l'espace  d'autre part.",
+      color: "bg-teal-400",
       responsible_authority: null,
       logo: faCross,
     },
     {
       id: crypto.randomUUID(),
-      name: "Licence 3 Sociologie et Anthropologie de l’Alimentation",
+      name: "Licence 3 Sociologie et Anthropologie de l'Alimentation",
       description:
-        "Cette licence apporte un approfondissement disciplinaire, et la découverte d’un secteur économique et d’une activité humaine – l’alimentation- faisant intervenir des dimensions sociales.",
-      color: "teal-400",
+        "Cette licence apporte un approfondissement disciplinaire, et la découverte d'un secteur économique et d'une activité humaine – l'alimentation- faisant intervenir des dimensions sociales.",
+      color: "bg-teal-400",
       responsible_authority: null,
-      logo: faNutritionix,
+      logo: faSeedling,
     },
     {
       id: crypto.randomUUID(),
       name: "Licence Philosophie, parcours Généraliste",
       description:
         "Analyser son rapport à son milieu physique, culturel et social et être capable de poser des problèmes, de façon personnelle et argumentée sont les bases de la licence de philosophie. En parcours généraliste, vous explorez tous les domaines d'applications de la philosophie en choisissant deux enseignements complémentaires différents par semestre notamment en Sociologie, Lettres ou Sciences politiques.",
-      color: "teal-400",
+      color: "bg-teal-400",
       responsible_authority: null,
       logo: faCommentDots,
     },
@@ -1526,8 +1526,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Master : Archéologie, sciences pour l'archéologie",
       description:
-        "L'objectif général de la mention est former de futurs experts dans le domaine de l’anthropologie biologique et de la Préhistoire.",
-      color: "teal-400",
+        "L'objectif général de la mention est former de futurs experts dans le domaine de l'anthropologie biologique et de la Préhistoire.",
+      color: "bg-teal-400",
       responsible_authority: null,
       logo: faMagnifyingGlass,
     },
@@ -1535,8 +1535,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Diplôme d'Université Pratique des Soins en Hydrothérapie",
       description:
-        "Le Diplôme d’Université Pratique des soins en hydrothérapie vise à former des agents capables d’assurer en autonomie des prestations d’hydrothérapie et de massages bien-être. Cette formation permet l’acquisition d’un socle de connaissances solides en anatomie, physiologie,pathologies, techniques d’hydrothérapie, indications et contre-indications, autres soins, hygiène, prise en charge du client et gestion des conflits, relations interpersonnelles",
-      color: "green-500",
+        "Le Diplôme d'Université Pratique des soins en hydrothérapie vise à former des agents capables d'assurer en autonomie des prestations d'hydrothérapie et de massages bien-être. Cette formation permet l'acquisition d'un socle de connaissances solides en anatomie, physiologie,pathologies, techniques d'hydrothérapie, indications et contre-indications, autres soins, hygiène, prise en charge du client et gestion des conflits, relations interpersonnelles",
+      color: "bg-green-500",
       responsible_authority: null,
       logo: faWater,
     },
@@ -1545,7 +1545,7 @@ const database = {
       name: "Diplôme de formation générale en sciences pharmaceutiques",
       description:
         "Le DFGSP permet aux étudiants d'acquérir progressivement un socle commun de connaissances indispensables quelle que soit l'orientation ultérieure. Il conduit les étudiants vers la première année du Diplôme de Formation Approfondie en Science Pharmaceutiques afin de poursuivre des études conduisant au diplôme de Docteur d'État en Pharmacie.",
-      color: "green-500",
+      color: "bg-green-500",
       responsible_authority: null,
       logo: faStaffSnake,
     },
@@ -1553,8 +1553,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Diplôme d'Etat : de sage-femme",
       description:
-        "Praticien(ne) de la physiologie, elle a un rôle essentiel et privilégié auprès des femmes, des parents et de leur enfant, avant, pendant ou après la grossesse et l’accouchement.",
-      color: "green-500",
+        "Praticien(ne) de la physiologie, elle a un rôle essentiel et privilégié auprès des femmes, des parents et de leur enfant, avant, pendant ou après la grossesse et l'accouchement.",
+      color: "bg-green-500",
       responsible_authority: null,
       logo: faBaby,
     },
@@ -1562,8 +1562,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Master Expographie - Muséographie Ecoresponsable",
       description:
-        " Il s’agit de savoir concevoir et administrer un projet d’exposition, d’écrire un programme muséographique en connaissant les impératifs de la conservation et les attendus des publics pour favoriser les médiations culturelles opérantes.",
-      color: "rose-600",
+        "Il s'agit de savoir concevoir et administrer un projet d'exposition, d'écrire un programme muséographique en connaissant les impératifs de la conservation et les attendus des publics pour favoriser les médiations culturelles opérantes.",
+      color: "bg-rose-600",
       responsible_authority: null,
       logo: faBuildingColumns,
     },
@@ -1571,8 +1571,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence Arts du spectacle",
       description:
-        "Les enseignements comprennent des cours théoriques portant sur l’esthétique et l’histoire des arts du spectacle, l’analyse des œuvres dramatiques, les politiques culturelles, ainsi que des ateliers d’écriture dramatique et de pratiques scéniques.",
-      color: "rose-600",
+        "Les enseignements comprennent des cours théoriques portant sur l'esthétique et l'histoire des arts du spectacle, l'analyse des œuvres dramatiques, les politiques culturelles, ainsi que des ateliers d'écriture dramatique et de pratiques scéniques.",
+      color: "bg-rose-600",
       responsible_authority: null,
       logo: faMasksTheater,
     },
@@ -1581,7 +1581,7 @@ const database = {
       name: "LP Guide-conférencier : Monuments, musées et sites",
       description:
         "Cette formation vise à apporter les compétences nécessaires afin que les futurs guides bilingues puissent promouvoir le patrimoine auprès de touristes français et étrangers en assurant un discours interprétatif de qualité et travailler dans les milieux de la culture  mais aussi du tourisme et sur des territoires très diversifiés.",
-      color: "rose-600",
+      color: "bg-rose-600",
       responsible_authority: null,
       logo: faCity,
     },
@@ -1589,8 +1589,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Master 1 REX",
       description:
-        " Ce parcours de recherche se propose ainsi d’envisager la recherche théorique en audiovisuel en articulant pensée verbale et pensée manuelle, articulation qui privilégie une démarche où l’analyse et l’étude esthétique, anthropologique, sociologique, philosophique, historique etc. n’est plus séparée de la fabrique et de la pensée du faire.",
-      color: "rose-600",
+        " Ce parcours de recherche se propose ainsi d'envisager la recherche théorique en audiovisuel en articulant pensée verbale et pensée manuelle, articulation qui privilégie une démarche où l'analyse et l'étude esthétique, anthropologique, sociologique, philosophique, historique etc. n'est plus séparée de la fabrique et de la pensée du faire.",
+      color: "bg-rose-600",
       responsible_authority: null,
       logo: faFilm,
     },
@@ -1598,8 +1598,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence mention Droit, parcours Juriste Franco-Allemand",
       description:
-        "Sélectif dès la première année, le parcours juriste franco-allemand offre à ses étudiants la possibilité de poursuivre leurs études jusqu'au master. L’objectif de cette formation est de permettre aux étudiants de maîtriser deux systèmes juridiques et d’avoir ainsi une double approche dans les fonctions qu’ils occuperont.",
-      color: "rose-600",
+        "Sélectif dès la première année, le parcours juriste franco-allemand offre à ses étudiants la possibilité de poursuivre leurs études jusqu'au master. L'objectif de cette formation est de permettre aux étudiants de maîtriser deux systèmes juridiques et d'avoir ainsi une double approche dans les fonctions qu'ils occuperont.",
+      color: "bg-rose-600",
       responsible_authority: null,
       logo: faScaleBalanced,
     },
@@ -1641,8 +1641,8 @@ const higherAuthorities = {
   // Toulouse
   "Isabelle Labrouillère": "Ecole Nationale Supérieure d'Audiovisuel",
   "Christophe SERRA-MALLOL":
-    "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
-  "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation":
+    "Institut Supérieur du Tourisme de l'hôtellerie et de l'Alimentation",
+  "Institut Supérieur du Tourisme de l'hôtellerie et de l'Alimentation":
     "Université Toulouse Jean Jaurès",
   "Ecole Nationale Supérieure d'Audiovisuel": "Université Toulouse Jean Jaurès",
   "Université Toulouse Jean Jaurès": "Académie d'Occitanie",
@@ -1692,7 +1692,7 @@ const responsibleAuthorities = {
   "Licence STAPS - Education et Motricité": "Véronique Vandenberghe",
   "BUT Chimie": "Ludovic Chaveriat",
   "Master 1 REX": "Isabelle Labrouillère",
-  "Licence 3 Sociologie et Anthropologie de l’Alimentation":
+  "Licence 3 Sociologie et Anthropologie de l'Alimentation":
     "Christophe SERRA-MALLOL",
   "Licence Philosophie, parcours Généraliste": "Luca Paltrinieri",
 
