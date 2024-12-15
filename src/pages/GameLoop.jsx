@@ -183,7 +183,7 @@ export default function GameLoop() {
         <div className="flex items-center justify-center w-full">
           <FontAwesomeIcon
             icon={faQuestionCircle}
-            className="text-purple-500 text-3xl m-3 bg-white rounded-full cursor-pointer"
+            className="text-purple-500 text-3xl m-3 bg-white rounded-full cursor-pointer animate-pulse"
             onPointerOver={() => setQuestionMarkHovered(true)}
             onPointerOut={() => setQuestionMarkHovered(false)}
           />

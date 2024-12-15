@@ -1,5 +1,6 @@
 import React from "react";
 import ActionConsole from "./ActionConsole.jsx";
+import { getCardType } from "../utils/utils.js";
 
 export default function TypeTable({ authority }) {
   const weaknesses = (() => {
@@ -21,13 +22,13 @@ export default function TypeTable({ authority }) {
           <h3 className="font-semibold">Résistances :</h3>
           <ul className="ml-6 mb-4 italic">
             {strengths.map((strength, index) => (
-              <li key={index}>{strength}</li>
+              <li key={index}>{getCardType(strength)}</li>
             ))}
           </ul>
           <h3 className="font-semibold">Faiblesses :</h3>
           <ul className="ml-6 italic">
             {weaknesses.map((weakness, index) => (
-              <li key={index}>{weakness}</li>
+              <li key={index}>{getCardType(weakness)}</li>
             ))}
           </ul>
         </>
