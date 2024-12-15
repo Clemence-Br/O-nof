@@ -12,7 +12,7 @@ import {
   faDumbbell,
   faAtom,
   faCross,
-  faNutritionix,
+  faBowlFood,
   faCommentDots,
   faMagnifyingGlass,
   faWater,
@@ -1261,7 +1261,7 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Académie de Strasbourg",
+      name: "Académie du Grand Est",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
       persuasionNeeded: 200,
@@ -1461,7 +1461,7 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Diplôme national d'oenologuee",
+      name: "Diplôme national d'oenologue",
       description:
         "Il vous faut 180 crédits européens en sciences biologiques, chimiques, biochimiques, agronomiques ou équivalents.",
       color: "cyan-400",
@@ -1511,7 +1511,7 @@ const database = {
         "Cette licence apporte un approfondissement disciplinaire, et la découverte d’un secteur économique et d’une activité humaine – l’alimentation- faisant intervenir des dimensions sociales.",
       color: "teal-400",
       responsible_authority: null,
-      logo: faNutritionix,
+      logo: faBowlFood,
     },
     {
       id: crypto.randomUUID(),
@@ -1625,7 +1625,7 @@ const higherAuthorities = {
   "UFR de mathématique et d'informatique": "Unistra",
   "Faculté de théologie catholique": "Unistra",
   Unistra: "Académie du Grand Est",
-  "Académie de Strasbourg": "HCERES",
+  "Académie du Grand Est": "HCERES",
   // Artois
   "Serge Chaumier": "UFR de Lettres et Arts",
   "Amandine MERCIER": "UFR de Lettres et Arts",
@@ -1707,7 +1707,7 @@ const responsibleAuthorities = {
   "Master : Toxicologie et éco-toxicologie": "Agnès Feurtet-Mazel",
   "Diplôme d'Université Pratique des Soins en Hydrothérapie":
     "Frédéric BAUDUER",
-  "DoctoraLicence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet":
+  "Licence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet":
     "Yves LE DREAN",
 };
 
