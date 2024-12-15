@@ -38,6 +38,8 @@ export default function ModeSelection() {
           diplomas.filter((diploma) => diploma.id === selectedDiploma)[0]
             .description
         }
+        width={"w-1/2"}
+        height={"h-32"}
       />
       {/* <div className="font-bold text-lg text-white mt-4 mb-1">
         {
