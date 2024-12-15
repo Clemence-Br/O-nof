@@ -6,6 +6,9 @@ import Modal from "../components/Modal.jsx";
 import ExitGameLoopModal from "../components/ExitGameLoopModal.jsx";
 import ProgressBar from "../components/ProgressBar.jsx";
 import CardPanel from "../components/CardPanel.jsx";
+import { faUserTie, faQuestionCircle } from "@fortawesome/free-solid-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import TypeTable from "../components/TypeTable.jsx";
 import ActionConsole from "../components/ActionConsole.jsx";
 import VictoryModal from "../components/VictoryModal.jsx";
 import DefeatModal from "../components/DefeatModal.jsx";
@@ -29,6 +32,7 @@ export default function GameLoop() {
   const [cardGivenId, setCardGivenId] = useState(undefined);
   const [persuasion, setPersuasion] = useState(0);
   const [motivation, setMotivation] = useState(100);
+  const [questionMarkHovered, setQuestionMarkHovered] = useState(false);
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
   const gameModeDeckStock = JSON.parse(
     sessionStorage.getItem("gameModeDeckStock")
@@ -207,18 +211,45 @@ export default function GameLoop() {
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <h2 className="text-white">
-        {authority.name} - {getAuthoritieLabel(authority.type)}
-      </h2>
-      <ProgressBar progress={persuasion} color="red-500" />
-      <ActionConsole actionText={actionText} />
+      <div className="flex justify-center items-end w-1/2 relative">
+        <div
+          className={`flex items-end absolute left-0 bottom-0 transition-opacity duration-300 ${
+            questionMarkHovered ? "opacity-100 visible" : "opacity-0 invisible"
+          }`}
+        >
+          <TypeTable authority={authority} />
+        </div>
+
+        <div className="flex items-center justify-center w-full">
+          <FontAwesomeIcon
+            icon={faQuestionCircle}
+            className="text-purple-500 text-3xl m-3 bg-white rounded-full cursor-pointer animate-pulse"
+            onPointerOver={() => setQuestionMarkHovered(true)}
+            onPointerOut={() => setQuestionMarkHovered(false)}
+          />
+          <h2 className="text-white font-semibold">
+            {authority.name} - {getAuthoritieLabel(authority.type)}
+          </h2>
+        </div>
+      </div>
+
+      <ProgressBar progress={persuasion} color="bg-pink-500" />
+
+      <div className="flex justify-center items-center w-3/4 mb-44">
+        <FontAwesomeIcon icon={faUserTie} className="text-white text-8xl m-3" />
+        <ActionConsole
+          actionText={actionText}
+          width={"w-3/4"}
+          height={"h-24"}
+        />
+      </div>
       <CardPanel
         cards={cards}
         onCardClick={handleCardClick}
         onActionTextChange={setActionText}
       />
-      <ProgressBar progress={motivation} color="green-500" />
-
+      <ProgressBar progress={motivation} color="bg-amber-500" />
+      <h2 className="text-white font-semibold">Votre motivation</h2>
       <button
         className="absolute bottom-0 left-0 text-white bg-red-500 py-1 px-2 rounded m-4"
         onClick={() => setModalExitOpen(true)}

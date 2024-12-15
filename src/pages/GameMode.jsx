@@ -50,6 +50,8 @@ export default function GameMode() {
           diplomas.filter((diploma) => diploma.id === selectedDiploma)[0]
             .description
         }
+        width={"w-1/2"}
+        height={"h-32"}
       />
       <Link
         to="/battle_choice"
