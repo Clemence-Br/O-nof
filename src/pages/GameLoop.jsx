@@ -223,7 +223,7 @@ export default function GameLoop() {
         <div className="flex items-center justify-center w-full">
           <FontAwesomeIcon
             icon={faQuestionCircle}
-            className="text-purple-500 text-3xl m-3 bg-white rounded-full cursor-pointer animate-pulse"
+            className="text-purple-500 text-3xl m-3 rounded-full cursor-pointer animate-pulse"
             onPointerOver={() => setQuestionMarkHovered(true)}
             onPointerOut={() => setQuestionMarkHovered(false)}
           />
@@ -237,11 +237,9 @@ export default function GameLoop() {
 
       <div className="flex justify-center items-center w-3/4 mb-44">
         <FontAwesomeIcon icon={faUserTie} className="text-white text-8xl m-3" />
-        <ActionConsole
-          actionText={actionText}
-          width={"w-3/4"}
-          height={"h-24"}
-        />
+        <ActionConsole width={"w-3/4"} height={"h-24"}>
+          {actionText}
+        </ActionConsole>
       </div>
       <CardPanel
         cards={cards}

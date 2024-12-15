@@ -45,14 +45,12 @@ export default function GameMode() {
         selectedDiplomaId={selectedDiploma}
         setSelected={setSelectedDiploma}
       />
-      <ActionConsole
-        actionText={
+      <ActionConsole width={"w-1/2"} height={"h-32"}>
+        {
           diplomas.filter((diploma) => diploma.id === selectedDiploma)[0]
             .description
         }
-        width={"w-1/2"}
-        height={"h-32"}
-      />
+      </ActionConsole>
       <Link
         to="/battle_choice"
         className="cursor-pointer bg-blue-600 hover:bg-blue-700 text-white text-lg font-bold py-2 px-4 rounded mt-4"
