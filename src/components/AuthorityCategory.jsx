@@ -16,7 +16,7 @@ import { getAuthoritieLabel } from "../utils/utils.js";
  */
 export default function AuthorityCategory({ type, data, handleItemClick }) {
   return (
-    <div className="p-4 border-2 border-sky-500 rounded">
+    <div className="p-4 border-2 border-sky-500 rounded-lg">
       <h2 className="text-white font-bold text-2xl text-center">
         {getAuthoritieLabel(type)}
       </h2>
