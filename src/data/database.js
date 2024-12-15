@@ -1261,7 +1261,7 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Académie de Strasbourg",
+      name: "Académie du Grand Est",
       type: "rectorate", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description: "",
       persuasionNeeded: 200,
@@ -1461,7 +1461,7 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Diplôme national d'oenologuee",
+      name: "Diplôme national d'oenologue",
       description:
         "Il vous faut 180 crédits européens en sciences biologiques, chimiques, biochimiques, agronomiques ou équivalents.",
       color: "bg-cyan-400",
@@ -1488,7 +1488,7 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Licence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet",
+      name: "Licence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologie",
       description:
         " Le parcours Biologie moléculaire, cellulaire et physiologie a pour objectif d'apporter aux étudiants des connaissances solides et des compétences pratiques et analytiques, permettant une compréhension du vivant sous différents aspects",
       color: "bg-cyan-400",
@@ -1625,7 +1625,7 @@ const higherAuthorities = {
   "UFR de mathématique et d'informatique": "Unistra",
   "Faculté de théologie catholique": "Unistra",
   Unistra: "Académie du Grand Est",
-  "Académie de Strasbourg": "HCERES",
+  "Académie du Grand Est": "HCERES",
   // Artois
   "Serge Chaumier": "UFR de Lettres et Arts",
   "Amandine MERCIER": "UFR de Lettres et Arts",
@@ -1707,7 +1707,7 @@ const responsibleAuthorities = {
   "Master : Toxicologie et éco-toxicologie": "Agnès Feurtet-Mazel",
   "Diplôme d'Université Pratique des Soins en Hydrothérapie":
     "Frédéric BAUDUER",
-  "DoctoraLicence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet":
+  "Licence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologie":
     "Yves LE DREAN",
 };
 
