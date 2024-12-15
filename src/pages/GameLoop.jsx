@@ -7,25 +7,32 @@ import ExitGameLoopModal from "../components/ExitGameLoopModal.jsx";
 import ProgressBar from "../components/ProgressBar.jsx";
 import CardPanel from "../components/CardPanel.jsx";
 import ActionConsole from "../components/ActionConsole.jsx";
+import VictoryModal from "../components/VictoryModal.jsx";
+import DefeatModal from "../components/DefeatModal.jsx";
 
+/**
+ * GameLoop component handles the main game logic and UI rendering.
+ * It manages the game state, including persuasion, motivation, cards, and cooldowns.
+ * It also handles the game over conditions and card distribution based on game mode.
+ *
+ * @returns {JSX.Element} The rendered component.
+ */
 export default function GameLoop() {
   useDocumentTitle("GameLoop");
   const navigate = useNavigate();
 
   const { fightId } = useParams();
-  // console.log(fightId);
 
   const [actionText, setActionText] = useState("");
   const [modalExitOpen, setModalExitOpen] = useState(false);
+  const [modalEndFightOpen, setmodalEndFightOpen] = useState(false);
+  const [cardGivenId, setCardGivenId] = useState(undefined);
   const [persuasion, setPersuasion] = useState(0);
   const [motivation, setMotivation] = useState(100);
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
   const gameModeDeckStock = JSON.parse(
     sessionStorage.getItem("gameModeDeckStock")
   );
-
-  //console.log(fightId);
-  //console.log(gameModeData);
 
   const authority = window.api.selectFromDatabase({
     table: "university_authorities",
@@ -54,6 +61,7 @@ export default function GameLoop() {
       })
       .map((card) => ({ ...card, visible: true }))
   );
+
   // Table in the form {id: cooldown} with id being the card's id and cooldown being the remaining time before it can be reused
   const [cooldownTable, setCooldownTable] = useState(
     cards.reduce((acc, card) => {
@@ -62,13 +70,23 @@ export default function GameLoop() {
     }, {})
   );
 
+  /**
+   * Distributes a card based on the game mode (victory or defeat).
+   * Updates the game mode data and the deck or stock accordingly.
+   *
+   * @param {string} mode - The mode of the game, either "victory" or "defeat".
+   */
   const giveGard = (mode) => {
+    // Determine witch table to use
     const cardsToGive =
       mode === "victory"
         ? gameModeData[fightId].cardsToGiveVictory
         : gameModeData[fightId].cardsToGiveDefeat;
+
+    // Determine the card to give
     const indexCardToGive =
       cardsToGive[Math.floor(Math.random() * cardsToGive.length)];
+
     if (mode === "victory") {
       gameModeData[fightId].cardsToGiveVictory = cardsToGive.filter(
         (card) => card !== indexCardToGive
@@ -78,11 +96,12 @@ export default function GameLoop() {
         (card) => card !== indexCardToGive
       );
     }
-    //console.log(gameModeData[fightId].cardsToGiveVictory);
-    //console.log(gameModeData[fightId].cardsToGiveDefeat);
+
+    // Update the number of cards given
     gameModeData[fightId].nbCardsGiven += 1;
     sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
+    // Update the deck or the stock accordingly to the number of cards in the deck
     gameModeDeckStock.deck.length < 9
       ? gameModeDeckStock.deck.push(indexCardToGive)
       : gameModeDeckStock.stock.push(indexCardToGive);
@@ -90,22 +109,33 @@ export default function GameLoop() {
       "gameModeDeckStock",
       JSON.stringify(gameModeDeckStock)
     );
+
+    return indexCardToGive;
   };
 
-  // Cath the victory or defeat
+  // Check if the game is over (victory or defeat)
   useEffect(() => {
     if (persuasion >= 100 && motivation > 0) {
+      // Check if the previous fight was a defeat or not to determine the current fight status
       const previousDefeat =
         fightId > 0 ? gameModeData[fightId - 1].defeaded : "defeaded";
+
+      // Update the defeaded status of the current fight
       gameModeData[fightId].defeaded =
         previousDefeat === "defeaded" ? "defeaded" : "waiting_previous";
-      gameModeData[fightId].nbCardsGiven != 3 && giveGard("victory"); // Give a card only if the authority did not give these 3 cards
+
+      // Give a card if three cards have not been given yet
+      gameModeData[fightId].nbCardsGiven != 3 &&
+        setCardGivenId(giveGard("victory")); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
-      navigate(`/game_loop/${parseInt(fightId)}/victory`);
+      setmodalEndFightOpen(true);
     } else if (motivation <= 0) {
-      gameModeData[fightId].nbCardsGiven != 3 && giveGard("defeat"); // Give a card only if the authority did not give these 3 cards
-      navigate(`/game_loop/${parseInt(fightId)}/defeat`);
+      // Give a card if three cards have not been given yet
+      gameModeData[fightId].nbCardsGiven != 3 &&
+        setCardGivenId(giveGard("defeat")); // Give a card only if the authority did not give these 3 cards
+
+      setmodalEndFightOpen(true);
     }
   }, [persuasion, motivation]);
 
@@ -121,6 +151,16 @@ export default function GameLoop() {
     );
   }, [cooldownTable]);
 
+  /**
+   * Handles the click event on a card.
+   *
+   * @param {Object} card - The card object that was clicked.
+   * @param {number} card.id - The unique identifier of the card.
+   * @param {string} card.type - The type of the card (e.g., "money", "student", "teacher", "structure", "employment_pool").
+   * @param {number} card.cooldown - The cooldown value of the card.
+   * @param {number} card.damage - The damage value of the card.
+   * @param {number} card.cost - The cost value of the card.
+   */
   const handleCardClick = (card) => {
     // Update the cooldown table
     setCooldownTable((prevCooldownTable) =>
@@ -135,9 +175,7 @@ export default function GameLoop() {
       }, {})
     );
 
-    //console.log(card);
-
-    // Decrease the persuasion and motivation
+    // Calculate the damage coefficient
     const damage_coefficient = (() => {
       switch (card.type) {
         case "money":
@@ -156,6 +194,8 @@ export default function GameLoop() {
     })();
 
     console.log(damage_coefficient);
+
+    // Update the persuasion and motivation
     setPersuasion(
       persuasion +
         Math.round(
@@ -189,6 +229,17 @@ export default function GameLoop() {
       {modalExitOpen && (
         <Modal>
           <ExitGameLoopModal setModalExitOpen={setModalExitOpen} />
+        </Modal>
+      )}
+
+      {modalEndFightOpen && (
+        <Modal>
+          {gameModeData[fightId].defeaded === "defeaded" ||
+          gameModeData[fightId].defeaded === "waiting_previous" ? (
+            <VictoryModal cardGivenId={cardGivenId} fightId={fightId} />
+          ) : (
+            <DefeatModal cardGivenId={cardGivenId} />
+          )}
         </Modal>
       )}
     </div>
