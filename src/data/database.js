@@ -441,8 +441,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Frederic Trautmann",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description:
-        "Frédéric Trautmann est maître de conférences en théologie morale et en éthique théologique à la faculté de théologie catholique de l’Université de Strasbourg",
+      description: "Responsable de la formation Licence Théologie catholique",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -459,7 +458,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Carlo Gasbarri",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description: "Responsable de la formation Licence Mathématiques ",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -494,7 +493,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Amandine MERCIER",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description: "Responsable de la formation Licence Arts du spectacle",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -511,7 +510,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Delphine Hanquiez",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation LP Guide-conférencier : Monuments, musées et sites",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -528,7 +528,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Serge Chaumier",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Master Expographie - Muséographie Ecoresponsable",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -545,7 +546,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Véronique Vandenberghe",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Licence STAPS - Education et Motricité",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -562,7 +564,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Ludovic Chaveriat",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description: "Responsable de la formation BUT Chimie",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -579,7 +581,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Isabelle Labrouillère",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description: "Responsable de la formation Master 1 REX",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -596,7 +598,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Christophe SERRA-MALLOL",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Licence 3 Sociologie et Anthropologie de l’Alimentation",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -613,7 +616,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Odile SERGENT",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Diplôme de formation générale en sciences pharmaceutiques",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -630,7 +634,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Xavier VOLMERANGE",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Licence mention Droit, parcours Juriste Franco-Allemand",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -647,7 +652,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Luca Paltrinieri",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Licence Philosophie, parcours Généraliste",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -664,7 +670,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Stéphanie MARCHAND-MARION",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Licence : Sciences de la vigne et du vin",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -681,7 +688,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Severine Barandon",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description: "Responsable de la formation Diplôme d'Etat : de sage-femme",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -698,7 +705,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "David Cochard",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Master : Archéologie, sciences pour l'archéologie",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -715,7 +723,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Pierre-Louis Teissedre",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description: "Responsable de la formation Diplôme national d'oenologue",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -732,7 +740,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Agnès Feurtet-Mazel",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Master : Toxicologie et éco-toxicologie",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -749,7 +758,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Frédéric BAUDUER",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Diplôme d'Université Pratique des Soins en Hydrothérapie",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -766,7 +776,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Yves LE DREAN",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Responsable de la formation Licence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologiet",
       persuasionNeeded: 50,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -785,7 +796,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Poudlard",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Qui l'eut crut cette mythique école existe bel et bien, avec un peu de chance vous aussi une chouette viendra s'écraser contre votre vitre",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -802,7 +814,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Céladopole",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Ce lieu aux allures de ville touristique cache en fait le plus grand secret de l'humanité, des créatures aux pouvoirs étranges sont capables de modifier les lois de la nature",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -819,7 +832,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Université de la microfrancophonie",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Dans le monde certains Etats ne sont reconnus par personne sauf par d'autres Etats qui ne sont reconnu par personne, ils ont donc décidés de créer une entité fédérative",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -836,7 +850,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "IUT Robert Schuman",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Un très bel IUT niché au coeur de la vie Alsacienne vous pourrez découvrir la vie scientifique de la plus belle région au monde, en toute modestie ",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -853,7 +868,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Faculté de théologie catholique",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Dans le paysage universitaire français, la Faculté de Théologie Catholique de Strasbourg, fondée en 1902, est une institution originale à plus d’un titre : À cause de son histoire, elle est la seule Faculté de Théologie Catholique française bénéficiant d’une double reconnaissance par l’État et le Saint-Siège. En raison de son statut, par un accord avec le Saint-Siège, elle délivre aussi des diplômes canoniques. Parce qu’elle est intégrée dans une université française, elle a pour mission l’enseignement, la recherche et la formation selon les critères académiques en vigueur en France.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -870,7 +886,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "UFR de mathématique et d'informatique",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "L'UFR de mathématique et d'informatique a pour mission de former au plus haut niveau des mathématiciens et des informaticiens qui ont vocation à s'intégrer dans les entreprises ou poursuivre dans l'enseignement et/ou la recherche. Cette Unité de Formation et de Recherche s'appuie sur les ressources des laboratoires de recherche où travaillent de brillants enseignants et chercheurs, fortement impliqués dans l'offre de formation.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -887,7 +904,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "UFR de Lettres et Arts",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Pour une meilleure intégration dans l'enseignement supérieur, des directeurs d'études et des tuteurs accompagnent les étudiants de 1ère année et les suivent individuellement. Ceux-ci bénéficient également d'une formation en informatique complète adaptée à leur parcours ainsi que d'entraînements personnalisés à la maîtrise de la langue à partir du projet Voltaire. Ils ont à leur disposition la bibliothèque universitaire et ses ressources numériques, les laboratoires de langues, et peuvent participer à de nombreuses activités artistiques, culturelles et sportives.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -904,7 +922,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "UFR d'Histoire Géographie Patrimoines",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "C’est dans un cadre agréable, à taille humaine, que toute l’équipe pédagogique et administrative se mobilise aux côtés des étudiants pour les mener vers le chemin de la réussite : tutorat, aide à la méthodologie, découverte et apprentissage de nouvelles technologies aideront le jeune lycéen à devenir un étudiant autonome. Cours Magistraux (CM), Travaux Dirigés (TD) mais aussi sorties pédagogiques, voyages ou encore vie associative concourent au dynamisme de l’UFR et à la réussite de chacun !",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -921,7 +940,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "UFR staps",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Depuis 1995, La Faculté des Sports et de l’Éducation Physique de Liévin propose aux étudiant(e)s une offre de formation diversifiée et stabilisée du Bac+ 2  au Doctorat. Implantée au cœur du pôle d’excellence sportif, à proximité de l’Aréna Stade Couvert, la Faculté est un acteur majeur du cluster Vivalley Sport Santé et bien être.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -938,7 +958,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "IUT de Béthune",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "L’IUT de Béthune met un point d’honneur à entretenir les partenariats avec les entreprises locales, régionales et nationales. Cette volonté d’être en interaction avec la réalité du monde professionnel trouve une continuité dans le parcours des étudiants : ceux-ci travaillent sur des projets tuteurés souvent proposés par les entreprises elles-mêmes et effectuent plusieurs stages afin de mettre en pratique ce qu’ils ont appris pendant leur formation à l’IUT. Par ailleurs, l’IUT de Béthune est, depuis sa création, un pionnier en termes d’échanges internationaux. Il permet à un grand nombre d’étudiants d’effectuer leur stage de fin d’étude à l’étranger.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -955,7 +976,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Ecole Nationale Supérieure d'Audiovisuel",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Première et unique École Nationale Supérieure de Cinéma ouverte en région.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -972,7 +994,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Institut Supérieur du Tourisme de l’hôtellerie et de l’Alimentation",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "“L’Institut Supérieur du Tourisme, de l’Hôtellerie et de l’Alimentation (ISTHIA) est né il y a plus de 35 ans au sein de l’Université Toulouse – Jean Jaurès. Sa forme actuelle résulte de la transformation en 2012 du Centre d’études du tourisme, de l’hôtellerie et de l’alimentation (CETIA) en Institut Supérieur du Tourisme, de l’Hôtellerie et de l’Alimentation (ISTHIA). Jean-Louis Zévaco, hôtelier de cœur depuis plus de 50 ans, préside le Conseil d’institut.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -989,7 +1012,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Faculté des Sciences pharmaceutiques et biologiques",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description: "Bonne chance pour les études en médecine",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1006,7 +1029,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Faculté de droit et de science politique",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "La Faculté de droit et de science politique de l’Université de Rennes est porteuse d’un projet pédagogique ambitieux et ancré dans des valeurs fortes : la pluridisciplinarité, l’excellence et la professionnalisation. Elle offre à ses 4800 étudiants un large spectre de formations qui couvre l’essentiel des champs disciplinaires du droit et de la science politique.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1023,24 +1047,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "UFR de Philosophie",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
-      persuasionNeeded: 100,
-      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
-      damage_coefficient_table: {
-        money: 1,
-        student: 1,
-        teacher: 1,
-        structure: 1,
-        employment_pool: 1,
-      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
-    },
-    {
-      id: crypto.randomUUID(),
-      name: "Département des Sciences Archéologiques",
-      type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description: "...",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1057,7 +1064,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "UFR des Sciences médicales",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "L'UFR des sciences médicales accueille chaque année plus de 12 000 étudiants, du Pass au 3e cycle ainsi qu'en Formation continue. Elle accueille aussi, sur trois ans, 4 000 étudiants pour la formation en soins infirmiers, intégrée en 2010 au cursus universitaire du 'LMD'.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1074,7 +1082,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Institut des Sciences de la Vigne et du Vin",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Au cœur de la première région productrice de grands vins dans le Monde, l'Institut des Sciences de la Vigne et du Vin de l'Université de Bordeaux, est un pôle pluridisciplinaire et international de recherche, d'enseignement supérieur et de développement pour relever les défis de l'industrie du vin de demain.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1091,7 +1100,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "UFR Sciences de la vie & de l'environnement",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "L'UFR SVE propose une offre de formation variée dans les domaines des sciences de la vie, ainsi que des formations pluridisciplinaires grâce à l'apport des compétences d'autres composantes de l'université",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1106,9 +1116,10 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Unité de formation de sciences chimiques",
+      name: "L'UF de Biologie",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "Lieu d'échange permanent avec les professionnels de la Biologie qui collaborent à ses activités de recherche et de formation, l'UF de Biologie propose le diplôme de Licence en Biologie aux étudiants désireux de trouver un enseignement supérieur de qualité. Rattachée au collège Sciences et Technologies. Les enseignements peuvent avoir lieu - selon le diplôme, le parcours ou l'année - sur le campus de Bordes à Talence, de Bordeaux-Carreire ou d'Agen.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1125,7 +1136,8 @@ const database = {
       id: crypto.randomUUID(),
       name: "Institut du Thermalisme Campus Santé Dax",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "",
+      description:
+        "L'institut du Thermalisme de l’Université de Bordeaux, Campus Santé Dax, a pour vocation l'enseignement et la recherche spécialisés dans les domaines de l'hydrothérapie, la santé et bien-être, nutrition et prévention. Notre institut universitaire propose une offre de formations qui se décline en diplômes nationaux, diplôme d'université, diplôme inter-universitaire et session courtes de formation professionnelle continue. L'Institut du Thermalisme se positionne depuis quelques années sur plusieurs axes de recherche : la gestion du risque sanitaire, les sciences de gestion appliquées à l'hydrothérapie, la médecine thermale. ",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1677,10 +1689,10 @@ const higherAuthorities = {
   "Pierre-Louis Teissedre": "Institut des Sciences de la Vigne et du Vin",
   "Severine Barandon": "UFR des Sciences médicales",
   "Frédéric BAUDUER": "Institut du Thermalisme Campus Santé Dax",
-  "David Cochard": "Département des Sciences Archéologiques",
-  "Agnès Feurtet-Mazel": "Unité de formation de sciences chimiques",
+  "David Cochard": "L'UF de Biologie",
+  "Agnès Feurtet-Mazel": "L'UF de Biologie",
   "Institut du Thermalisme Campus Santé Dax": "Université de Bordeaux",
-  "Unité de formation de sciences chimiques": "Université de Bordeaux",
+  "L'UF de Biologie": "Université de Bordeaux",
   "Institut des Sciences de la Vigne et du Vin": "Université de Bordeaux",
   "UFR des Sciences médicales": "Université de Bordeaux",
   "Département des Sciences Archéologiques": "Université de Bordeaux",
