@@ -1660,6 +1660,105 @@ const database = {
       logo: faScaleBalanced,
     },
   ],
+
+  // Events
+  events: [
+    // Acts on persuasion
+    {
+      id: crypto.randomUUID(),
+      name: "Lobbying étudiant",
+      description:
+        "Des étudiants et associations s'engagent pour défendre votre projet.",
+      effect: "student_lobbying",
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Manifestation étudiante",
+      description:
+        "Les étudiants se mobilisent contre votre projet. La persuasion en votre projet baisse.",
+      effect: "student_protest",
+    },
+
+    // Acts on motivation
+    {
+      id: crypto.randomUUID(),
+      name: "Encouragement de vos collègues",
+      description:
+        "Vos collègues vous encouragent dans votre projet. La motivation augmente.",
+      effect: "colleagues_encouragement",
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Erreur administrative",
+      description:
+        "Un document important a été perdu causant des retards. Vous perdez de la motivation.",
+      effect: "administrative_error",
+    },
+
+    // Acts on money type of arguments
+    {
+      id: crypto.randomUUID(),
+      name: "Hausse des coûts de fonctionnement",
+      description:
+        "Les coûts de fonctionnement de l'établissement ont augmenté. Les arguments portant sur l'argent sont plus efficaces.",
+      effect: "increase_operating_costs",
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Hausse des subventions de l'Etat",
+      description:
+        "L'Etat a augmenté les subventions accordées à l'établissement. Les arguments portant sur l'argent sont moins efficaces.",
+      effect: "increase_state_grants",
+    },
+
+    // Acts on teacher type of arguments
+    {
+      id: crypto.randomUUID(),
+      name: "Formation intensive des enseignants",
+      description:
+        "Les enseignants ont suivi une formation intensive, leurs cours sont maintenant de meilleure qualité. Les arguments portant sur les effectifs sont plus puissants.",
+      effect: "intensive_training",
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Grève des équipes pédagogique",
+      description:
+        "Le personnel pédagogique est en grève pour des revendications salariales. Vous ne pouvez plus utiliser les arguements portant sur les effectifs.",
+      effect: "teaching_staff_strike",
+    },
+
+    // Acts on structure type of arguments
+    {
+      id: crypto.randomUUID(),
+      name: "Destruction d'une partie des locaux",
+      description:
+        "Une partie des locaux a été détruite par un incendie. Les arguments portant sur les infrastructures sont plus efficaces.",
+      effect: "destruction_premises",
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Réfection des locaux",
+      description:
+        "Les locaux ont été rénovés. Les arguments portant sur les infrastructures sont moins efficaces.",
+      effect: "premises_refurbishment",
+    },
+
+    // Acts on employment_pool type of arguments
+    {
+      id: crypto.randomUUID(),
+      name: "Ouverture d'entreprises dans la région",
+      description:
+        "De nouvelles entreprises se sont installées dans la région, créant de nouveaux emplois. Les arguments portant sur le bassin d'emploie sont moins efficaces.",
+      effect: "opening_companies",
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Fermeture d'entreprises dans la région",
+      description:
+        "De nombreuses entreprises ont fermé, causant une augmentation du chômage. Les arguments portant sur le bassin d'emploie sont plus efficaces.",
+      effect: "closing_companies",
+    },
+  ],
 };
 
 const higherAuthorities = {
