@@ -2,6 +2,7 @@ import React from "react";
 import { getAuthoritieLabel } from "../utils/utils.js";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faXmark } from "@fortawesome/free-solid-svg-icons";
+import TypeTableAndButton from "./TypeTableAndButton.jsx";
 
 /**
  * AuthorityDetailsModal component displays detailed information about an authority.
@@ -22,6 +23,9 @@ export default function AuthorityDetailsModal({ authority, setModalDetails }) {
         icon={faXmark}
         className="cursor-pointer absolute top-3 right-3 text-purple-700 text-3xl"
         onClick={() => setModalDetails(false)}
+      />
+      <TypeTableAndButton
+        damageCoefficientTable={authority.damage_coefficient_table}
       />
       <h2 className="text-4xl font-bold text-white mb-3 mt-3">
         {authority.name}

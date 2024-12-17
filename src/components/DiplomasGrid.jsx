@@ -23,7 +23,7 @@ export default function DiplomasGrid({
       {diplomas.map((diploma) => (
         <div
           key={diploma.id}
-          className={`flex justify-center items-center font-bold text-center ${
+          className={`flex justify-center items-center font-bold text-center cursor-pointer ${
             diploma.id === selectedDiplomaId
               ? "bg-gray-300 text-black animate-bounce"
               : `text-white ${diploma.color} hover:bg-opacity-80`
