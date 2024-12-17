@@ -38,327 +38,357 @@ const database = {
     },
     {
       id: 1,
-      name: "equipe",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 45,
-      cooldown: 0,
-      description: "I am a card",
+      name: "Soutien de mes enseignants",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
+      cost: 25,
+      cooldown: 3,
+      description:
+        "mes professeurs m'ont indique leurs soutiens dans mon projets",
     },
     {
       id: 2,
-      name: "equipe",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "Equipements présents",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
-      cost: 5,
-      cooldown: 8,
-      description: "I am a card",
+      cost: 55,
+      cooldown: 3,
+      description:
+        "Il existe d'hors et déjà les équipements nécessaire à la formation que je souhaite créer",
     },
     {
       id: 3,
-      name: "equipe",
+      name: "Des étudiants motivés",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 1,
-      cost: 4,
-      cooldown: 2,
-      description: "I am a card",
+      damage: 20,
+      cost: 25,
+      cooldown: 3,
+      description:
+        "Après sondage auprès de ma promo il s'avère que plus de la moitié sont prêt à faire ces études si elle venait à exister",
     },
     {
       id: 4,
-      name: "LOSE",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 25,
-      cost: 50,
+      name: "2 ou 3 élèves",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 10,
+      cost: 20,
       cooldown: 1,
-      description: "I am a card",
+      description:
+        "Quand j'étais au lycée il y a des élévès qui voulaient faire ça alors je vous le propose",
     },
     {
       id: 5,
-      name: "LOSE",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "1 professeur",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 15,
       cost: 30,
       cooldown: 1,
-      description: "I am a card",
+      description:
+        "J'ai entendu dire que Monsieur X voulait faire des cours de ce domaine",
     },
     {
       id: 6,
-      name: "LOSE",
-      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "Le même bâtiment",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 6,
       cost: 12,
       cooldown: 1,
-      description: "I am a card",
+      description:
+        "Le bâtiment peut encore accueillir des étudiants, il tombe pas en ruine",
     },
     {
       id: 7,
-      name: "composante",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 100,
-      cost: 40,
-      cooldown: 0,
-      description: "I am a card",
+      name: "Méthodes de financement",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 90,
+      cost: 70,
+      cooldown: 1,
+      description: "Je sais comment financer l'entierté de mon projet",
     },
     {
       id: 8,
-      name: "composante",
+      name: "Infrastructures de composantes",
       type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 25,
+      damage: 75,
       cost: 30,
-      cooldown: 0,
-      description: "I am a card",
+      cooldown: 2,
+      description: "La composante possède les infrastructures nécessaires ",
     },
     {
       id: 9,
-      name: "composante",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "Aides des entreprises",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
-      cost: 40,
-      cooldown: 0,
-      description: "I am a card",
+      cost: 10,
+      cooldown: 3,
+      description:
+        "Des entreprises sont prêtes à nous aider car elles recherchent ce genre de profils",
     },
     {
       id: 10,
-      name: "LOSE",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 50,
-      cooldown: 2,
-      description: "I am a card",
+      name: "Débuts de fonds",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 45,
+      cost: 85,
+      cooldown: 4,
+      description:
+        "Je me suis renseigné pour obtenir les fonds nécessaires je sais maintenant où chercher",
     },
     {
       id: 11,
-      name: "LOSE",
-      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 25,
+      name: "Manque de fonds",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: -25,
       cost: 25,
-      cooldown: 1,
-      description: "I am a card",
+      cooldown: 4,
+      description:
+        "Je ne sais pas où trouver les fonds nécessaire pour ouvrir une nouvelle formation",
     },
     {
       id: 12,
-      name: "LOSE",
-      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 10,
+      name: "Futurs emplois de niche",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
       cost: 10,
-      cooldown: 0,
-      description: "I am a card",
+      cooldown: 4,
+      description: "Il existe un débouché pour cette nouvelle formation",
     },
     {
       id: 13,
-      name: "université",
+      name: "Financement universitaire",
       type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 0,
-      cost: -10,
-      cooldown: 5,
-      description: "I am a card",
+      damage: 20,
+      cost: 5,
+      cooldown: 3,
+      description: "L'Université est prêtes à me financer",
     },
     {
       id: 14,
-      name: "université",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 40,
-      cooldown: 0,
-      description: "I am a card",
+      name: "Situation géographique",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 250,
+      cost: 50,
+      cooldown: 5,
+      description:
+        "L'Université se situe dans une zone géographique avantageuse car dans à proximité de nombreuses entreprises",
     },
     {
       id: 15,
-      name: "université",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 55,
-      cost: 45,
-      cooldown: 0,
-      description: "I am a card",
+      name: "Réputation",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 330,
+      cost: 90,
+      cooldown: 5,
+      description:
+        "La réputation de l'Université est importante et les entreprises sont intéressés pour recruter des étudiants venant d'ici",
     },
     {
       id: 16,
-      name: "LOSE",
-      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 25,
-      cooldown: 2,
-      description: "I am a card",
+      name: "Proximité des entreprises",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 4,
+      cost: 1,
+      cooldown: 1,
+      description:
+        "Le secteur est rempli d'entreprise qui recrutent dans ce domaine",
     },
     {
       id: 17,
-      name: "LOSE",
+      name: "Elèves motivés",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 10,
-      cost: 5,
-      cooldown: 1,
-      description: "I am a card",
+      damage: 1,
+      cost: 4,
+      cooldown: 0,
+      description:
+        "Le sondage révèle qu'un grand nombre d'étudiant est prêt à suivre cette nouvelle offre de formation",
     },
     {
       id: 18,
-      name: "LOSE",
-      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 36,
-      cost: 18,
-      cooldown: 3,
-      description: "I am a card",
+      name: "Professeurs intéressés",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 2,
+      cost: 2,
+      cooldown: 2,
+      description:
+        "Les professeurs sont intéressés pour enseigner suivant cette nouvelle offre de formation",
     },
     {
       id: 19,
-      name: "académie",
+      name: "L'argent coule à flot",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 240,
-      cost: 45,
-      cooldown: 3,
-      description: "I am a card",
+      damage: 450,
+      cost: 10,
+      cooldown: 8,
+      description:
+        "Vous avez réussi à convaincre les institutions que vous saurez où trouver les financements nécessaires",
     },
     {
       id: 20,
-      name: "académie",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 30,
-      cooldown: 3,
-      description: "I am a card",
+      name: "Participation à une conférence",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
+      cost: -5,
+      cooldown: 5,
+      description:
+        "Vous gagnez en popularité auprès des enseignants et cela vous redonne de la motivation",
     },
     {
       id: 21,
-      name: "académie",
+      name: "Soirée étudiante",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 250,
-      cost: 60,
-      cooldown: 3,
-      description: "I am a card",
+      damage: 0,
+      cost: -10,
+      cooldown: 5,
+      description:
+        "Vous parlez avec les étudiants et cela vous redonne de la motivation",
     },
     {
       id: 22,
-      name: "LOSE",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 14,
-      cost: 3,
-      cooldown: 3,
-      description: "I am a card",
+      name: "Les étudiants aux centres des préocupations",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
+      cost: 2,
+      cooldown: 1,
+      description:
+        "Cette nouvelle offre de formation vise à donner aux nouveaux étudiants un cadre de travail plus pertinenent et mieux adapté aux réalités du monde du travail",
     },
     {
       id: 23,
-      name: "LOSE",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 3,
+      name: "Financement difficile",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 1,
       cost: 1,
-      cooldown: 1,
-      description: "I am a card",
+      cooldown: 0,
+      description:
+        "Le financement du projet est complexe et demande du temps mais j'arriverai à trouver grâce aux conseils de mes confrères",
     },
     {
       id: 24,
-      name: "LOSE",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 7,
-      cost: 2,
-      cooldown: 1,
-      description: "I am a card",
-    },
-    {
-      id: 25,
-      name: "HCRES",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 100,
-      cost: 5,
-      cooldown: 6,
-      description: "I am a card",
-    },
-    {
-      id: 26,
-      name: "HCERES",
-      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 100,
-      cost: 5,
-      cooldown: 9,
-      description: "I am a card",
-    },
-    {
-      id: 27,
-      name: "HCERES",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 100,
-      cost: 5,
-      cooldown: 3,
-      description: "I am a card",
-    },
-    {
-      id: 28,
-      name: "LOSE",
+      name: "Offre d'emploi nombreuses",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 5,
       cost: 1,
-      cooldown: 0,
-      description: "I am a card",
+      cooldown: 2,
+      description:
+        "Aujourd'hui les étudiants cherchent avant tout à se nourir il est donc important de leurs offrir une formation en lien avec les offres d'emploi des entreprises afin de permettre des débouchés rapides ",
+    },
+    {
+      id: 25,
+      name: "Rénovations prévues",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 500,
+      cost: 25,
+      cooldown: 7,
+      description:
+        "Les bâtiments seront renovés dans les plus brefs délais d'après les hautes institutions",
+    },
+    {
+      id: 26,
+      name: "Feu vert",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 100,
+      cost: 5,
+      cooldown: 8,
+      description:
+        "J'ai reçu la validation de l'HCERES pour créer ma nouvelle offre de formation",
+    },
+    {
+      id: 27,
+      name: "Nouvelles entreprises ",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
+      cost: 1,
+      cooldown: 6,
+      description:
+        "Des nouvelles entreprises sont entrain de se créer dans ce domaine",
+    },
+    {
+      id: 28,
+      name: "Intérêt économique",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 10,
+      cost: 2,
+      cooldown: 4,
+      description:
+        "Il faut créer une nouvelle offre de formation adapté au marché économique",
     },
     {
       id: 29,
-      name: "LOSE",
-      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 100,
-      cost: 20,
+      name: "Intérêt pour la recherche",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
+      cost: 1,
       cooldown: 6,
-      description: "I am a card",
+      description:
+        "Ma nouvelle offre de formation permettrait aux chercheurs d'enseigner une discipline méconnue mais qui pourrait s'avérer particulièrement intéressante",
     },
     {
       id: 30,
-      name: "LOSE",
-      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 10,
-      cooldown: 4,
-      description: "I am a card",
+      name: "Intérêt pour les étudiants",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
+      cost: 3,
+      cooldown: 9,
+      description:
+        "Il faut offrir de la diversité, un choix plus large aux étudiants qui ne savent pas encore quoi faire de leur vie",
     },
     {
       id: 31,
-      name: "DGESIP",
-      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "Budget national pour construire",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 0,
       cost: 0,
       cooldown: 0,
-      description: "I am a card",
+      description:
+        "Ne vous inquitétez pas le budget de l'Etat français se porte à merveille et nous permet de construire les infrastructures qu'il faut",
     },
     {
       id: 32,
-      name: "DGESIP",
+      name: "Métier d'avenir",
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 0,
-      cost: -25,
-      cooldown: 10,
-      description: "I am a card",
+      damage: 100,
+      cost: 0,
+      cooldown: 5,
+      description:
+        "Le métier de professeur est le plus beau du monde il faut le dire et de cette manière nous aurons les professeurs les mieux spécialisés",
     },
     {
       id: 33,
-      name: "DGESIP",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: -10,
-      cost: 0,
-      cooldown: 2,
-      description: "I am a card",
+      name: "Argument d'autorité",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 1000,
+      cost: 100,
+      cooldown: 0,
+      description: "La plus haute institution est d'accord avec mon projet",
     },
     {
       id: 34,
-      name: "LOSE",
-      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 1000,
-      cost: 100,
-      cooldown: 999,
-      description: "I am a card",
+      name: "Erreur 404",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 404,
+      cost: 404,
+      cooldown: 404,
+      description: "Les infrastructures n'existent pas",
     },
     {
       id: 35,
-      name: "LOSE",
-      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 10,
+      name: "Plus d'argent",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: -1,
       cost: 1,
-      cooldown: 5,
-      description: "I am a card",
+      cooldown: -1,
+      description:
+        "J'ai dépensé toute ma thune pour direct aller voir la plus haute institution",
     },
     {
       id: 36,
-      name: "LOSE",
+      name: "Perte de temps",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 50,
-      cost: 5,
-      cooldown: 10,
-      description: "I am a card",
+      damage: -10,
+      cost: 10,
+      cooldown: 0,
+      description:
+        "J'ai grillé toutes les étapes et du coup j'ai perdu beaucoup de temps avant de venir vous voir, est-ce que vous pouvez faire les choses rapidement ?",
     },
   ],
   university_authorities: [
@@ -802,8 +832,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -820,8 +850,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -838,8 +868,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -856,8 +886,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -874,8 +904,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -892,8 +922,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -910,8 +940,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -928,8 +958,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -946,8 +976,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -964,8 +994,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -982,8 +1012,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1000,8 +1030,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1017,8 +1047,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1035,8 +1065,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1052,8 +1082,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1070,8 +1100,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1088,8 +1118,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1106,8 +1136,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1124,8 +1154,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1142,8 +1172,8 @@ const database = {
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
         money: 1,
-        student: 1,
-        teacher: 1,
+        student: 2,
+        teacher: 2,
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
@@ -1161,11 +1191,11 @@ const database = {
       persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 2,
+        employment_pool: 0,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1179,11 +1209,11 @@ const database = {
       persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 2,
+        employment_pool: 0,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1197,11 +1227,11 @@ const database = {
       persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 2,
+        employment_pool: 0,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1215,11 +1245,11 @@ const database = {
       persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 2,
+        employment_pool: 0,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1233,11 +1263,11 @@ const database = {
       persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 2,
+        employment_pool: 0,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1251,11 +1281,11 @@ const database = {
       persuasionNeeded: 200,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 2,
+        employment_pool: 0,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1271,11 +1301,11 @@ const database = {
       persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 0,
+        employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
       cardsToGiveDefeat: [22, 23, 24],
@@ -1289,11 +1319,11 @@ const database = {
       persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 0,
+        employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
       cardsToGiveDefeat: [22, 23, 24],
@@ -1307,11 +1337,11 @@ const database = {
       persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 0,
+        employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
       cardsToGiveDefeat: [22, 23, 24],
@@ -1325,11 +1355,11 @@ const database = {
       persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 0,
+        employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
       cardsToGiveDefeat: [22, 23, 24],
@@ -1343,11 +1373,11 @@ const database = {
       persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 0,
+        employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
       cardsToGiveDefeat: [22, 23, 24],
@@ -1361,11 +1391,11 @@ const database = {
       persuasionNeeded: 500,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 2,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 0,
+        employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
       cardsToGiveDefeat: [22, 23, 24],
@@ -1381,11 +1411,11 @@ const database = {
       persuasionNeeded: 1000,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
-        money: 1,
+        money: 0.5,
         student: 1,
         teacher: 1,
-        structure: 1,
-        employment_pool: 1,
+        structure: 0.5,
+        employment_pool: 2,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [25, 26, 27],
       cardsToGiveDefeat: [28, 29, 30],
