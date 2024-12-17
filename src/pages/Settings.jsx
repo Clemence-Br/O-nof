@@ -35,7 +35,7 @@ export default function Settings() {
   return (
     <div className="flex flex-row bg-gradient-to-br from-zinc-900 to-purple-900 min-h-screen max-h-screen">
       <BackButton destination="/" />
-      <div className="flex flex-col justify-center items-center min-h-screen max-h-screen w-full">
+      <div className="flex flex-col justify-center items-center min-h-screen max-h-screen w-full font-bold text-lg">
         {/* Checkbox to toogle fullScreen */}
         <Checkbox
           label="Mode plein écran"
@@ -43,10 +43,10 @@ export default function Settings() {
           onChange={() => setIsFullScreen(!isFullScreen)}
         />
         {/* Select element to choose the resolution */}
-        <label htmlFor="resolution" className="mr-2 text-white">
+        <label htmlFor="resolution" className="mr-2 text-white p-4">
           Résolution :
           <select
-            className="text-black m-1"
+            className="text-black m-1 font-normal"
             value={selectedResolution}
             onChange={(e) => setSelectedResolution(e.target.value)}
             id="resolution"
