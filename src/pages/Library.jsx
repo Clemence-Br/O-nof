@@ -183,7 +183,7 @@ export default function Library() {
           <CardLibraryPanel
             cards={deck}
             onCardClick={handleDeckCardClick}
-            maxWidth={"max-w-60"}
+            maxWidth={"min-w-48 max-w-60"}
           />
         </div>
       </div>
