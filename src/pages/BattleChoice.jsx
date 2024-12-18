@@ -66,7 +66,7 @@ export default function BattleChoice() {
 
       <div className="flex flex-col items-start justify-center">
         <h3 className="text-white font-bold text-xl mt-4 ml-4">
-          Ma séléction :
+          Mes arguments :
         </h3>
         <div className="flex justify-center items-center flex-wrap gap-3 border-2 border-sky-500 rounded-lg p-4 m-4">
           {deck.map((card) => (
@@ -88,14 +88,14 @@ export default function BattleChoice() {
             }
           }}
         >
-          Gérer ma séléction
+          Gérer mes arguments
         </button>
       </div>
       <button
         className="absolute bottom-0 left-0 text-white bg-red-500 py-1 px-2 rounded m-4"
         onClick={() => setModalExitOpen(true)}
       >
-        Abandonner la partie
+        Abandonner le projet
       </button>
 
       {modalExitOpen && (
