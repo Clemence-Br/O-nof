@@ -25,7 +25,7 @@ export default function DiplomasGrid({
           key={diploma.id}
           className={`flex justify-center items-center font-bold text-center cursor-pointer ${
             diploma.id === selectedDiplomaId
-              ? "bg-gray-300 text-black animate-bounce"
+              ? "bg-gray-300 text-black animate-pulse"
               : `text-white ${diploma.color} hover:bg-opacity-80`
           } rounded-lg p-2 hover:-translate-y-1 transform transition duration-300`}
           onClick={() => setSelected(diploma.id)}
