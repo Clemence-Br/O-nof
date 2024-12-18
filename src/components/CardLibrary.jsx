@@ -27,15 +27,18 @@ export default function CardLibrary({
   cooldown,
   type,
   onCardClick,
+  maxWidth,
 }) {
   return (
     <div
-      className={`flex flex-col items-center justify-center bg-purple-500 border-2 ${getBorderColorType(
-        type
-      )} p-4 rounded-lg ${onCardClick ? "cursor-pointer" : "cursor-default"}`}
+      className={`flex flex-col items-center justify-center ${
+        maxWidth ? maxWidth : ""
+      } bg-purple-500 border-2 ${getBorderColorType(type)} p-4 rounded-lg ${
+        onCardClick ? "cursor-pointer" : "cursor-default"
+      }`}
       onClick={() => onCardClick && onCardClick(id)}
     >
-      <h2 className="text-white">{name}</h2>
+      <h2 className="text-white text-center font-bold">{name}</h2>
       <p className="text-white">
         Satisfaction: {damage >= 0 ? `+${damage}` : damage}
       </p>
