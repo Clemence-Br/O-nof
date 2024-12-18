@@ -268,7 +268,7 @@ export default function GameLoop() {
   };
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
+    <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <div className="flex justify-center items-end w-1/2 relative">
         <div className="flex items-center justify-center w-full">
           <TypeTableAndButton
