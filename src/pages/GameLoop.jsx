@@ -235,7 +235,7 @@ export default function GameLoop() {
     setMotivation(newMotivation < 0 ? 0 : newMotivation);
 
     //Event if not already happened with a 1 in 10 chance
-    if (!alreadyEvent && Math.random() < 0.5) {
+    if (!alreadyEvent && Math.random() < 0.1) {
       // Get the list of all events id
       const idLIst = window.api
         .selectFromDatabase({
