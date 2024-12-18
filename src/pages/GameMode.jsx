@@ -76,8 +76,8 @@ export default function GameMode() {
           sessionStorage.setItem(
             "gameModeDeckStock",
             JSON.stringify({
-              deck: [0],
-              stock: [],
+              deck: [0, 1, 2, 3, 4, 5, 6, 7, 8],
+              stock: [10, 22],
             })
           );
         }}

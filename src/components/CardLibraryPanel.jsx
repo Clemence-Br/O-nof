@@ -15,11 +15,16 @@ import CardLibrary from "./CardLibrary.jsx";
  * @param {function} props.onCardClick - The function to call when a card is clicked.
  * @returns {JSX.Element} A grid of CardLibrary components.
  */
-export default function CardLibraryPanel({ cards, onCardClick }) {
+export default function CardLibraryPanel({ cards, onCardClick, maxWidth }) {
   return (
     <div className="grid grid-cols-3 gap-4">
       {cards.map((card) => (
-        <CardLibrary key={card.id} {...card} onCardClick={onCardClick} />
+        <CardLibrary
+          key={card.id}
+          {...card}
+          onCardClick={onCardClick}
+          maxWidth={maxWidth}
+        />
       ))}
     </div>
   );

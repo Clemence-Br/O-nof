@@ -59,16 +59,16 @@ export default function BattleChoice() {
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <h1 className="text-white font-bold text-xl mb-8">
+      <h1 className="text-white font-bold text-2xl mb-8">
         A quelle institution voulez-vous présenter votre projet ?
       </h1>
+      <br />
       <AuthorityBattlePanel authorities={authorities} />
-
       <div className="flex flex-col items-start justify-center">
         <h3 className="text-white font-bold text-xl mt-4 ml-4">
           Mes arguments :
         </h3>
-        <div className="flex justify-center items-center flex-wrap gap-3 border-2 border-sky-500 rounded-lg p-4 m-4">
+        <div className="flex justify-center items-center flex-wrap gap-3 border-2  border-sky-500 rounded-lg p-4 m-4 ">
           {deck.map((card) => (
             <CardLibrary key={card.id} {...card} />
           ))}

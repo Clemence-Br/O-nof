@@ -3,7 +3,9 @@ import useDocumentTitle from "../hooks/useDocumentTitle";
 import BackButton from "../components/BackButton.jsx";
 import CardLibraryPanel from "../components/CardLibraryPanel.jsx";
 import { useNavigate } from "react-router-dom";
-
+import { faArrowLeft } from "@fortawesome/free-solid-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import Modal from "../components/Modal.jsx";
 /**
  * Library component for managing and displaying the user's card deck and stock.
  *
@@ -24,6 +26,7 @@ export default function Library() {
 
   const [tempGameModeDeckStock, setTempGameModeDeckStock] =
     useState(gameModeDeckStock);
+  const [modalExitOpen, setModalExitOpen] = useState(false);
 
   const [deck, setDeck] = useState(
     window.api.selectFromDatabase({
@@ -165,29 +168,67 @@ export default function Library() {
   };
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <BackButton destination="/battle_choice" />
-      <div className="flex justify-between items-center space-x-4">
-        <div className="border-2 rounded-lg border-sky-500 p-4 m-10 overflow-auto h-[32rem]">
-          <h2 className="text-xl font-bold mb-4 text-center text-white">
-            Ma sélection actuelle
-          </h2>
-          <CardLibraryPanel cards={deck} onCardClick={handleDeckCardClick} />
+    <div className="flex flex-raw justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
+      <div
+        onClick={() => setModalExitOpen(true)}
+        className="absolute top-0 left-0 p-8 cursor-pointer"
+      >
+        <FontAwesomeIcon icon={faArrowLeft} className="text-white text-4xl" />
+      </div>
+      <div className="flex flex-col justify-between items-center space-x-4">
+        <h2 className="text-2xl font-bold mb-4 text-center text-white">
+          Ma sélection actuelle d'arguments
+        </h2>
+        <div className="border-2 rounded-lg border-sky-500 p-4 m-10 overflow-auto h-[40rem]">
+          <CardLibraryPanel
+            cards={deck}
+            onCardClick={handleDeckCardClick}
+            maxWidth={"max-w-60"}
+          />
         </div>
-
-        <div className="border-2 rounded-lg border-sky-500 p-4 m-10 overflow-auto h-[32rem]">
-          <h2 className="text-xl font-bold mb-4 text-center text-white">
-            Cartes en réserve
-          </h2>
-          <CardLibraryPanel cards={stock} onCardClick={handleStockCardClick} />
+      </div>
+      <div className="flex flex-col justify-between items-center space-x-4">
+        <h2 className="text-2xl font-bold mb-4 text-center text-white">
+          Mes arguments en réserve
+        </h2>
+        <div className="border-2 rounded-lg border-sky-500 p-4 m-10 overflow-auto h-[40rem]">
+          <CardLibraryPanel
+            cards={stock}
+            onCardClick={handleStockCardClick}
+            maxWidth={"max-w-60"}
+          />
         </div>
       </div>
       <button
-        className="absolute bottom-0 text-white bg-green-500 py-1 px-2 rounded m-4"
+        className="absolute bottom-0 text-white bg-green-500 py-2 px-4 rounded m-4 mb-20 text-xl"
         onClick={handleValidation}
       >
-        Valider mes cartes
+        Valider mes arguments
       </button>
+      {modalExitOpen && (
+        <Modal>
+          <div className="bg-white p-4 rounded-lg">
+            <p className="text-gray-900 text-lg font-bold text-center">
+              Etes-vous sûr de vouloir quitter ? <br /> Aucune modification ne
+              sera sauvegardée
+            </p>
+            <div className="flex justify-center mt-4">
+              <button
+                className="mr-2 bg-red-500 text-white px-4 py-2 rounded-lg"
+                onClick={() => setModalExitOpen(false)}
+              >
+                Annuler
+              </button>
+              <button
+                className="bg-green-500 text-white px-4 py-2 rounded-lg"
+                onClick={() => navigate("/battle_choice")}
+              >
+                Valider
+              </button>
+            </div>
+          </div>
+        </Modal>
+      )}
     </div>
   );
 }
