@@ -137,6 +137,9 @@ export default function GameLoop() {
       gameModeData[fightId].nbCardsGiven != 3 &&
         setCardGivenId(giveGard("defeat")); // Give a card only if the authority did not give these 3 cards
 
+      // Update the defeaded status of the current fight
+      gameModeData[fightId].defeaded = "failed";
+      sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
       setmodalEndFightOpen(true);
     }
   }, [persuasion, motivation]);

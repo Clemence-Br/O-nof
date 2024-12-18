@@ -17,7 +17,7 @@ import { useNavigate } from "react-router-dom";
 export default function AuthorityBattleItem({ authority, fightId }) {
   const navigate = useNavigate();
 
-  //console.log(authority.defeat);
+  console.log(authority.defeat);
 
   /**
    * Determines the background color and cursor style based on the authority's defeat status.
@@ -28,6 +28,8 @@ export default function AuthorityBattleItem({ authority, fightId }) {
     switch (authority.defeat) {
       case "waiting_previous":
         return "bg-orange-500 cursor-pointer";
+      case "failed":
+        return "bg-red-500 cursor-pointer";
       case "defeaded":
         return "bg-green-500";
       default:
