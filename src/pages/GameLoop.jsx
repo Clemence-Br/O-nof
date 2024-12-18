@@ -143,15 +143,22 @@ export default function GameLoop() {
         setCardGivenId(giveGard("victory")); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
-      setmodalEndFightOpen(true);
+      endTimer();
     } else if (motivation <= 0) {
       // Give a card if three cards have not been given yet
       gameModeData[fightId].nbCardsGiven != 3 &&
         setCardGivenId(giveGard("defeat")); // Give a card only if the authority did not give these 3 cards
 
-      setmodalEndFightOpen(true);
+      endTimer();
     }
   }, [persuasion, motivation]);
+
+  const endTimer = () => {
+    const timer = setTimeout(() => {
+      setmodalEndFightOpen(true);
+    }, 1000);
+    return () => clearTimeout(timer);
+  };
 
   useEffect(() => {
     setCards(
@@ -262,15 +269,18 @@ export default function GameLoop() {
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <div className="flex justify-center items-end w-1/2 relative">
+      <div className="flex flex-col justify-center items-center w-1/2 relative">
         <div className="flex items-center justify-center w-full">
           <TypeTableAndButton
             damageCoefficientTable={authority.damage_coefficient_table}
           />
-          <h2 className="text-white font-semibold">
-            {authority.name} - {getAuthoritieLabel(authority.type)}
+          <h2 className="text-white font-semibold text-center">
+            {getAuthoritieLabel(authority.type)}
           </h2>
         </div>
+        <h2 className="text-white font-semibold text-center">
+          Barre de satisfaction - {authority.name}
+        </h2>
       </div>
 
       <ProgressBar progress={persuasion} color="bg-pink-500" />

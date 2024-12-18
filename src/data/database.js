@@ -238,7 +238,7 @@ const database = {
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 0,
       cost: -10,
-      cooldown: 5,
+      cooldown: 7,
       description:
         "Vous parlez avec les étudiants et cela vous redonne de la motivation",
     },
@@ -427,7 +427,7 @@ const database = {
       cost: 25,
       cooldown: 3,
       description:
-        "Après sondage auprès de ma promo il s'avère que plus de la moitié sont prêt à faire ces études si elle venait à exister",
+        "Après sondage auprès des étudiants il s'avère que plus de la moitié sont prêt à suivre ces études si elle venait à exister",
     },
     {
       id: 41,
