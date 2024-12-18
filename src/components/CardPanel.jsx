@@ -20,7 +20,7 @@ import Card from "./Card.jsx";
  */
 export default function CardPanel({ cards, onCardClick, onActionTextChange }) {
   return (
-    <div className="flex flex-wrap gap-4">
+    <div className="flex flex-wrap justify-center items-center space-between gap-4">
       {cards.map((card) => (
         <Card
           key={card.id}

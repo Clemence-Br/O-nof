@@ -37,7 +37,7 @@ export default function GameMode() {
   return (
     <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <BackButton destination="/" />
-      <div className="font-bold text-xl text-white mb-4">
+      <div className="font-bold text-xl text-white mb-6">
         Quel diplôme souhaitez-vous créer ?
       </div>
       <DiplomasGrid
