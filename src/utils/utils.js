@@ -29,31 +29,43 @@ export const getEventFunction = (eventTitle) => {
       return (params) => {
         console.log("Lobbying étudiant (Augmente la persuasion)");
         const { authority, setPersuasion } = params;
-        setPersuasion(
-          (prevPersuasion) =>
-            prevPersuasion + Math.round((20 * 100) / authority.persuasionNeeded)
+        const pourcentageAdd = Math.round(
+          (20 * 100) / authority.persuasionNeeded
+        );
+        setPersuasion((prevPersuasion) =>
+          prevPersuasion + pourcentageAdd > 100
+            ? 100
+            : prevPersuasion + pourcentageAdd
         );
       };
     case "student_protest": // OK
       return (params) => {
         console.log("Manifestation étudiante (Diminue la persuasion)");
         const { authority, setPersuasion } = params;
-        setPersuasion(
-          (prevPersuasion) =>
-            prevPersuasion - Math.round((20 * 100) / authority.persuasionNeeded)
+        const pourcentageRemove = Math.round(
+          (20 * 100) / authority.persuasionNeeded
+        );
+        setPersuasion((prevPersuasion) =>
+          prevPersuasion - pourcentageRemove < 0
+            ? 0
+            : prevPersuasion - pourcentageRemove
         );
       };
     case "colleagues_encouragement": // OK
       return (params) => {
         console.log("Encouragement de vos collègues (Augmente la motivation)");
         const { setMotivation } = params;
-        setMotivation((prevMotivation) => prevMotivation + 20);
+        setMotivation((prevMotivation) =>
+          prevMotivation + 20 > 110 ? 110 : prevMotivation + 20
+        );
       };
     case "administrative_error": //OK
       return (params) => {
         console.log("Erreur administrative (Diminue la motivation)");
         const { setMotivation } = params;
-        setMotivation((prevMotivation) => prevMotivation - 20);
+        setMotivation((prevMotivation) =>
+          prevMotivation - 20 < 0 ? 0 : prevMotivation - 20
+        );
       };
     case "increase_operating_costs": // OK
       return (params) => {

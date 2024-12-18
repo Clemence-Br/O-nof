@@ -804,7 +804,7 @@ const database = {
     },
     {
       id: crypto.randomUUID(),
-      name: "Raak",
+      name: "Bob Lenon",
       type: "teaching_staff", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
         "Ce youtuber excentrique vous fera visité les lieux les plus insolite du monde avec des anecdotes tout aussi loufoques les unes que les autres",
@@ -2154,7 +2154,7 @@ const higherAuthorities = {
   "Alastor Maugrey": "Poudlard",
   "Sibylle Trelawney": "Poudlard",
   "Samuel Chen": "Céladopole",
-  Raak: "Institut de la microfrancophonie",
+  "Bob Lenon": "Institut de la microfrancophonie",
   "Institut de la microfrancophonie": "Université du Listenbourg",
   Poudlard: "Université du Listenbourg",
   Céladopole: "Université du Listenbourg",
@@ -2224,7 +2224,7 @@ const responsibleAuthorities = {
   "BUT pour devenir Aurore": "Alastor Maugrey",
   "Master d'astrologie": "Sibylle Trelawney",
   "BTS Dresseur Pokemon": "Samuel Chen",
-  "Licence étude des micros nations": "Raak",
+  "Licence étude des micros nations": "Bob Lenon",
   "BUT informatique": "Z",
 
   "Licence Mathématiques": "Carlo Gasbarri",

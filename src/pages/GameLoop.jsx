@@ -228,16 +228,20 @@ export default function GameLoop() {
       Math.round(
         (card.damage * damage_coefficient * 100) / authority.persuasionNeeded
       );
-    setPersuasion(newPersuasion > 100 ? 100 : newPersuasion);
+    setPersuasion(
+      newPersuasion > 100 ? 100 : newPersuasion < 0 ? 0 : newPersuasion
+    );
 
     // Update the motivation
     const newMotivation = motivation - card.cost;
-    setMotivation(newMotivation < 0 ? 0 : newMotivation);
+    setMotivation(
+      newMotivation < 0 ? 0 : newMotivation > 110 ? 110 : newMotivation
+    );
 
     //Event if not already happened with a 1 in 10 chance
     if (!alreadyEvent && Math.random() < 0.1) {
       // Get the list of all events id
-      const idLIst = window.api
+      const idList = window.api
         .selectFromDatabase({
           table: "events",
           selectedColumns: ["id"],
@@ -246,7 +250,7 @@ export default function GameLoop() {
         .map((event) => event.id);
 
       // Get a random event id
-      const randomEventId = idLIst[Math.floor(Math.random() * idLIst.length)];
+      const randomEventId = idList[Math.floor(Math.random() * idList.length)];
 
       //Get the event
       const randomEvent = window.api.selectFromDatabase({
