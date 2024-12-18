@@ -1,6 +1,7 @@
-import React, { useEffect } from "react";
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import useDocumentTitle from "../hooks/useDocumentTitle";
+import Modal from "../components/Modal.jsx";
 
 /**
  * Home component renders the main page with navigation links and a quit option.
@@ -10,6 +11,7 @@ import useDocumentTitle from "../hooks/useDocumentTitle";
 export default function Home() {
   // Only if we do not put a custom bar
   useDocumentTitle("Accueil");
+  const [modalExitOpen, setModalExitOpen] = useState(false);
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
@@ -30,10 +32,33 @@ export default function Home() {
       </Link>
       <div
         className="font-bold text-white cursor-pointer text-2xl m-3"
-        onClick={() => window.api.closeApp()}
+        onClick={() => setModalExitOpen(true)}
       >
         Quitter
       </div>
+      {modalExitOpen && (
+        <Modal>
+          <div className="bg-white p-4 rounded-lg">
+            <p className="text-gray-900 text-lg font-bold">
+              Voulez-vous vraiment quitter l'application ?
+            </p>
+            <div className="flex justify-center mt-4">
+              <button
+                className="mr-2 bg-red-500 text-white px-4 py-2 rounded-lg"
+                onClick={() => setModalExitOpen(false)}
+              >
+                Annuler
+              </button>
+              <button
+                className="bg-green-500 text-white px-4 py-2 rounded-lg"
+                onClick={() => window.api.closeApp()}
+              >
+                Quitter
+              </button>
+            </div>
+          </div>
+        </Modal>
+      )}
     </div>
   );
 }

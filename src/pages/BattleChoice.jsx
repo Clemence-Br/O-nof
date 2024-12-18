@@ -65,8 +65,8 @@ export default function BattleChoice() {
   console.log(firstDefeated);
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <h1 className="text-white font-bold mb-4">
+    <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
+      <h1 className="text-white font-bold text-xl mb-8">
         {`A quelle institution voulez-vous présenter votre projet en ${getOrdinalText(
           firstDefeated + 2
         )} ?`}
@@ -74,20 +74,22 @@ export default function BattleChoice() {
       <AuthorityBattlePanel authorities={authorities} />
 
       <div className="flex flex-col items-start justify-center">
-        <h3 className="text-white font-bold mt-4 ml-4">Ma séléction :</h3>
-        <div className="flex flex-wrap gap-3 border-2 border-sky-500 rounded-lg p-4 m-4">
+        <h3 className="text-white font-bold text-xl mt-4 ml-4">
+          Mes arguments :
+        </h3>
+        <div className="flex justify-center items-center flex-wrap gap-3 border-2 border-sky-500 rounded-lg p-4 m-4">
           {deck.map((card) => (
             <CardLibrary key={card.id} {...card} />
           ))}
         </div>
       </div>
 
-      <div className="flex justify-end w-full">
+      <div className="flex justify-center w-full">
         <button
-          className={`relative text-white py-1 px-2 rounded m-4 mt-0 ${
+          className={`relative text-white font-medium text-lg py-2 px-4 rounded m-4 mt-0 ${
             stock.length === 0
               ? "bg-gray-500 cursor-default"
-              : "bg-pink-600 animate-pulse"
+              : "bg-amber-600 animate-pulse"
           }`}
           onClick={() => {
             if (stock.length !== 0) {
@@ -95,14 +97,14 @@ export default function BattleChoice() {
             }
           }}
         >
-          Gérer ma séléction
+          Gérer mes arguments
         </button>
       </div>
       <button
         className="absolute bottom-0 left-0 text-white bg-red-500 py-1 px-2 rounded m-4"
         onClick={() => setModalExitOpen(true)}
       >
-        Abandonner la partie
+        Abandonner le projet
       </button>
 
       {modalExitOpen && (

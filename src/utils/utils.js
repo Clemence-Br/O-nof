@@ -15,11 +15,162 @@ export const getAuthoritieLabel = (value) => {
     case "rectorate":
       return "Réctorat";
     case "HCERES":
-      return "HCERES";
+      return "Institution nationale";
     case "DGESIP":
-      return "DGESIP";
+      return "Institution nationale";
     default:
-      return "Label incorect";
+      return "Label incorrect";
+  }
+};
+
+export const getEventFunction = (eventTitle) => {
+  switch (eventTitle) {
+    case "student_lobbying": // OK
+      return (params) => {
+        console.log("Lobbying étudiant (Augmente la persuasion)");
+        const { authority, setPersuasion } = params;
+        setPersuasion(
+          (prevPersuasion) =>
+            prevPersuasion + Math.round((20 * 100) / authority.persuasionNeeded)
+        );
+      };
+    case "student_protest": // OK
+      return (params) => {
+        console.log("Manifestation étudiante (Diminue la persuasion)");
+        const { authority, setPersuasion } = params;
+        setPersuasion(
+          (prevPersuasion) =>
+            prevPersuasion - Math.round((20 * 100) / authority.persuasionNeeded)
+        );
+      };
+    case "colleagues_encouragement": // OK
+      return (params) => {
+        console.log("Encouragement de vos collègues (Augmente la motivation)");
+        const { setMotivation } = params;
+        setMotivation((prevMotivation) => prevMotivation + 20);
+      };
+    case "administrative_error": //OK
+      return (params) => {
+        console.log("Erreur administrative (Diminue la motivation)");
+        const { setMotivation } = params;
+        setMotivation((prevMotivation) => prevMotivation - 20);
+      };
+    case "increase_operating_costs": // OK
+      return (params) => {
+        console.log(
+          "Hausse des coûts de fonctionnement (Double la puissance des arguments portant sur l'argent)"
+        );
+        const { setAuthority } = params;
+        setAuthority((prevAuthority) => ({
+          ...prevAuthority,
+          damage_coefficient_table: {
+            ...prevAuthority.damage_coefficient_table,
+            money: prevAuthority.damage_coefficient_table.money * 2,
+          },
+        }));
+      };
+    case "increase_state_grants": // OK
+      return (params) => {
+        console.log(
+          "Hausse des subventions de l'Etat (Divise par deux les arguments portant sur l'argent)"
+        );
+        const { setAuthority } = params;
+        setAuthority((prevAuthority) => ({
+          ...prevAuthority,
+          damage_coefficient_table: {
+            ...prevAuthority.damage_coefficient_table,
+            money: prevAuthority.damage_coefficient_table.money / 2,
+          },
+        }));
+      };
+    case "intensive_training": // OK
+      return (params) => {
+        console.log(
+          "Formation intensive des enseignants (Double la puissance des arguments portant sur les effectifs)"
+        );
+        const { setAuthority } = params;
+        setAuthority((prevAuthority) => ({
+          ...prevAuthority,
+          damage_coefficient_table: {
+            ...prevAuthority.damage_coefficient_table,
+            teacher: prevAuthority.damage_coefficient_table.teacher * 2,
+          },
+        }));
+      };
+    case "teaching_staff_strike": // OK
+      return (params) => {
+        console.log(
+          "Grève des équipes pédagogique (Neutralise les arguments portant sur les effectifs)"
+        );
+        const { setAuthority } = params;
+        setAuthority((prevAuthority) => ({
+          ...prevAuthority,
+          damage_coefficient_table: {
+            ...prevAuthority.damage_coefficient_table,
+            teacher: 0,
+          },
+        }));
+      };
+    case "destruction_premises": // OK
+      return (params) => {
+        console.log(
+          "Destruction d'une partie des locaux (Multiplie par deux la puissance des arguments portant sur les infrastructures)"
+        );
+        const { setAuthority } = params;
+        setAuthority((prevAuthority) => ({
+          ...prevAuthority,
+          damage_coefficient_table: {
+            ...prevAuthority.damage_coefficient_table,
+            structure: prevAuthority.damage_coefficient_table.structure * 2,
+          },
+        }));
+      };
+    case "premises_refurbishment": // OK
+      return (params) => {
+        console.log(
+          "Réfection des locaux (Divise par deux la puissance des arguments portant sur les infrastructures)"
+        );
+        const { setAuthority } = params;
+        setAuthority((prevAuthority) => ({
+          ...prevAuthority,
+          damage_coefficient_table: {
+            ...prevAuthority.damage_coefficient_table,
+            structure: prevAuthority.damage_coefficient_table.structure / 2,
+          },
+        }));
+      };
+    case "opening_companies": // OK
+      return (params) => {
+        console.log(
+          "Ouverture d'entreprises dans la région (Divise par deux la puissance des arguments portant sur le bassin d'emploie)"
+        );
+        const { setAuthority } = params;
+        setAuthority((prevAuthority) => ({
+          ...prevAuthority,
+          damage_coefficient_table: {
+            ...prevAuthority.damage_coefficient_table,
+            employment_pool:
+              prevAuthority.damage_coefficient_table.employment_pool / 2,
+          },
+        }));
+      };
+    case "closing_companies": // OK
+      return (params) => {
+        console.log(
+          "Fermeture d'entreprises dans la région (Double la puissance des arguments portant sur le bassin d'emploie)"
+        );
+        const { setAuthority } = params;
+        setAuthority((prevAuthority) => ({
+          ...prevAuthority,
+          damage_coefficient_table: {
+            ...prevAuthority.damage_coefficient_table,
+            employment_pool:
+              prevAuthority.damage_coefficient_table.employment_pool * 2,
+          },
+        }));
+      };
+    default:
+      return null;
   }
 };
 

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import useDocumentTitle from "../hooks/useDocumentTitle";
-import { getAuthoritieLabel } from "../utils/utils.js";
+import { getAuthoritieLabel, getEventFunction } from "../utils/utils.js";
 import Modal from "../components/Modal.jsx";
 import ExitGameLoopModal from "../components/ExitGameLoopModal.jsx";
 import ProgressBar from "../components/ProgressBar.jsx";
@@ -25,28 +25,40 @@ export default function GameLoop() {
 
   const { fightId } = useParams();
 
+  // The action text displayed in the action console
   const [actionText, setActionText] = useState("");
+
+  // Modal states
   const [modalExitOpen, setModalExitOpen] = useState(false);
   const [modalEndFightOpen, setmodalEndFightOpen] = useState(false);
-  const [cardGivenId, setCardGivenId] = useState(undefined);
+
+  // Persuasion and motivation states
   const [persuasion, setPersuasion] = useState(0);
   const [motivation, setMotivation] = useState(100);
+
+  // Card given id state
+  const [cardGivenId, setCardGivenId] = useState(undefined);
+
+  const [alreadyEvent, setAlreadyEvent] = useState(false);
+
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
   const gameModeDeckStock = JSON.parse(
     sessionStorage.getItem("gameModeDeckStock")
   );
 
-  const authority = window.api.selectFromDatabase({
-    table: "university_authorities",
-    selectedColumns: null,
-    condition: [
-      {
-        column: "id",
-        value: gameModeData[fightId].authorityId,
-        comparisonFunction: "equalTest",
-      },
-    ],
-  })[0];
+  const [authority, setAuthority] = useState(
+    window.api.selectFromDatabase({
+      table: "university_authorities",
+      selectedColumns: null,
+      condition: [
+        {
+          column: "id",
+          value: gameModeData[fightId].authorityId,
+          comparisonFunction: "equalTest",
+        },
+      ],
+    })[0]
+  );
 
   const [cards, setCards] = useState(
     window.api
@@ -131,7 +143,7 @@ export default function GameLoop() {
         setCardGivenId(giveGard("victory")); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
-      setmodalEndFightOpen(true);
+      endTimer();
     } else if (motivation <= 0) {
       // Give a card if three cards have not been given yet
       gameModeData[fightId].nbCardsGiven != 3 &&
@@ -140,9 +152,16 @@ export default function GameLoop() {
       // Update the defeaded status of the current fight
       gameModeData[fightId].defeaded = "failed";
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
-      setmodalEndFightOpen(true);
+      endTimer();
     }
   }, [persuasion, motivation]);
+
+  const endTimer = () => {
+    const timer = setTimeout(() => {
+      setmodalEndFightOpen(true);
+    }, 1000);
+    return () => clearTimeout(timer);
+  };
 
   useEffect(() => {
     setCards(
@@ -208,19 +227,63 @@ export default function GameLoop() {
         )
     );
     setMotivation(motivation - card.cost);
+
+    //Event if not already happened with a 1 in 10 chance
+    if (!alreadyEvent && Math.random() < 0.0) {
+      // Get the list of all events id
+      const idLIst = window.api
+        .selectFromDatabase({
+          table: "events",
+          selectedColumns: ["id"],
+          condition: null,
+        })
+        .map((event) => event.id);
+
+      // Get a random event id
+      const randomEventId = idLIst[Math.floor(Math.random() * idLIst.length)];
+
+      //Get the event
+      const randomEvent = window.api.selectFromDatabase({
+        table: "events",
+        selectedColumns: null,
+        condition: [
+          {
+            column: "id",
+            value: randomEventId,
+            comparisonFunction: "equalTest",
+          },
+        ],
+      })[0];
+      console.log(randomEvent);
+      console.log(randomEvent.effect);
+
+      //Apply the effect of the event
+      getEventFunction(randomEvent.effect)({
+        setPersuasion,
+        setMotivation,
+        authority,
+        setAuthority,
+      });
+
+      // Set the event as already happened
+      setAlreadyEvent(true);
+    }
   };
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <div className="flex justify-center items-end w-1/2 relative">
+    <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
+      <div className="flex flex-col justify-center items-center w-1/2 relative">
         <div className="flex items-center justify-center w-full">
           <TypeTableAndButton
             damageCoefficientTable={authority.damage_coefficient_table}
           />
-          <h2 className="text-white font-semibold">
-            {authority.name} - {getAuthoritieLabel(authority.type)}
+          <h2 className="text-white font-semibold text-center">
+            {getAuthoritieLabel(authority.type)}
           </h2>
         </div>
+        <h2 className="text-white font-semibold text-center">
+          Barre de satisfaction - {authority.name}
+        </h2>
       </div>
 
       <ProgressBar progress={persuasion} color="bg-pink-500" />
@@ -242,7 +305,7 @@ export default function GameLoop() {
         className="absolute bottom-0 left-0 text-white bg-red-500 py-1 px-2 rounded m-4"
         onClick={() => setModalExitOpen(true)}
       >
-        Abandonner
+        Abandonner l'échange
       </button>
 
       {modalExitOpen && (

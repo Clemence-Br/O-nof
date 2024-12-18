@@ -5,6 +5,8 @@ import BackButton from "../components/BackButton.jsx";
 import DiplomasGrid from "../components/DiplomasGrid.jsx";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import ActionConsole from "../components/ActionConsole.jsx";
+import EnterGameModal from "../components/EnterGameModal.jsx";
+import Modal from "../components/Modal.jsx";
 
 /**
  * GameMode component that allows users to select a university diploma and start creating a formation.
@@ -20,6 +22,7 @@ import ActionConsole from "../components/ActionConsole.jsx";
  */
 export default function GameMode() {
   useDocumentTitle("GameMode");
+  const [modalEnterGame, setModalEnterGame] = useState(true);
 
   const diplomas = window.api.selectFromDatabase({
     table: "university_diplomas",
@@ -35,10 +38,11 @@ export default function GameMode() {
   console.log(diplomas);
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen max-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
+    <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <BackButton destination="/" />
-      <div className="font-bold text-xl text-white mb-4">
-        Quel diplôme souhaitez-vous créer ?
+      <div className="font-bold text-xl text-white mb-6">
+        Dans quelle spécialité voulez-vous créer votre nouvelle offre de
+        formation ?
       </div>
       <DiplomasGrid
         diplomas={diplomas}
@@ -83,6 +87,12 @@ export default function GameMode() {
       >
         Commencez la création de votre formation !
       </Link>
+
+      {modalEnterGame && (
+        <Modal>
+          <EnterGameModal setModalEnterGame={setModalEnterGame} />
+        </Modal>
+      )}
     </div>
   );
 }

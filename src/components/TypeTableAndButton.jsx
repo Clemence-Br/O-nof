@@ -30,15 +30,23 @@ export default function TypeTableAndButton({ damageCoefficientTable }) {
           <>
             <h3 className="font-semibold">Résistances :</h3>
             <ul className="ml-6 mb-4 italic">
-              {strengths.map((strength, index) => (
-                <li key={index}>{getCardType(strength)}</li>
-              ))}
+              {strengths.length > 0 ? (
+                strengths.map((strength, index) => (
+                  <li key={index}>{getCardType(strength)}</li>
+                ))
+              ) : (
+                <li>Aucune</li>
+              )}
             </ul>
             <h3 className="font-semibold">Faiblesses :</h3>
             <ul className="ml-6 italic">
-              {weaknesses.map((weakness, index) => (
-                <li key={index}>{getCardType(weakness)}</li>
-              ))}
+              {weaknesses.length > 0 ? (
+                weaknesses.map((weakness, index) => (
+                  <li key={index}>{getCardType(weakness)}</li>
+                ))
+              ) : (
+                <li>Aucune</li>
+              )}
             </ul>
           </>
         </ActionConsole>

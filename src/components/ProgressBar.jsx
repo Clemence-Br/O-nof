@@ -17,7 +17,7 @@ export default function ProgressBar({ progress, color }) {
           style={{ width: `${progress}%` }}
         ></div>
       </div>
-      <p className="text-white ml-1 font-bold">{progress}%</p>
+      <p className="text-white ml-3 font-bold">{progress}%</p>
     </div>
   );
 }
