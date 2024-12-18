@@ -186,6 +186,7 @@ export default function GameLoop() {
    * @param {number} card.cost - The cost value of the card.
    */
   const handleCardClick = (card) => {
+    if (persuasion === 100 || motivation === 0) return;
     // Update the cooldown table
     setCooldownTable((prevCooldownTable) =>
       Object.keys(prevCooldownTable).reduce((acc, key) => {
