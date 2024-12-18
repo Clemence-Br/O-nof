@@ -59,7 +59,11 @@ export default function GameMode() {
               icon={faUserSecret}
               className="text-white text-8xl m-3"
             />
-            <ActionConsole width={"w-1/2"} height={"h-32"}>
+            <ActionConsole
+              width={"w-1/2"}
+              height={"h-32"}
+              color={"border-purple-500"}
+            >
               {
                 diplomas.filter((diploma) => diploma.id === selectedDiploma)[0]
                   .description

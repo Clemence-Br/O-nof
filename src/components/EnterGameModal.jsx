@@ -11,7 +11,11 @@ export default function EnterGameModal({ setModalEnterGame }) {
           icon={faUserSecret}
           className="text-white text-8xl m-3"
         />
-        <ActionConsole width={"w-4/5"} height={"h-40"}>
+        <ActionConsole
+          width={"w-4/5"}
+          height={"h-40"}
+          color={"border-purple-500"}
+        >
           Bonjour Monsieur le professeur j'ai entendu dire que vous vouliez
           créer une nouvelle offre de formation pour vos étudiants, je serai là
           pour vous guider durant tout votre parcours. Cependant j'ai oublié de

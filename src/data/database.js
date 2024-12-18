@@ -2056,14 +2056,14 @@ const database = {
       id: crypto.randomUUID(),
       name: "Lobbying étudiant",
       description:
-        "Des étudiants et associations s'engagent pour défendre votre projet.",
+        "Des étudiants et associations s'engagent pour défendre votre projet. Votre persuasion augmente !",
       effect: "student_lobbying",
     },
     {
       id: crypto.randomUUID(),
       name: "Manifestation étudiante",
       description:
-        "Les étudiants se mobilisent contre votre projet. La persuasion en votre projet baisse.",
+        "Les étudiants se mobilisent contre votre projet. La capacité à persuader en faveur de votre projet diminue.",
       effect: "student_protest",
     },
 
