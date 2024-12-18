@@ -220,13 +220,16 @@ export default function GameLoop() {
     console.log(damage_coefficient);
 
     // Update the persuasion and motivation
-    setPersuasion(
+    const newPersuasion =
       persuasion +
-        Math.round(
-          (card.damage * damage_coefficient * 100) / authority.persuasionNeeded
-        )
-    );
-    setMotivation(motivation - card.cost);
+      Math.round(
+        (card.damage * damage_coefficient * 100) / authority.persuasionNeeded
+      );
+    setPersuasion(newPersuasion > 100 ? 100 : newPersuasion);
+
+    // Update the motivation
+    const newMotivation = motivation - card.cost;
+    setMotivation(newMotivation < 0 ? 0 : newMotivation);
 
     //Event if not already happened with a 1 in 10 chance
     if (!alreadyEvent && Math.random() < 0.0) {
