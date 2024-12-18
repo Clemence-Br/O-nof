@@ -47,7 +47,7 @@ export default function Card({
         } // This is the function that will be called when the card is clicked (only if the card is visible)
       }
     >
-      <h2 className="text-white">{name}</h2>
+      <h2 className="text-white text-center font-bold">{name}</h2>
       <p className="text-white">
         Satisfaction: {damage >= 0 ? `+${damage}` : damage}
       </p>
