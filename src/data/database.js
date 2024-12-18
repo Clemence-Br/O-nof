@@ -238,7 +238,7 @@ const database = {
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 0,
       cost: -10,
-      cooldown: 5,
+      cooldown: 7,
       description:
         "Vous parlez avec les étudiants et cela vous redonne de la motivation",
     },

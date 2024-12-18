@@ -143,15 +143,22 @@ export default function GameLoop() {
         setCardGivenId(giveGard("victory")); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
 
-      setmodalEndFightOpen(true);
+      endTimer();
     } else if (motivation <= 0) {
       // Give a card if three cards have not been given yet
       gameModeData[fightId].nbCardsGiven != 3 &&
         setCardGivenId(giveGard("defeat")); // Give a card only if the authority did not give these 3 cards
 
-      setmodalEndFightOpen(true);
+      endTimer();
     }
   }, [persuasion, motivation]);
+
+  const endTimer = () => {
+    const timer = setTimeout(() => {
+      setmodalEndFightOpen(true);
+    }, 1000);
+    return () => clearTimeout(timer);
+  };
 
   useEffect(() => {
     setCards(

@@ -17,9 +17,9 @@ export const getAuthoritieLabel = (value) => {
     case "HCERES":
       return "Institution nationale";
     case "DGESIP":
-      return "DGESIP";
-    default:
       return "Institution nationale";
+    default:
+      return "Label incorrect";
   }
 };
 
