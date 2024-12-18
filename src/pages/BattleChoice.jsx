@@ -6,6 +6,8 @@ import ExitBattleChoiceModal from "../components/ExitBattleChoiceModal.jsx";
 import { useNavigate } from "react-router-dom";
 import { getOrdinalText } from "../utils/utils";
 import CardLibrary from "../components/CardLibrary.jsx";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
 
 /**
  * BattleChoice component renders the battle choice screen where users can select an institution to present their project.
@@ -66,7 +68,11 @@ export default function BattleChoice() {
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <h1 className="text-white font-bold text-2xl mb-8">
+      <h1 className="flex items-center text-white font-bold text-2xl mb-8">
+        <FontAwesomeIcon
+          icon={faUserSecret}
+          className="text-white text-8xl m-3 pr-8"
+        />
         {`A quelle institution voulez-vous présenter votre projet en ${getOrdinalText(
           firstDefeated + 2
         )} ?`}

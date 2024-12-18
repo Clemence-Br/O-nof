@@ -1835,7 +1835,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "BUT pour devenir Aurore",
       description:
-        "Si vous voulez devenir chasseur de mages noirs il vous faut au préalable être en possession de la mention excellente à l'ASPIC et posséder un casier judiciaire vierge.",
+        "TUTO : Si vous voulez devenir chasseur de mages noirs il vous faut au préalable être en possession de la mention excellente à l'ASPIC et posséder un casier judiciaire vierge.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faWandSparkles,
@@ -1844,7 +1844,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Master d'astrologie",
       description:
-        "Vous avez une licence en divination et vous voulez approfondir vos connaissances ? alors, venez rejoindre le Master d'Astrologie et apprenez comment prévoir l'avenir grâce aux astres.",
+        "TUTO : Vous avez une licence en divination et vous voulez approfondir vos connaissances ? alors, venez rejoindre le Master d'Astrologie et apprenez comment prévoir l'avenir grâce aux astres.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faHatWizard,
@@ -1853,7 +1853,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "BTS Dresseur Pokemon",
       description:
-        "Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon.",
+        "TUTO : Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faMobile,
@@ -1862,7 +1862,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence étude des micros nations",
       description:
-        "Vous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micros nations est fait pour vous, partez à la découverte des ces Etats reconnus par personnesVous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micro-nations est fait pour vous, partez à la découverte de ces États reconnus par personne.",
+        "TUTO : Vous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micros nations est fait pour vous, partez à la découverte des ces Etats reconnus par personnesVous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micro-nations est fait pour vous, partez à la découverte de ces États reconnus par personne.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faMapLocationDot,
@@ -2056,14 +2056,14 @@ const database = {
       id: crypto.randomUUID(),
       name: "Lobbying étudiant",
       description:
-        "Des étudiants et associations s'engagent pour défendre votre projet.",
+        "Des étudiants et associations s'engagent pour défendre votre projet. Votre persuasion augmente !",
       effect: "student_lobbying",
     },
     {
       id: crypto.randomUUID(),
       name: "Manifestation étudiante",
       description:
-        "Les étudiants se mobilisent contre votre projet. La persuasion en votre projet baisse.",
+        "Les étudiants se mobilisent contre votre projet. La capacité à persuader en faveur de votre projet diminue.",
       effect: "student_protest",
     },
 

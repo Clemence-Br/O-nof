@@ -40,6 +40,7 @@ export default function GameLoop() {
   const [cardGivenId, setCardGivenId] = useState(undefined);
 
   const [alreadyEvent, setAlreadyEvent] = useState(false);
+  const [currentEvent, setCurrentEvent] = useState(false);
 
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));
   const gameModeDeckStock = JSON.parse(
@@ -187,6 +188,7 @@ export default function GameLoop() {
    */
   const handleCardClick = (card) => {
     if (persuasion === 100 || motivation === 0) return;
+    setCurrentEvent(false);
     // Update the cooldown table
     setCooldownTable((prevCooldownTable) =>
       Object.keys(prevCooldownTable).reduce((acc, key) => {
@@ -233,7 +235,7 @@ export default function GameLoop() {
     setMotivation(newMotivation < 0 ? 0 : newMotivation);
 
     //Event if not already happened with a 1 in 10 chance
-    if (!alreadyEvent && Math.random() < 0.0) {
+    if (!alreadyEvent && Math.random() < 0.1) {
       // Get the list of all events id
       const idLIst = window.api
         .selectFromDatabase({
@@ -260,6 +262,8 @@ export default function GameLoop() {
       })[0];
       console.log(randomEvent);
       console.log(randomEvent.effect);
+      setActionText(randomEvent.description);
+      setCurrentEvent(true);
 
       //Apply the effect of the event
       getEventFunction(randomEvent.effect)({
@@ -293,15 +297,24 @@ export default function GameLoop() {
       <ProgressBar progress={persuasion} color="bg-pink-500" />
 
       <div className="flex justify-center items-center w-3/4 mb-44">
-        <FontAwesomeIcon icon={faUserTie} className="text-white text-8xl m-3" />
-        <ActionConsole width={"w-3/4"} height={"h-24"}>
+        <FontAwesomeIcon
+          icon={faUserTie}
+          className={`text-8xl m-3 ${
+            currentEvent ? "text-red-500" : "text-white"
+          }`}
+        />
+        <ActionConsole
+          width={"w-3/4"}
+          height={"h-24"}
+          color={currentEvent ? "border-red-500" : "border-purple-500"}
+        >
           {actionText}
         </ActionConsole>
       </div>
       <CardPanel
         cards={cards}
         onCardClick={handleCardClick}
-        onActionTextChange={setActionText}
+        onActionTextChange={currentEvent ? setActionText : null}
       />
       <ProgressBar progress={motivation} color="bg-amber-500" />
       <h2 className="text-white font-semibold">Votre motivation</h2>

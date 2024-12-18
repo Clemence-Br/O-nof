@@ -18,24 +18,24 @@ export default function Home() {
       <div className="font-bold text-white text-6xl mb-36 drop-shadow-[-5px_8px_2px_blue]">
         Bienvenue sur O'nof
       </div>
-      <Link to="/game_mode" className="font-bold text-white text-2xl m-3">
+      <Link to="/game_mode" className="font-bold text-white text-2xl p-3">
         Nouvelle partie
       </Link>
-      <Link to="/bestiary" className="font-bold text-white text-2xl m-3">
+      <Link to="/bestiary" className="font-bold text-white text-2xl p-3">
         Les institutions
       </Link>
-      <Link to="/settings" className="font-bold text-white text-2xl m-3">
+      <Link to="/settings" className="font-bold text-white text-2xl p-3">
         Paramètres
       </Link>
-      <Link to="/credit" className="font-bold text-white text-2xl m-3">
+      <Link to="/credit" className="font-bold text-white text-2xl p-3">
         Crédit
       </Link>
-      <div
-        className="font-bold text-white cursor-pointer text-2xl m-3"
+      <Link
+        className="font-bold text-white cursor-pointer text-2xl p-3"
         onClick={() => setModalExitOpen(true)}
       >
         Quitter
-      </div>
+      </Link>
       {modalExitOpen && (
         <Modal>
           <div className="bg-white p-4 rounded-lg">
