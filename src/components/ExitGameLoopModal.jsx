@@ -14,7 +14,7 @@ export default function ExitGameLoopModal({ setModalExitOpen }) {
   return (
     <div className="bg-white p-4 rounded-lg">
       <p className="text-gray-900 text-lg font-bold">
-        Voulez-vous vraiment quitter ?
+        Voulez-vous vraiment quitter l'échange face à cette instance ?
       </p>
       <div className="flex justify-center mt-4">
         <button
