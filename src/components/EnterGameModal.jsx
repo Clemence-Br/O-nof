@@ -8,7 +8,11 @@ export default function EnterGameModal({ setModalEnterGame }) {
     <div className="flex flex-col items-center justify-center w-3/4 h-3/5 bg-gradient-to-br from-zinc-900 to-purple-900 border-2 border-green-500 rounded-lg p-4">
       <div className="flex justify-center items-center w-full mb-14">
         <FontAwesomeIcon icon={faUserTie} className="text-white text-8xl m-3" />
-        <ActionConsole width={"w-3/5"} height={"h-36"}>
+        <ActionConsole
+          width={"w-3/5"}
+          height={"h-36"}
+          color={"border-purple-500"}
+        >
           {"Mettre ici le texte d'entrée de jeu..."}
         </ActionConsole>
       </div>

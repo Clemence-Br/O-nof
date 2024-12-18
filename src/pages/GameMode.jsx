@@ -49,7 +49,11 @@ export default function GameMode() {
         selectedDiplomaId={selectedDiploma}
         setSelected={setSelectedDiploma}
       />
-      <ActionConsole width={"w-1/2"} height={"h-32"}>
+      <ActionConsole
+        width={"w-1/2"}
+        height={"h-32"}
+        color={"border-purple-500"}
+      >
         {
           diplomas.filter((diploma) => diploma.id === selectedDiploma)[0]
             .description
