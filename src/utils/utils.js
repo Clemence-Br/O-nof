@@ -23,32 +23,31 @@ export const getAuthoritieLabel = (value) => {
   }
 };
 
+/**
+ * Returns a function that performs an action based on the given event title.
+ *
+ * @param {string} eventTitle - The title of the event.
+ * @returns {Function|null} A function that takes an object with parameters and performs an action, or null if the event title is not recognized.
+ *
+ */
 export const getEventFunction = (eventTitle) => {
   switch (eventTitle) {
     case "student_lobbying": // OK
       return (params) => {
         console.log("Lobbying étudiant (Augmente la persuasion)");
         const { authority, setPersuasion } = params;
-        const pourcentageAdd = Math.round(
-          (20 * 100) / authority.persuasionNeeded
-        );
         setPersuasion((prevPersuasion) =>
-          prevPersuasion + pourcentageAdd > 100
-            ? 100
-            : prevPersuasion + pourcentageAdd
+          prevPersuasion + 20 > authority.persuasionNeeded
+            ? authority.persuasionNeeded
+            : prevPersuasion + 20
         );
       };
     case "student_protest": // OK
       return (params) => {
         console.log("Manifestation étudiante (Diminue la persuasion)");
-        const { authority, setPersuasion } = params;
-        const pourcentageRemove = Math.round(
-          (20 * 100) / authority.persuasionNeeded
-        );
+        const { setPersuasion } = params;
         setPersuasion((prevPersuasion) =>
-          prevPersuasion - pourcentageRemove < 0
-            ? 0
-            : prevPersuasion - pourcentageRemove
+          prevPersuasion - 20 < 0 ? 0 : prevPersuasion - 20
         );
       };
     case "colleagues_encouragement": // OK
