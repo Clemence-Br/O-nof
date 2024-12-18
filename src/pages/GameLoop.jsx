@@ -269,15 +269,18 @@ export default function GameLoop() {
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
-      <div className="flex justify-center items-end w-1/2 relative">
+      <div className="flex flex-col justify-center items-center w-1/2 relative">
         <div className="flex items-center justify-center w-full">
           <TypeTableAndButton
             damageCoefficientTable={authority.damage_coefficient_table}
           />
-          <h2 className="text-white font-semibold">
-            {authority.name} - {getAuthoritieLabel(authority.type)}
+          <h2 className="text-white font-semibold text-center">
+            {getAuthoritieLabel(authority.type)}
           </h2>
         </div>
+        <h2 className="text-white font-semibold text-center">
+          Barre de satisfaction - {authority.name}
+        </h2>
       </div>
 
       <ProgressBar progress={persuasion} color="bg-pink-500" />
