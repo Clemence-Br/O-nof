@@ -175,6 +175,31 @@ export const getEventFunction = (eventTitle) => {
 };
 
 /**
+ * Returns the ordinal text corresponding to the given number.
+ *
+ * @param {number} number - The number to convert to ordinal text.
+ * @returns {"premier" | "deuxième" | "troisième" | "quatrième" | "cinquième" | "nombre inconnu"} The ordinal text corresponding to the given number.
+ */
+export const getOrdinalText = (number) => {
+  switch (number) {
+    case 1:
+      return "premier";
+    case 2:
+      return "deuxième";
+    case 3:
+      return "troisième";
+    case 4:
+      return "quatrième";
+    case 5:
+      return "cinquième";
+    case 6:
+      return "sixième";
+    default:
+      return "nombre inconnu";
+  }
+};
+
+/**
  * Returns the label corresponding to the given authority value.
  *
  * @param {"money" | "student" | "teacher" | "structure" | "employment_pool"} type - The type of the card.

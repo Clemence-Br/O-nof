@@ -4,6 +4,7 @@ import AuthorityBattlePanel from "../components/AuthorityBattlePanel.jsx";
 import Modal from "../components/Modal.jsx";
 import ExitBattleChoiceModal from "../components/ExitBattleChoiceModal.jsx";
 import { useNavigate } from "react-router-dom";
+import { getOrdinalText } from "../utils/utils";
 import CardLibrary from "../components/CardLibrary.jsx";
 
 /**
@@ -57,10 +58,18 @@ export default function BattleChoice() {
     ],
   });
 
+  const defeaded = authorities.map((authority) => authority.defeat);
+  console.log(defeaded);
+
+  const firstDefeated = defeaded.indexOf("defeaded");
+  console.log(firstDefeated);
+
   return (
     <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
       <h1 className="text-white font-bold text-2xl mb-8">
-        A quelle institution voulez-vous présenter votre projet ?
+        {`A quelle institution voulez-vous présenter votre projet en ${getOrdinalText(
+          firstDefeated + 2
+        )} ?`}
       </h1>
       <br />
       <AuthorityBattlePanel authorities={authorities} />

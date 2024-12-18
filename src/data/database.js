@@ -1853,7 +1853,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "BTS Dresseur Pokemon",
       description:
-        "Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon",
+        "Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faMobile,
@@ -1862,7 +1862,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence étude des micros nations",
       description:
-        "Vous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micros nations est fait pour vous, partez à la découverte des ces Etats reconnus par personnesVous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micro-nations est fait pour vous, partez à la découverte de ces États reconnus par personne",
+        "Vous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micros nations est fait pour vous, partez à la découverte des ces Etats reconnus par personnesVous êtes passionnées de géopolitique mais vous en avez marre de l'actualité ? Le monde des micro-nations est fait pour vous, partez à la découverte de ces États reconnus par personne.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faMapLocationDot,
@@ -1871,7 +1871,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "BUT informatique",
       description:
-        "Des enseignants qui font de la pédagogie un art et une discipline recherchée, venez tenter l'aventure du cyber",
+        "Rejoignez le BUT Informatique pour développer des compétences solides en programmation, gestion de projets numériques et technologies innovantes, tout en vous préparant à des métiers d’avenir dans un secteur dynamique et en constante évolution.",
       color: "bg-pink-300",
       responsible_authority: null,
       logo: faCode,
@@ -1880,7 +1880,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "BUT Chimie",
       description:
-        "Bienvenue aux nouveaux ! Ici vous serez initiés à la chimie fine, aux méthodes physiques et électrochimiques d'analyses grâce au hall de génie chimique.",
+        "Ici, vous découvrirez un univers passionnant où vous serez initiés à la chimie fine, aux méthodes physiques et électrochimiques d’analyse. Grâce au hall de génie chimique, vous aurez l’opportunité d’acquérir des compétences pratiques et de plonger au cœur des techniques modernes qui façonnent l’industrie chimique d’aujourd’hui et de demain.",
       color: "bg-pink-300",
       responsible_authority: null,
       logo: faFlaskVial,
@@ -1889,7 +1889,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence Mathématiques",
       description:
-        "Acueqérez des bases solides en mathématiques pour faire valoir vos connaissances dans la suite de vos études",
+        "Acquérez des bases solides en mathématiques qui vous permettront de maîtriser les concepts fondamentaux et d'appliquer vos connaissances de manière rigoureuse. Cette formation vous prépare à relever les défis académiques des études supérieures, en vous fournissant les outils nécessaires pour exceller dans divers domaines scientifiques et techniques.",
       color: "bg-cyan-400",
       responsible_authority: null,
       logo: faCalculator,
@@ -1898,7 +1898,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Master : Toxicologie et éco-toxicologie",
       description:
-        "La formation fournit à l'étudiant un socle de compétences qui lui permet d'aborder les problématiques environnementales actuelles telles que les impacts des activités humaines sur le fonctionnement des systèmes naturels, la compréhension du vivant et de son fonctionnement en relation avec des contraintes environnementales, la gestion des ressources naturelles, l'analyse et la prévention des risques environnementaux tels que la pollution de l'air et des écosystèmes terrestres et aquatiques, la gestion des sites et sols pollués dans une perspective de changement global. ",
+        "La formation offre à l'étudiant les compétences nécessaires pour aborder les enjeux environnementaux actuels : impacts des activités humaines sur les écosystèmes, gestion des ressources naturelles, prévention des risques environnementaux (pollution, sols contaminés) et adaptation au changement global.",
       color: "bg-cyan-400",
       responsible_authority: null,
       logo: faSkullCrossbones,
@@ -1907,7 +1907,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Diplôme national d'oenologue",
       description:
-        "Il vous faut 180 crédits européens en sciences biologiques, chimiques, biochimiques, agronomiques ou équivalents.",
+        "Requiert l'obtention de 180 crédits européens dans des domaines tels que les sciences biologiques, chimiques, biochimiques, agronomiques ou d'autres équivalents. Cette formation approfondie vous prépare à maîtriser les connaissances techniques et scientifiques essentielles pour comprendre et exercer l'art de la vinification, tout en intégrant des compétences en gestion, analyse sensorielle et production viticole.",
       color: "bg-cyan-400",
       responsible_authority: null,
       logo: faWineGlass,
@@ -1925,7 +1925,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence STAPS - Education et Motricité",
       description:
-        "Cette formation permet l'acquisition de connaissances et compétences permettant d'exercer des fonctions d'encadrement des Activités Physiques et Sportives dans le secteur de l'enseignement et des milieux éducatifs",
+        "Cette formation permet l'acquisition de connaissances et compétences permettant d'exercer des fonctions d'encadrement des Activités Physiques et Sportives dans le secteur de l'enseignement et des milieux éducatifs.",
       color: "bg-cyan-400",
       responsible_authority: null,
       logo: faDumbbell,
@@ -1934,7 +1934,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence mention Sciences de la vie, parcours Biologie moléculaire, cellulaire et physiologie",
       description:
-        " Le parcours Biologie moléculaire, cellulaire et physiologie a pour objectif d'apporter aux étudiants des connaissances solides et des compétences pratiques et analytiques, permettant une compréhension du vivant sous différents aspects",
+        " Le parcours Biologie moléculaire, cellulaire et physiologie a pour objectif d'apporter aux étudiants des connaissances solides et des compétences pratiques et analytiques, permettant une compréhension du vivant sous différents aspects.",
       color: "bg-cyan-400",
       responsible_authority: null,
       logo: faAtom,
@@ -1961,7 +1961,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Licence Philosophie, parcours Généraliste",
       description:
-        "Analyser son rapport à son milieu physique, culturel et social et être capable de poser des problèmes, de façon personnelle et argumentée sont les bases de la licence de philosophie. En parcours généraliste, vous explorez tous les domaines d'applications de la philosophie en choisissant deux enseignements complémentaires différents par semestre notamment en Sociologie, Lettres ou Sciences politiques.",
+        "Analyser son rapport au milieu physique, culturel et social et poser des problèmes de manière personnelle et argumentée sont au cœur de la licence de philosophie. En parcours généraliste, vous explorez divers domaines en choisissant deux enseignements complémentaires par semestre, tels que Sociologie, Lettres ou Sciences politiques.",
       color: "bg-teal-400",
       responsible_authority: null,
       logo: faCommentDots,
@@ -1979,7 +1979,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Diplôme d'Université Pratique des Soins en Hydrothérapie",
       description:
-        "Le Diplôme d'Université Pratique des soins en hydrothérapie vise à former des agents capables d'assurer en autonomie des prestations d'hydrothérapie et de massages bien-être. Cette formation permet l'acquisition d'un socle de connaissances solides en anatomie, physiologie,pathologies, techniques d'hydrothérapie, indications et contre-indications, autres soins, hygiène, prise en charge du client et gestion des conflits, relations interpersonnelles",
+        "Le Diplôme d'Université Pratique des soins en hydrothérapie forme des agents capables d'assurer en autonomie des prestations d'hydrothérapie et de massages bien-être. Il offre un socle solide en anatomie, physiologie, pathologies, techniques d'hydrothérapie, soins, hygiène, prise en charge du client et gestion des conflits.",
       color: "bg-green-500",
       responsible_authority: null,
       logo: faWater,
