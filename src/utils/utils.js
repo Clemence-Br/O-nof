@@ -15,11 +15,11 @@ export const getAuthoritieLabel = (value) => {
     case "rectorate":
       return "Réctorat";
     case "HCERES":
-      return "HCERES";
+      return "Institution nationale";
     case "DGESIP":
       return "DGESIP";
     default:
-      return "Label incorect";
+      return "Institution nationale";
   }
 };
 

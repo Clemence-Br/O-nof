@@ -17,8 +17,8 @@ export default function Credit() {
       <BackButton destination="/" />
       <div className="flex flex-col justify-center items-center text-lg italic m-8">
         <p className="text-2xl not-italic font-bold m-2">Développé par</p>
-        <p>Clément CHRETIEN</p>
         <p>Clémence BOUCHER</p>
+        <p>Clément CHRETIEN</p>
         <p>Arno PAUMIER</p>
       </div>
 

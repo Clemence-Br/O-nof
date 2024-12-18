@@ -219,7 +219,7 @@ export default function GameLoop() {
     setMotivation(motivation - card.cost);
 
     //Event if not already happened with a 1 in 10 chance
-    if (!alreadyEvent && Math.random() < 0.1) {
+    if (!alreadyEvent && Math.random() < 0.0) {
       // Get the list of all events id
       const idLIst = window.api
         .selectFromDatabase({
@@ -292,7 +292,7 @@ export default function GameLoop() {
         className="absolute bottom-0 left-0 text-white bg-red-500 py-1 px-2 rounded m-4"
         onClick={() => setModalExitOpen(true)}
       >
-        Abandonner
+        Abandonner l'échange
       </button>
 
       {modalExitOpen && (

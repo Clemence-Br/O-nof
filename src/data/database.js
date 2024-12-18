@@ -356,7 +356,7 @@ const database = {
       id: 33,
       name: "Argument d'autorité",
       type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 1000,
+      damage: 2000,
       cost: 100,
       cooldown: 0,
       description: "La plus haute institution est d'accord avec mon projet",
@@ -376,7 +376,7 @@ const database = {
       type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: -1,
       cost: 1,
-      cooldown: -1,
+      cooldown: 999,
       description:
         "J'ai dépensé toute ma thune pour direct aller voir la plus haute institution",
     },
@@ -389,6 +389,359 @@ const database = {
       cooldown: 0,
       description:
         "J'ai grillé toutes les étapes et du coup j'ai perdu beaucoup de temps avant de venir vous voir, est-ce que vous pouvez faire les choses rapidement ?",
+    },
+    {
+      id: 37,
+      name: "Bonjour",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
+      cost: 15,
+      cooldown: 0,
+      description: "J'aimerais créer une nouvelle offre de formation",
+    },
+    {
+      id: 38,
+      name: "Soutien de mes enseignants",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
+      cost: 25,
+      cooldown: 3,
+      description:
+        "mes professeurs m'ont indique leurs soutiens dans mon projets",
+    },
+    {
+      id: 39,
+      name: "Equipements présents",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 50,
+      cost: 55,
+      cooldown: 3,
+      description:
+        "Il existe d'hors et déjà les équipements nécessaire à la formation que je souhaite créer",
+    },
+    {
+      id: 40,
+      name: "Des étudiants motivés",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
+      cost: 25,
+      cooldown: 3,
+      description:
+        "Après sondage auprès de ma promo il s'avère que plus de la moitié sont prêt à faire ces études si elle venait à exister",
+    },
+    {
+      id: 41,
+      name: "2 ou 3 élèves",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 10,
+      cost: 20,
+      cooldown: 1,
+      description:
+        "Quand j'étais au lycée il y a des élévès qui voulaient faire ça alors je vous le propose",
+    },
+    {
+      id: 42,
+      name: "1 professeur",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 15,
+      cost: 30,
+      cooldown: 1,
+      description:
+        "J'ai entendu dire que Monsieur X voulait faire des cours de ce domaine",
+    },
+    {
+      id: 43,
+      name: "Le même bâtiment",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 6,
+      cost: 12,
+      cooldown: 1,
+      description:
+        "Le bâtiment peut encore accueillir des étudiants, il tombe pas en ruine",
+    },
+    {
+      id: 44,
+      name: "Méthodes de financement",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 90,
+      cost: 70,
+      cooldown: 1,
+      description: "Je sais comment financer l'entierté de mon projet",
+    },
+    {
+      id: 45,
+      name: "Infrastructures de composantes",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 75,
+      cost: 30,
+      cooldown: 2,
+      description: "La composante possède les infrastructures nécessaires ",
+    },
+    {
+      id: 46,
+      name: "Aides des entreprises",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 25,
+      cost: 10,
+      cooldown: 3,
+      description:
+        "Des entreprises sont prêtes à nous aider car elles recherchent ce genre de profils",
+    },
+    {
+      id: 47,
+      name: "Débuts de fonds",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 45,
+      cost: 85,
+      cooldown: 4,
+      description:
+        "Je me suis renseigné pour obtenir les fonds nécessaires je sais maintenant où chercher",
+    },
+    {
+      id: 48,
+      name: "Manque de fonds",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: -25,
+      cost: 25,
+      cooldown: 4,
+      description:
+        "Je ne sais pas où trouver les fonds nécessaire pour ouvrir une nouvelle formation",
+    },
+    {
+      id: 49,
+      name: "Futurs emplois de niche",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
+      cost: 10,
+      cooldown: 4,
+      description: "Il existe un débouché pour cette nouvelle formation",
+    },
+    {
+      id: 50,
+      name: "Financement universitaire",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
+      cost: 5,
+      cooldown: 3,
+      description: "L'Université est prêtes à me financer",
+    },
+    {
+      id: 51,
+      name: "Situation géographique",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 250,
+      cost: 50,
+      cooldown: 5,
+      description:
+        "L'Université se situe dans une zone géographique avantageuse car dans à proximité de nombreuses entreprises",
+    },
+    {
+      id: 52,
+      name: "Réputation",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 330,
+      cost: 90,
+      cooldown: 5,
+      description:
+        "La réputation de l'Université est importante et les entreprises sont intéressés pour recruter des étudiants venant d'ici",
+    },
+    {
+      id: 53,
+      name: "Proximité des entreprises",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 4,
+      cost: 1,
+      cooldown: 1,
+      description:
+        "Le secteur est rempli d'entreprise qui recrutent dans ce domaine",
+    },
+    {
+      id: 54,
+      name: "Elèves motivés",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 1,
+      cost: 4,
+      cooldown: 0,
+      description:
+        "Le sondage révèle qu'un grand nombre d'étudiant est prêt à suivre cette nouvelle offre de formation",
+    },
+    {
+      id: 55,
+      name: "Professeurs intéressés",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 2,
+      cost: 2,
+      cooldown: 2,
+      description:
+        "Les professeurs sont intéressés pour enseigner suivant cette nouvelle offre de formation",
+    },
+    {
+      id: 56,
+      name: "L'argent coule à flot",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 450,
+      cost: 10,
+      cooldown: 8,
+      description:
+        "Vous avez réussi à convaincre les institutions que vous saurez où trouver les financements nécessaires",
+    },
+    {
+      id: 57,
+      name: "Participation à une conférence",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
+      cost: -5,
+      cooldown: 5,
+      description:
+        "Vous gagnez en popularité auprès des enseignants et cela vous redonne de la motivation",
+    },
+    {
+      id: 58,
+      name: "Soirée étudiante",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 0,
+      cost: -10,
+      cooldown: 5,
+      description:
+        "Vous parlez avec les étudiants et cela vous redonne de la motivation",
+    },
+    {
+      id: 59,
+      name: "Les étudiants aux centres des préocupations",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
+      cost: 2,
+      cooldown: 1,
+      description:
+        "Cette nouvelle offre de formation vise à donner aux nouveaux étudiants un cadre de travail plus pertinenent et mieux adapté aux réalités du monde du travail",
+    },
+    {
+      id: 60,
+      name: "Financement difficile",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 1,
+      cost: 1,
+      cooldown: 0,
+      description:
+        "Le financement du projet est complexe et demande du temps mais j'arriverai à trouver grâce aux conseils de mes confrères",
+    },
+    {
+      id: 61,
+      name: "Offre d'emploi nombreuses",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
+      cost: 1,
+      cooldown: 2,
+      description:
+        "Aujourd'hui les étudiants cherchent avant tout à se nourir il est donc important de leurs offrir une formation en lien avec les offres d'emploi des entreprises afin de permettre des débouchés rapides ",
+    },
+    {
+      id: 62,
+      name: "Rénovations prévues",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 500,
+      cost: 25,
+      cooldown: 7,
+      description:
+        "Les bâtiments seront renovés dans les plus brefs délais d'après les hautes institutions",
+    },
+    {
+      id: 63,
+      name: "Feu vert",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 100,
+      cost: 5,
+      cooldown: 8,
+      description:
+        "J'ai reçu la validation de l'HCERES pour créer ma nouvelle offre de formation",
+    },
+    {
+      id: 64,
+      name: "Nouvelles entreprises ",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
+      cost: 1,
+      cooldown: 6,
+      description:
+        "Des nouvelles entreprises sont entrain de se créer dans ce domaine",
+    },
+    {
+      id: 65,
+      name: "Intérêt économique",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 10,
+      cost: 2,
+      cooldown: 4,
+      description:
+        "Il faut créer une nouvelle offre de formation adapté au marché économique",
+    },
+    {
+      id: 66,
+      name: "Intérêt pour la recherche",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 5,
+      cost: 1,
+      cooldown: 6,
+      description:
+        "Ma nouvelle offre de formation permettrait aux chercheurs d'enseigner une discipline méconnue mais qui pourrait s'avérer particulièrement intéressante",
+    },
+    {
+      id: 67,
+      name: "Intérêt pour les étudiants",
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 20,
+      cost: 3,
+      cooldown: 9,
+      description:
+        "Il faut offrir de la diversité, un choix plus large aux étudiants qui ne savent pas encore quoi faire de leur vie",
+    },
+    {
+      id: 68,
+      name: "Budget national pour construire",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 0,
+      cost: 0,
+      cooldown: 0,
+      description:
+        "Ne vous inquitétez pas le budget de l'Etat français se porte à merveille et nous permet de construire les infrastructures qu'il faut",
+    },
+    {
+      id: 69,
+      name: "Métier d'avenir",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 100,
+      cost: 0,
+      cooldown: 5,
+      description:
+        "Le métier de professeur est le plus beau du monde il faut le dire et de cette manière nous aurons les professeurs les mieux spécialisés",
+    },
+    {
+      id: 70,
+      name: "Argument d'autorité",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 1000,
+      cost: 100,
+      cooldown: 0,
+      description: "La plus haute institution est d'accord avec mon projet",
+    },
+    {
+      id: 71,
+      name: "Erreur 404",
+      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 404,
+      cost: 404,
+      cooldown: 404,
+      description: "Les infrastructures n'existent pas",
+    },
+    {
+      id: 72,
+      name: "Plus d'argent",
+      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: -1,
+      cost: 1,
+      cooldown: -1,
+      description:
+        "J'ai dépensé toute ma thune pour direct aller voir la plus haute institution",
     },
   ],
   university_authorities: [
@@ -409,8 +762,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -428,8 +781,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -446,8 +799,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -464,8 +817,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -837,8 +1190,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [44, 45, 46],
+      cardsToGiveDefeat: [47, 48, 49],
     },
     {
       id: crypto.randomUUID(),
@@ -855,12 +1208,12 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [44, 45, 46],
+      cardsToGiveDefeat: [47, 48, 49],
     },
     {
       id: crypto.randomUUID(),
-      name: "Université de la microfrancophonie",
+      name: "Institut de la microfrancophonie",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
         "Dans le monde certains Etats ne sont reconnus par personne sauf par d'autres Etats qui ne sont reconnu par personne, ils ont donc décidés de créer une entité fédérative",
@@ -873,8 +1226,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [44, 45, 46],
+      cardsToGiveDefeat: [47, 48, 49],
     },
     {
       id: crypto.randomUUID(),
@@ -1195,7 +1548,7 @@ const database = {
         student: 1,
         teacher: 1,
         structure: 2,
-        employment_pool: 0,
+        employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1213,7 +1566,7 @@ const database = {
         student: 1,
         teacher: 1,
         structure: 2,
-        employment_pool: 0,
+        employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1231,10 +1584,10 @@ const database = {
         student: 1,
         teacher: 1,
         structure: 2,
-        employment_pool: 0,
+        employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [13, 14, 15],
-      cardsToGiveDefeat: [16, 17, 18],
+      cardsToGiveVictory: [49, 50, 51],
+      cardsToGiveDefeat: [52, 53, 54],
     },
     {
       id: crypto.randomUUID(),
@@ -1249,7 +1602,7 @@ const database = {
         student: 1,
         teacher: 1,
         structure: 2,
-        employment_pool: 0,
+        employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1267,7 +1620,7 @@ const database = {
         student: 1,
         teacher: 1,
         structure: 2,
-        employment_pool: 0,
+        employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1285,7 +1638,7 @@ const database = {
         student: 1,
         teacher: 1,
         structure: 2,
-        employment_pool: 0,
+        employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [13, 14, 15],
       cardsToGiveDefeat: [16, 17, 18],
@@ -1304,11 +1657,11 @@ const database = {
         money: 2,
         student: 1,
         teacher: 1,
-        structure: 0,
+        structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [19, 20, 21],
-      cardsToGiveDefeat: [22, 23, 24],
+      cardsToGiveVictory: [55, 56, 57],
+      cardsToGiveDefeat: [58, 59, 60],
     },
     {
       id: crypto.randomUUID(),
@@ -1322,7 +1675,7 @@ const database = {
         money: 2,
         student: 1,
         teacher: 1,
-        structure: 0,
+        structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
@@ -1340,7 +1693,7 @@ const database = {
         money: 2,
         student: 1,
         teacher: 1,
-        structure: 0,
+        structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
@@ -1358,7 +1711,7 @@ const database = {
         money: 2,
         student: 1,
         teacher: 1,
-        structure: 0,
+        structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
@@ -1376,7 +1729,7 @@ const database = {
         money: 2,
         student: 1,
         teacher: 1,
-        structure: 0,
+        structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
@@ -1394,7 +1747,7 @@ const database = {
         money: 2,
         student: 1,
         teacher: 1,
-        structure: 0,
+        structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [19, 20, 21],
@@ -1420,6 +1773,24 @@ const database = {
       cardsToGiveVictory: [25, 26, 27],
       cardsToGiveDefeat: [28, 29, 30],
     },
+    {
+      id: crypto.randomUUID(),
+      name: "NOM",
+      type: "HCERES", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description:
+        "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur. C’est l'autorité publique indépendante (créée en 2013) chargée d’évaluer l’ensemble des structures de l’enseignement supérieur et de la recherche, ou de valider les procédures d’évaluations conduites par d’autres instances. Par ses analyses, ses évaluations, et ses recommandations, il accompagne, conseille et soutient la démarche d’amélioration de la qualité de l’enseignement supérieur et de la recherche en France.",
+      persuasionNeeded: 1000,
+      higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
+      damage_coefficient_table: {
+        money: 0.5,
+        student: 1,
+        teacher: 1,
+        structure: 0.5,
+        employment_pool: 2,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [61, 62, 63],
+      cardsToGiveDefeat: [64, 65, 66],
+    },
 
     // DGESIP authority | Only one because its a notional entity
     {
@@ -1438,6 +1809,23 @@ const database = {
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
       cardsToGiveVictory: [31, 32, 33],
       cardsToGiveDefeat: [34, 35, 36],
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "NOM2",
+      type: "DGESIP", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
+      description:
+        "Direction générale de l'enseignement supérieur et de l'insertion professionnelle. C’est une direction du Ministère de l'Enseignement supérieur, de la Recherche et de l'Innovation en France. Elle est chargée de définir, coordonner et mettre en œuvre la politique nationale en matière d’enseignement supérieur et d’insertion professionnelle des étudiants. Ses actions visent à garantir la qualité et l’adéquation de l'offre de formation universitaire avec les besoins de la société et de l'économie.",
+      persuasionNeeded: 2000,
+      damage_coefficient_table: {
+        money: 1,
+        student: 1,
+        teacher: 1,
+        structure: 1,
+        employment_pool: 1,
+      }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
+      cardsToGiveVictory: [67, 68, 69],
+      cardsToGiveDefeat: [70, 71, 72],
     },
   ],
 
@@ -1766,12 +2154,12 @@ const higherAuthorities = {
   "Alastor Maugrey": "Poudlard",
   "Sibylle Trelawney": "Poudlard",
   "Samuel Chen": "Céladopole",
-  Raak: "Université de la microfrancophonie",
-  "Université de la microfrancophonie": "Université du Listenbourg",
+  Raak: "Institut de la microfrancophonie",
+  "Institut de la microfrancophonie": "Université du Listenbourg",
   Poudlard: "Université du Listenbourg",
   Céladopole: "Université du Listenbourg",
   "Université du Listenbourg": "Académie du monde magique",
-  "Académie du monde magique": "HCERES",
+  "Académie du monde magique": "NOM",
   // Strasbourg
   "Frederic Trautmann": "Faculté de théologie catholique",
   "Carlo Gasbarri": "UFR de mathématique et d'informatique",
@@ -1829,6 +2217,7 @@ const higherAuthorities = {
   "Région académique Nouvelle-Aquitaine": "HCERES",
   // Nationnal
   HCERES: "DGESIP",
+  NOM: "NOM2",
 };
 
 const responsibleAuthorities = {
