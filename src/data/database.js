@@ -29,42 +29,42 @@ const database = {
   cards: [
     {
       id: 0,
-      name: "Bonjour",
-      type: "money", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "Discuter",
+      type: "talk", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 5,
       cost: 15,
       cooldown: 0,
-      description: "J'aimerais créer une nouvelle offre de formation",
+      description: "Il fait beau aujourd'hui, voulez-vous un café ?",
     },
+    // START
     {
       id: 1,
-      name: "Soutien de mes enseignants",
+      name: "Soutien de mes collègues",
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 20,
       cost: 25,
       cooldown: 3,
       description:
-        "mes professeurs m'ont indique leurs soutiens dans mon projets",
+        "J'ai des collègues qui sont prêts à assurer des cours une fois la nouvelle offre de formation créée.",
     },
     {
       id: 2,
-      name: "Equipements présents",
+      name: "Equipements déjà présents",
       type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 55,
       cooldown: 3,
-      description:
-        "Il existe d'hors et déjà les équipements nécessaire à la formation que je souhaite créer",
+      description: "Il y a déjà des équipements directement présent sur place.",
     },
     {
       id: 3,
-      name: "Des étudiants motivés",
+      name: "Sondages étudiants",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 20,
       cost: 25,
       cooldown: 3,
       description:
-        "Après sondage auprès de ma promo il s'avère que plus de la moitié sont prêt à faire ces études si elle venait à exister",
+        "J'ai réalisé un sondage auprès de mes étudiants et il s'avère qu'ils sont prêt à suivre des cours dans ce domaine.",
     },
     {
       id: 4,
@@ -74,7 +74,7 @@ const database = {
       cost: 20,
       cooldown: 1,
       description:
-        "Quand j'étais au lycée il y a des élévès qui voulaient faire ça alors je vous le propose",
+        "J'ai entendu parlé aux infos que quelques élèves voudraient travailler dans le domaine que je propose avec ma nouvelle offre de formation",
     },
     {
       id: 5,
@@ -84,7 +84,7 @@ const database = {
       cost: 30,
       cooldown: 1,
       description:
-        "J'ai entendu dire que Monsieur X voulait faire des cours de ce domaine",
+        "J'ai entendu dire que Monsieur X voulait faire des cours dans ce domaine",
     },
     {
       id: 6,
@@ -94,7 +94,7 @@ const database = {
       cost: 12,
       cooldown: 1,
       description:
-        "Le bâtiment peut encore accueillir des étudiants, il tombe pas en ruine",
+        "Le bâtiment peut encore accueillir des étudiants mais je ne peux pas vous promettre qu'il tienne encore longtemps.",
     },
     {
       id: 7,
@@ -103,7 +103,8 @@ const database = {
       damage: 90,
       cost: 70,
       cooldown: 1,
-      description: "Je sais comment financer l'entierté de mon projet",
+      description:
+        "Je suis content d'apprendre que vous savez comment financer votre projet.",
     },
     {
       id: 8,
@@ -112,7 +113,8 @@ const database = {
       damage: 75,
       cost: 30,
       cooldown: 2,
-      description: "La composante possède les infrastructures nécessaires ",
+      description:
+        "La composante possède effectivement les infrastructures nécessaires mais il faudra réussir à les convaincre de vous les donner.",
     },
     {
       id: 9,
@@ -122,7 +124,7 @@ const database = {
       cost: 10,
       cooldown: 3,
       description:
-        "Des entreprises sont prêtes à nous aider car elles recherchent ce genre de profils",
+        "Des entreprises sont prêtes à vous aider car elles recherchent des employés qualifiés dans le domaine de votre nouvelle offre de formation, c'est un bon soutien en effet.",
     },
     {
       id: 10,
@@ -131,8 +133,7 @@ const database = {
       damage: 45,
       cost: 85,
       cooldown: 4,
-      description:
-        "Je me suis renseigné pour obtenir les fonds nécessaires je sais maintenant où chercher",
+      description: "Le financement est une étape importante de votre projet.",
     },
     {
       id: 11,
@@ -142,7 +143,7 @@ const database = {
       cost: 25,
       cooldown: 4,
       description:
-        "Je ne sais pas où trouver les fonds nécessaire pour ouvrir une nouvelle formation",
+        "C'est une erreur totale, il vous faut absolument trouver un financement pour éviter tout problème à venir.",
     },
     {
       id: 12,
@@ -151,7 +152,8 @@ const database = {
       damage: 20,
       cost: 10,
       cooldown: 4,
-      description: "Il existe un débouché pour cette nouvelle formation",
+      description:
+        "si un débouché existe, vous marquerez des points. Cependant, il faut quand même s'assurer qu'il y aura suffisamment de futurs emplois.",
     },
     {
       id: 13,
@@ -160,7 +162,7 @@ const database = {
       damage: 20,
       cost: 5,
       cooldown: 3,
-      description: "L'Université est prêtes à me financer",
+      description: "L'Université est prêtes à vous financer",
     },
     {
       id: 14,
@@ -170,7 +172,7 @@ const database = {
       cost: 50,
       cooldown: 5,
       description:
-        "L'Université se situe dans une zone géographique avantageuse car dans à proximité de nombreuses entreprises",
+        "L'Université se situe dans une zone géographique avantageuse car à proximité de nombreuses entreprises ",
     },
     {
       id: 15,
@@ -390,25 +392,26 @@ const database = {
       description:
         "J'ai grillé toutes les étapes et du coup j'ai perdu beaucoup de temps avant de venir vous voir, est-ce que vous pouvez faire les choses rapidement ?",
     },
+    // END
     {
       id: 37,
-      name: "Soutien de mes enseignants",
+      name: "Soutien de mes collègues",
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 5,
       cost: 10,
       cooldown: 1,
       description:
-        "mes professeurs m'ont indique leurs soutiens dans mon projets",
+        "Certains de mes collègues m'ont indiqué leur soutien dans mon projet",
     },
     {
       id: 38,
-      name: "Equipements présents",
+      name: "Des entreprises qui recrutent",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 25,
       cooldown: 1,
       description:
-        "Il existe d'hors et déjà les équipements nécessaire à la formation que je souhaite créer",
+        "J'ai entendu dire qu'il y a des entreprises qui seraient intéressées par ma nouvelle offre de formation",
     },
     {
       id: 39,
@@ -418,44 +421,44 @@ const database = {
       cost: 95,
       cooldown: 1,
       description:
-        "Après sondage auprès des étudiants il s'avère que plus de la moitié sont prêt à suivre ces études si elle venait à exister",
+        "J'ai réalisé un sondage auprès de mes étudiants et il s'avère qu'ils sont prêts à suivre des cours dans ce domaine.",
     },
     {
       id: 40,
-      name: "2 ou 3 élèves",
+      name: "Forums étudiants",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 500,
       cost: 100,
       cooldown: 9,
       description:
-        "Quand j'étais au lycée il y a des élévès qui voulaient faire ça alors je vous le propose",
+        "Il y a sur internet des forums étudiants qui parlent du même domaine que mon projet.",
     },
     {
       id: 41,
-      name: "1 professeur",
+      name: "2 ou 3 élèves",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 5,
       cost: 10,
       cooldown: 1,
       description:
-        "J'ai entendu dire que Monsieur X voulait faire des cours de ce domaine",
+        "Quand je suis allé au lycée pour présenter mon métier, il y avait des élèves qui étaient intéressés par la nouvelle offre de formation que je souhaite créer.",
     },
     {
       id: 42,
-      name: "Le même bâtiment",
+      name: "Entreprises sur le campus",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 250,
       cost: 50,
       cooldown: 5,
       description:
-        "Le bâtiment peut encore accueillir des étudiants, il tombe pas en ruine",
+        "Les entreprises déjà présentes sur le campus pourraient recruter dans le même domaine que la formation que j'ai envie de proposer.",
     },
     {
       id: 43,
       name: "Méthodes de financement",
       type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 99,
-      cost: 94,
+      damage: 25,
+      cost: 20,
       cooldown: 3,
       description: "Je sais comment financer l'entierté de mon projet",
     },
@@ -466,17 +469,18 @@ const database = {
       damage: 45,
       cost: 45,
       cooldown: 3,
-      description: "La composante possède les infrastructures nécessaires ",
+      description:
+        "La composante possède actuellement les infrastructures nécessaires.",
     },
     {
       id: 45,
-      name: "Aides des entreprises",
+      name: "Financement par des entreprises partenaires",
       type: "money", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 25,
-      cost: 20,
+      damage: 99,
+      cost: 94,
       cooldown: 3,
       description:
-        "Des entreprises sont prêtes à nous aider car elles recherchent ce genre de profils",
+        "Je suis allé voir les entreprises à côté du campus et elles sont prêtes à financer mon projet.",
     },
     {
       id: 46,
@@ -486,17 +490,17 @@ const database = {
       cost: 99,
       cooldown: 6,
       description:
-        "Je me suis renseigné pour obtenir les fonds nécessaires je sais maintenant où chercher",
+        "Je me suis renseigné pour obtenir les fonds nécessaires je sais maintenant où chercher.",
     },
     {
       id: 47,
-      name: "Manque de fonds",
+      name: "Matériels disponibles",
       type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 50,
       cost: 10,
       cooldown: 6,
       description:
-        "Je ne sais pas où trouver les fonds nécessaire pour ouvrir une nouvelle formation",
+        "Je me suis renseigné et apparemment l'établissement détient le matériel qu'il faudrait.",
     },
     {
       id: 48,
@@ -505,7 +509,8 @@ const database = {
       damage: 250,
       cost: 25,
       cooldown: 6,
-      description: "Il existe un débouché pour cette nouvelle formation",
+      description:
+        "Il existerait visiblement un petit débouché pour cette nouvelle formation.",
     },
     {
       id: 49,
@@ -514,7 +519,7 @@ const database = {
       damage: 1,
       cost: -1,
       cooldown: 1,
-      description: "L'Université est prêtes à me financer",
+      description: "L'Université est prêtes à me financer.",
     },
     {
       id: 50,
@@ -524,7 +529,7 @@ const database = {
       cost: -10,
       cooldown: 7,
       description:
-        "L'Université se situe dans une zone géographique avantageuse car dans à proximité de nombreuses entreprises",
+        "L'Université se situe dans une zone géographique avantageuse car à proximité de nombreuses entreprises.",
     },
     {
       id: 51,
@@ -534,17 +539,17 @@ const database = {
       cost: -5,
       cooldown: 5,
       description:
-        "La réputation de l'Université est importante et les entreprises sont intéressés pour recruter des étudiants venant d'ici",
+        "Les installations de l'Université sont réputées pour être les meilleures du secteur. Elles permettront une bonne base à la nouvelle offre de formation.",
     },
     {
       id: 52,
-      name: "Proximité des entreprises",
+      name: "Proximité des entreprises.",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 100,
       cost: 9,
       cooldown: 6,
       description:
-        "Le secteur est rempli d'entreprise qui recrutent dans ce domaine",
+        "Le secteur est rempli d'entreprises qui recrutent dans ce domaine, même au-delà du campus.",
     },
     {
       id: 53,
@@ -554,7 +559,7 @@ const database = {
       cost: 100,
       cooldown: 6,
       description:
-        "Le sondage révèle qu'un grand nombre d'étudiant est prêt à suivre cette nouvelle offre de formation",
+        "Je suis allé faire une présentation de mon projet en amphi et il s'avère que les étudiants sont enthousiastes.",
     },
     {
       id: 54,
@@ -564,17 +569,17 @@ const database = {
       cost: 50,
       cooldown: 4,
       description:
-        "Les professeurs sont intéressés pour enseigner suivant cette nouvelle offre de formation",
+        "Les professeurs d'autres universités sont d'accord pour enseigner le domaine de la nouvelle offre de formation que je souhaite créer.",
     },
     {
       id: 55,
-      name: "L'argent coule à flot",
+      name: "Nombreuses offres d'emplois",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 25,
       cost: 1,
       cooldown: 3,
       description:
-        "Vous avez réussi à convaincre les institutions que vous saurez où trouver les financements nécessaires",
+        "Les entreprises françaises sont en plein recrutement dans le domaine attaché à mon projet.",
     },
     {
       id: 56,
@@ -584,7 +589,7 @@ const database = {
       cost: 5,
       cooldown: 2,
       description:
-        "Vous gagnez en popularité auprès des enseignants et cela vous redonne de la motivation",
+        "Vous gagnez en popularité auprès des enseignants et cela vous redonne de la motivation.",
     },
     {
       id: 57,
@@ -594,7 +599,7 @@ const database = {
       cost: 10,
       cooldown: 3,
       description:
-        "Vous parlez avec les étudiants et cela vous redonne de la motivation",
+        "Vous parlez avec les étudiants et cela vous redonne de la motivation.",
     },
     {
       id: 58,
@@ -604,27 +609,27 @@ const database = {
       cost: 1,
       cooldown: 1,
       description:
-        "Cette nouvelle offre de formation vise à donner aux nouveaux étudiants un cadre de travail plus pertinenent et mieux adapté aux réalités du monde du travail",
+        "La nouvelle offre de formation que je propose vise à donner aux nouveaux étudiants un cadre de travail plus pertinenent et mieux adapté aux réalités du monde du travail.",
     },
     {
       id: 59,
-      name: "Financement difficile",
+      name: "L'argent coule à flôt",
       type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 10,
       cost: 1,
       cooldown: 4,
       description:
-        "Le financement du projet est complexe et demande du temps mais j'arriverai à trouver grâce aux conseils de mes confrères",
+        "Un financement collaboratif m'a permis de réunir suffisamment d'argent.",
     },
     {
       id: 60,
-      name: "Offre d'emploi nombreuses",
+      name: "Financement d'entreprises",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 1,
       cost: 2,
       cooldown: 0,
       description:
-        "Aujourd'hui les étudiants cherchent avant tout à se nourir il est donc important de leurs offrir une formation en lien avec les offres d'emploi des entreprises afin de permettre des débouchés rapides ",
+        "Différentes entreprises sont prêtes à financer mon projet afin de pouvoir recruter des étudiants ayant le diplôme de ma nouvelle offre de formation.",
     },
     {
       id: 61,
@@ -634,17 +639,17 @@ const database = {
       cost: 25,
       cooldown: 15,
       description:
-        "Les bâtiments seront renovés dans les plus brefs délais d'après les hautes institutions",
+        "Je vous assure que les bâtiments seront rénovés dans les plus brefs délais sans surcoût.",
     },
     {
       id: 62,
-      name: "Feu vert",
+      name: "Aide publique",
       type: "money", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 650,
       cost: 15,
       cooldown: 10,
       description:
-        "J'ai reçu la validation de l'HCERES pour créer ma nouvelle offre de formation",
+        "Ma nouvelle offre de formation sera financée par une aide de l'État.",
     },
     {
       id: 63,
@@ -654,7 +659,7 @@ const database = {
       cost: 5,
       cooldown: 1,
       description:
-        "Des nouvelles entreprises sont entrain de se créer dans ce domaine",
+        "Des nouvelles entreprises sont en train de se créer et elles se spécialisent dans le même domaine que celui de mon projet.",
     },
     {
       id: 64,
@@ -664,7 +669,7 @@ const database = {
       cost: 0,
       cooldown: 0,
       description:
-        "Il faut créer une nouvelle offre de formation adapté au marché économique",
+        "Il faut créer une nouvelle offre de formation adaptée à l'évolution du marché économique.",
     },
     {
       id: 65,
@@ -674,7 +679,7 @@ const database = {
       cost: 3,
       cooldown: 2,
       description:
-        "Ma nouvelle offre de formation permettrait aux chercheurs d'enseigner une discipline méconnue mais qui pourrait s'avérer particulièrement intéressante",
+        "Ma nouvelle offre de formation permettrait d'enseigner une discipline méconnue mais particulièrement utile pour la recherche.",
     },
     {
       id: 66,
@@ -684,7 +689,7 @@ const database = {
       cost: 1,
       cooldown: 2,
       description:
-        "Il faut offrir de la diversité, un choix plus large aux étudiants qui ne savent pas encore quoi faire de leur vie",
+        "Il faut pouvoir offrir un choix de formations plus large aux étudiants qui ne savent pas encore quoi faire de leur vie.",
     },
     {
       id: 67,
@@ -694,7 +699,7 @@ const database = {
       cost: 666,
       cooldown: 666,
       description:
-        "Ne vous inquitétez pas le budget de l'Etat français se porte à merveille et nous permet de construire les infrastructures qu'il faut",
+        "Ne vous inquiétez pas, le budget de l'État français se porte à merveille et nous permet de construire les infrastructures qu'il faut.",
     },
     {
       id: 68,
@@ -704,7 +709,7 @@ const database = {
       cost: 999,
       cooldown: 999,
       description:
-        "Le métier de professeur est le plus beau du monde il faut le dire et de cette manière nous aurons les professeurs les mieux spécialisés",
+        "Le métier de professeur est le plus beau du monde surtout dans le domaine de ma nouvelle offre de formation.",
     },
     {
       id: 69,
@@ -713,7 +718,7 @@ const database = {
       damage: 69,
       cost: 96,
       cooldown: 6996,
-      description: "La plus haute institution est d'accord avec mon projet",
+      description: "La plus haute institution est d'accord avec mon projet.",
     },
     {
       id: 70,
@@ -723,7 +728,7 @@ const database = {
       cost: 0,
       cooldown: 0,
       description:
-        "Vous avez dit une connerie cela vous coûte tout le temps que vous avez déjà investit",
+        "Vous avez dit une connerie cela vous coûte tout le temps que vous avez déjà investi.",
     },
     {
       id: 71,
@@ -733,7 +738,7 @@ const database = {
       cost: 1,
       cooldown: 1,
       description:
-        "J'ai dépensé toute ma thune pour direct aller voir la plus haute institution",
+        "Vous n'avez plus d'argent car vous avez dépensé toute votre thune pour aller directement voir la plus haute institution.",
     },
     {
       id: 72,
@@ -743,7 +748,7 @@ const database = {
       cost: 10,
       cooldown: 0,
       description:
-        "J'ai grillé toutes les étapes et du coup j'ai perdu beaucoup de temps avant de venir vous voir, est-ce que vous pouvez faire les choses rapidement ?",
+        "Vous avez voulu aller trop vite et vous avez perdu beaucoup de temps, les délais sont trop courts pour vous.",
     },
   ],
   university_authorities: [
@@ -836,8 +841,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -853,8 +858,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -871,8 +876,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -888,8 +893,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -906,8 +911,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -924,8 +929,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -942,8 +947,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -959,8 +964,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -976,8 +981,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -994,8 +999,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1012,8 +1017,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1030,8 +1035,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1048,8 +1053,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1066,8 +1071,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1083,8 +1088,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1101,8 +1106,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1118,8 +1123,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1136,8 +1141,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1154,8 +1159,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
     {
       id: crypto.randomUUID(),
@@ -1172,8 +1177,8 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [1, 2, 3],
-      cardsToGiveDefeat: [4, 5, 6],
+      cardsToGiveVictory: [37, 38, 39],
+      cardsToGiveDefeat: [40, 41, 42],
     },
 
     // Establishment authorities
@@ -1192,8 +1197,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [44, 45, 46],
-      cardsToGiveDefeat: [47, 48, 49],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1210,8 +1215,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [44, 45, 46],
-      cardsToGiveDefeat: [47, 48, 49],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1228,8 +1233,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [44, 45, 46],
-      cardsToGiveDefeat: [47, 48, 49],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1246,8 +1251,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1264,8 +1269,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1282,8 +1287,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1300,8 +1305,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1318,8 +1323,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1336,8 +1341,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1354,8 +1359,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1372,8 +1377,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1390,8 +1395,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1407,8 +1412,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1425,14 +1430,15 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
       name: "UFR de Philosophie",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
-      description: "...",
+      description:
+        "Une formation philosophique d'excellence, de la licence au doctorat, dans un environnement très favorable.  En Licence, une ouverture sur d’autres disciplines est assurée dans le cadre des UE dites de « découverte », enseignées essentiellement à l'Université de Rennes 2, puis dans celui des UE de « professionnalisation », avec une offre en droit et science politique.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1442,8 +1448,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1460,8 +1466,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1478,8 +1484,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1496,8 +1502,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1514,8 +1520,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
     {
       id: crypto.randomUUID(),
@@ -1532,8 +1538,8 @@ const database = {
         structure: 1,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [7, 8, 9],
-      cardsToGiveDefeat: [10, 11, 12],
+      cardsToGiveVictory: [43, 44, 45],
+      cardsToGiveDefeat: [46, 47, 48],
     },
 
     // University authorities
@@ -1552,8 +1558,8 @@ const database = {
         structure: 2,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [13, 14, 15],
-      cardsToGiveDefeat: [16, 17, 18],
+      cardsToGiveVictory: [49, 50, 51],
+      cardsToGiveDefeat: [52, 53, 54],
     },
     {
       id: crypto.randomUUID(),
@@ -1570,8 +1576,8 @@ const database = {
         structure: 2,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [13, 14, 15],
-      cardsToGiveDefeat: [16, 17, 18],
+      cardsToGiveVictory: [49, 50, 51],
+      cardsToGiveDefeat: [52, 53, 54],
     },
     {
       id: crypto.randomUUID(),
@@ -1606,8 +1612,8 @@ const database = {
         structure: 2,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [13, 14, 15],
-      cardsToGiveDefeat: [16, 17, 18],
+      cardsToGiveVictory: [49, 50, 51],
+      cardsToGiveDefeat: [52, 53, 54],
     },
     {
       id: crypto.randomUUID(),
@@ -1624,8 +1630,8 @@ const database = {
         structure: 2,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [13, 14, 15],
-      cardsToGiveDefeat: [16, 17, 18],
+      cardsToGiveVictory: [49, 50, 51],
+      cardsToGiveDefeat: [52, 53, 54],
     },
     {
       id: crypto.randomUUID(),
@@ -1642,8 +1648,8 @@ const database = {
         structure: 2,
         employment_pool: 0.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [13, 14, 15],
-      cardsToGiveDefeat: [16, 17, 18],
+      cardsToGiveVictory: [49, 50, 51],
+      cardsToGiveDefeat: [52, 53, 54],
     },
 
     // Rectorate authorities
@@ -1680,8 +1686,8 @@ const database = {
         structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [19, 20, 21],
-      cardsToGiveDefeat: [22, 23, 24],
+      cardsToGiveVictory: [55, 56, 57],
+      cardsToGiveDefeat: [58, 59, 60],
     },
     {
       id: crypto.randomUUID(),
@@ -1698,8 +1704,8 @@ const database = {
         structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [19, 20, 21],
-      cardsToGiveDefeat: [22, 23, 24],
+      cardsToGiveVictory: [55, 56, 57],
+      cardsToGiveDefeat: [58, 59, 60],
     },
     {
       id: crypto.randomUUID(),
@@ -1716,8 +1722,8 @@ const database = {
         structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [19, 20, 21],
-      cardsToGiveDefeat: [22, 23, 24],
+      cardsToGiveVictory: [55, 56, 57],
+      cardsToGiveDefeat: [58, 59, 60],
     },
     {
       id: crypto.randomUUID(),
@@ -1734,8 +1740,8 @@ const database = {
         structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [19, 20, 21],
-      cardsToGiveDefeat: [22, 23, 24],
+      cardsToGiveVictory: [55, 56, 57],
+      cardsToGiveDefeat: [58, 59, 60],
     },
     {
       id: crypto.randomUUID(),
@@ -1752,8 +1758,8 @@ const database = {
         structure: 0.5,
         employment_pool: 1.5,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [19, 20, 21],
-      cardsToGiveDefeat: [22, 23, 24],
+      cardsToGiveVictory: [55, 56, 57],
+      cardsToGiveDefeat: [58, 59, 60],
     },
 
     // HCERES authority | Only one because its a national entity
@@ -1772,15 +1778,15 @@ const database = {
         structure: 0.5,
         employment_pool: 2,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [25, 26, 27],
-      cardsToGiveDefeat: [28, 29, 30],
+      cardsToGiveVictory: [61, 62, 63],
+      cardsToGiveDefeat: [64, 65, 66],
     },
     {
       id: crypto.randomUUID(),
-      name: "NOM",
+      name: "Ender Dragon",
       type: "HCERES", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
-        "Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur. C’est l'autorité publique indépendante (créée en 2013) chargée d’évaluer l’ensemble des structures de l’enseignement supérieur et de la recherche, ou de valider les procédures d’évaluations conduites par d’autres instances. Par ses analyses, ses évaluations, et ses recommandations, il accompagne, conseille et soutient la démarche d’amélioration de la qualité de l’enseignement supérieur et de la recherche en France.",
+        "Cet être mystique dirige le monde magique depuis son antre situé dans une autre dimension.",
       persuasionNeeded: 1000,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -1809,15 +1815,15 @@ const database = {
         structure: 1,
         employment_pool: 1,
       }, // damage coefficient for each type of argument (money, student, teacher, structure, employment_pool)
-      cardsToGiveVictory: [31, 32, 33],
-      cardsToGiveDefeat: [34, 35, 36],
+      cardsToGiveVictory: [67, 68, 69],
+      cardsToGiveDefeat: [70, 71, 72],
     },
     {
       id: crypto.randomUUID(),
-      name: "NOM2",
+      name: "AVENGERS",
       type: "DGESIP", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
-        "Direction générale de l'enseignement supérieur et de l'insertion professionnelle. C’est une direction du Ministère de l'Enseignement supérieur, de la Recherche et de l'Innovation en France. Elle est chargée de définir, coordonner et mettre en œuvre la politique nationale en matière d’enseignement supérieur et d’insertion professionnelle des étudiants. Ses actions visent à garantir la qualité et l’adéquation de l'offre de formation universitaire avec les besoins de la société et de l'économie.",
+        "Association pour la Valorisation de l'Enseignement National et la Gestion des Études et des Ressources Scolaires. Cette association a pour but de former au mieux les différentes personnes qui seront amenées à côtoyer le monde magique",
       persuasionNeeded: 2000,
       damage_coefficient_table: {
         money: 1,
@@ -1837,7 +1843,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "BUT pour devenir Aurore",
       description:
-        "TUTO : Si vous voulez devenir chasseur de mages noirs il vous faut au préalable être en possession de la mention excellente à l'ASPIC et posséder un casier judiciaire vierge.",
+        "Facile : Si vous voulez devenir chasseur de mages noirs il vous faut au préalable être en possession de la mention excellente à l'ASPIC et posséder un casier judiciaire vierge.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faWandSparkles,
@@ -1846,7 +1852,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Master d'astrologie",
       description:
-        "TUTO : Vous avez une licence en divination et vous voulez approfondir vos connaissances ? alors, venez rejoindre le Master d'Astrologie et apprenez comment prévoir l'avenir grâce aux astres.",
+        "Facile : Vous avez une licence en divination et vous voulez approfondir vos connaissances ? alors, venez rejoindre le Master d'Astrologie et apprenez comment prévoir l'avenir grâce aux astres.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faHatWizard,
@@ -1855,16 +1861,16 @@ const database = {
       id: crypto.randomUUID(),
       name: "BTS Dresseur Pokemon",
       description:
-        "TUTO : Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon.",
+        "Facile : Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faMobile,
     },
     {
       id: crypto.randomUUID(),
-      name: "DEUST maîtrise du Thu'um",
+      name: "DEUST Maîtrise du Thu'um",
       description:
-        "TUTO : vous pensez avoir une belle voix mais vous n'avez jamais eu l'occasion de le prouver ? Cette formation vous permettra de la développer et de peut-être devenir vous aussi combattre des dragons.",
+        "Facile : vous pensez avoir une belle voix mais vous n'avez jamais eu l'occasion de le prouver ? Cette formation vous permettra de la développer et de peut-être devenir vous aussi combattre des dragons.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faMapLocationDot,
@@ -2065,7 +2071,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Manifestation étudiante",
       description:
-        "Les étudiants se mobilisent contre votre projet. La capacité à persuader en faveur de votre projet diminue.",
+        "Les étudiants se mobilisent contre votre projet. La persuasion de l'institution diminue !",
       effect: "student_protest",
     },
 
@@ -2074,7 +2080,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Encouragement de vos collègues",
       description:
-        "Vos collègues vous encouragent dans votre projet. La motivation augmente.",
+        "Vos collègues vous encouragent dans votre projet. La persuasion de l'institution motivation.",
       effect: "colleagues_encouragement",
     },
     {
@@ -2097,7 +2103,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Hausse des subventions de l'Etat",
       description:
-        "L'Etat a augmenté les subventions accordées à l'établissement. Les arguments portant sur l'argent sont moins efficaces.",
+        "L'État a augmenté les subventions accordées à l'établissement. Les arguments portant sur l'argent sont moins efficaces.",
       effect: "increase_state_grants",
     },
 
@@ -2106,14 +2112,14 @@ const database = {
       id: crypto.randomUUID(),
       name: "Formation intensive des enseignants",
       description:
-        "Les enseignants ont suivi une formation intensive, leurs cours sont maintenant de meilleure qualité. Les arguments portant sur les effectifs sont plus puissants.",
+        "Les enseignants ont suivi une formation intensive, leurs cours sont maintenant de meilleure qualité. Les arguments portant sur les effectifs sont plus efficaces.",
       effect: "intensive_training",
     },
     {
       id: crypto.randomUUID(),
       name: "Grève des équipes pédagogique",
       description:
-        "Le personnel pédagogique est en grève pour des revendications salariales. Vous ne pouvez plus utiliser les arguements portant sur les effectifs.",
+        "Le personnel pédagogique est en grève pour des revendications salariales. Les arguments portant sur les effectifs sont moins efficaces.",
       effect: "teaching_staff_strike",
     },
 
@@ -2138,14 +2144,14 @@ const database = {
       id: crypto.randomUUID(),
       name: "Ouverture d'entreprises dans la région",
       description:
-        "De nouvelles entreprises se sont installées dans la région, créant de nouveaux emplois. Les arguments portant sur le bassin d'emploie sont moins efficaces.",
+        "De nouvelles entreprises se sont installées dans la région, créant de nouveaux emplois. Les arguments portant sur le bassin d'emploi sont plus efficaces.",
       effect: "opening_companies",
     },
     {
       id: crypto.randomUUID(),
       name: "Fermeture d'entreprises dans la région",
       description:
-        "De nombreuses entreprises ont fermé, causant une augmentation du chômage. Les arguments portant sur le bassin d'emploie sont plus efficaces.",
+        "De nombreuses entreprises ont fermé, causant une augmentation du chômage. Les arguments portant sur le bassin d'emploi sont moins efficaces.",
       effect: "closing_companies",
     },
   ],
@@ -2161,7 +2167,7 @@ const higherAuthorities = {
   Poudlard: "Université du Listenbourg",
   Céladopole: "Université du Listenbourg",
   "Université du Listenbourg": "Académie du monde magique",
-  "Académie du monde magique": "NOM",
+  "Académie du monde magique": "Ender Dragon",
   // Strasbourg
   "Frederic Trautmann": "Faculté de théologie catholique",
   "Carlo Gasbarri": "UFR de mathématique et d'informatique",
@@ -2219,14 +2225,14 @@ const higherAuthorities = {
   "Région académique Nouvelle-Aquitaine": "HCERES",
   // Nationnal
   HCERES: "DGESIP",
-  NOM: "NOM2",
+  "Ender Dragon": "AVENGERS",
 };
 
 const responsibleAuthorities = {
   "BUT pour devenir Aurore": "Alastor Maugrey",
   "Master d'astrologie": "Sibylle Trelawney",
   "BTS Dresseur Pokemon": "Samuel Chen",
-  "DEUST maîtrise du Thu'um": "Bob Lenon",
+  "DEUST Maîtrise du Thu'um": "Bob Lenon",
   "BUT informatique": "Z",
 
   "Licence Mathématiques": "Carlo Gasbarri",
