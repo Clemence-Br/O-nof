@@ -275,7 +275,7 @@ export default function GameLoop() {
 
       // Set the event as already happened
       setAlreadyEvent(true);
-    }
+    } else setActionText(card.description);
   };
 
   return (
@@ -311,11 +311,7 @@ export default function GameLoop() {
           {actionText}
         </ActionConsole>
       </div>
-      <CardPanel
-        cards={cards}
-        onCardClick={handleCardClick}
-        onActionTextChange={currentEvent ? setActionText : null}
-      />
+      <CardPanel cards={cards} onCardClick={handleCardClick} />
       <ProgressBar progress={motivation} color="bg-amber-500" />
       <h2 className="text-white font-semibold">Votre motivation</h2>
       <button
