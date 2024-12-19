@@ -228,6 +228,8 @@ export const getCardType = (type) => {
       return "Infrastructure";
     case "employment_pool":
       return "Bassin d'emploi";
+    case "talk":
+      return "Discussion";
     default:
       return "Type inconnu";
   }
@@ -275,7 +277,7 @@ export const getTextColorType = (type) => {
     case "employment_pool":
       return "text-green-500";
     default:
-      return "text-grey-500";
+      return "text-gray-900";
   }
 };
 
