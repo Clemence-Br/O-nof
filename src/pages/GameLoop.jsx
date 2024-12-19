@@ -26,7 +26,9 @@ export default function GameLoop() {
   const { fightId } = useParams();
 
   // The action text displayed in the action console
-  const [actionText, setActionText] = useState("");
+  const [actionText, setActionText] = useState(
+    "Bonjour Monsieur le professeur, que puis-je faire pour vous ?"
+  );
 
   // Modal states
   const [modalExitOpen, setModalExitOpen] = useState(false);
@@ -261,8 +263,7 @@ export default function GameLoop() {
         .map((event) => event.id);
 
       // Get a random event id
-      // const randomEventId = idList[Math.floor(Math.random() * idList.length)];
-      const randomEventId = idList[0];
+      const randomEventId = idList[Math.floor(Math.random() * idList.length)];
 
       //Get the event
       const randomEvent = window.api.selectFromDatabase({
