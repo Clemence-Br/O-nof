@@ -9,6 +9,9 @@ if (require("electron-squirrel-startup")) {
   app.quit();
 }
 
+app.commandLine.appendSwitch("high-dpi-support", 1);
+app.commandLine.appendSwitch("force-device-scale-factor", 1);
+
 /**
  * Creates the main application window, sets up IPC event listeners, and loads the initial HTML file.
  *

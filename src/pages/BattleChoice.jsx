@@ -63,7 +63,7 @@ export default function BattleChoice() {
   const defeaded = authorities.map((authority) => authority.defeat);
   console.log(defeaded);
 
-  const firstDefeated = defeaded.indexOf("defeaded");
+  const firstDefeated = defeaded.lastIndexOf("defeaded");
   console.log(firstDefeated);
 
   return (
