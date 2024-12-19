@@ -662,7 +662,7 @@ const database = {
         "Des nouvelles entreprises sont en train de se créer et elles se spécialisent dans le même domaine que celui de mon projet.",
     },
     {
-      id: 64,
+      id: 100,
       name: "Intérêt économique",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 0,
@@ -672,11 +672,21 @@ const database = {
         "Il faut créer une nouvelle offre de formation adaptée à l'évolution du marché économique.",
     },
     {
+      id: 64,
+      name: "Gagner du temps",
+      type: "talk", // type of argument (money, student, teacher, structure, employment_pool)
+      damage: 0,
+      cost: 0,
+      cooldown: 0,
+      description:
+        "La création de nouvelle offre de formation permet à la vie universitaire d'être plus dynamique.",
+    },
+    {
       id: 65,
       name: "Intérêt pour la recherche",
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 30,
-      cost: 3,
+      cost: 2,
       cooldown: 2,
       description:
         "Ma nouvelle offre de formation permettrait d'enseigner une discipline méconnue mais particulièrement utile pour la recherche.",
@@ -687,7 +697,7 @@ const database = {
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 21,
       cost: 1,
-      cooldown: 2,
+      cooldown: 3,
       description:
         "Il faut pouvoir offrir un choix de formations plus large aux étudiants qui ne savent pas encore quoi faire de leur vie.",
     },
@@ -1843,7 +1853,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "BUT pour devenir Aurore",
       description:
-        "Facile : Si vous voulez devenir chasseur de mages noirs il vous faut au préalable être en possession de la mention excellente à l'ASPIC et posséder un casier judiciaire vierge.",
+        "Si vous voulez devenir chasseur de mages noirs il vous faut au préalable être en possession de la mention excellente à l'ASPIC et posséder un casier judiciaire vierge.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faWandSparkles,
@@ -1852,7 +1862,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Master d'astrologie",
       description:
-        "Facile : Vous avez une licence en divination et vous voulez approfondir vos connaissances ? alors, venez rejoindre le Master d'Astrologie et apprenez comment prévoir l'avenir grâce aux astres.",
+        "Vous avez une licence en divination et vous voulez approfondir vos connaissances ? alors, venez rejoindre le Master d'Astrologie et apprenez comment prévoir l'avenir grâce aux astres.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faHatWizard,
@@ -1861,7 +1871,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "BTS Dresseur Pokemon",
       description:
-        "Facile : Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon.",
+        "Vous rêvez d'aventure et d'exploration ? Le BTS Dresseur Pokemon est fait pour vous. Venez aider la communauté scientifique à ramasser des données sur les Pokémon.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faMobile,
@@ -1870,7 +1880,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "DEUST Maîtrise du Thu'um",
       description:
-        "Facile : vous pensez avoir une belle voix mais vous n'avez jamais eu l'occasion de le prouver ? Cette formation vous permettra de la développer et de peut-être devenir vous aussi combattre des dragons.",
+        "Vous pensez avoir une belle voix mais vous n'avez jamais eu l'occasion de le prouver ? Cette formation vous permettra de la développer et de peut-être devenir vous aussi combattre des dragons.",
       color: "bg-amber-500",
       responsible_authority: null,
       logo: faMapLocationDot,

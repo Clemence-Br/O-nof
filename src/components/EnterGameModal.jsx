@@ -20,8 +20,7 @@ export default function EnterGameModal({ setModalEnterGame }) {
           créer une nouvelle offre de formation pour vos étudiants. Je serai là
           pour vous guider tout au long de votre parcours. Cependant, j'ai
           oublié de quelle spécialité vous venez. Pouvez-vous me la rappeler,
-          s'il vous plaît ? Pour vous exercer, vous pouvez créer une formation
-          imaginaire.
+          s'il vous plaît ?
         </ActionConsole>
       </div>
 

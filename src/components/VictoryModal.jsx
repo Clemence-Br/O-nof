@@ -30,9 +30,9 @@ export default function VictoryModal({ cardGivenId, fightId }) {
       <h1 className="text-white text-center font-bold text-4xl">
         {defeaded === "defeaded"
           ? lastFight
-            ? "Félicitation, vous avez réussi à créer votre formation"
+            ? "Félicitation, vous avez réussi à créer votre nouvelle offre de formation"
             : "Bravo, vous avez convaincu cette autorité"
-          : "Bravo, vous avez convaincu cette autorité mais l'instance précedente n'a pas été convaincue"}
+          : "Bravo, vous avez convaincu cette autorité mais l'instance précedente n'a pas encore été convaincue"}
       </h1>
       {!(lastFight && defeaded === "defeaded") && (
         <div className="flex justify-center items-center mt-16">
