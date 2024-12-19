@@ -2071,7 +2071,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Manifestation étudiante",
       description:
-        "Les étudiants se mobilisent contre votre projet. La capacité à persuader en faveur de votre projet diminue.",
+        "Les étudiants se mobilisent contre votre projet. La persuasion de l'institution diminue !",
       effect: "student_protest",
     },
 
@@ -2080,7 +2080,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Encouragement de vos collègues",
       description:
-        "Vos collègues vous encouragent dans votre projet. La motivation augmente.",
+        "Vos collègues vous encouragent dans votre projet. La persuasion de l'institution motivation.",
       effect: "colleagues_encouragement",
     },
     {
@@ -2103,7 +2103,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Hausse des subventions de l'Etat",
       description:
-        "L'Etat a augmenté les subventions accordées à l'établissement. Les arguments portant sur l'argent sont moins efficaces.",
+        "L'État a augmenté les subventions accordées à l'établissement. Les arguments portant sur l'argent sont moins efficaces.",
       effect: "increase_state_grants",
     },
 
@@ -2112,14 +2112,14 @@ const database = {
       id: crypto.randomUUID(),
       name: "Formation intensive des enseignants",
       description:
-        "Les enseignants ont suivi une formation intensive, leurs cours sont maintenant de meilleure qualité. Les arguments portant sur les effectifs sont plus puissants.",
+        "Les enseignants ont suivi une formation intensive, leurs cours sont maintenant de meilleure qualité. Les arguments portant sur les effectifs sont plus efficaces.",
       effect: "intensive_training",
     },
     {
       id: crypto.randomUUID(),
       name: "Grève des équipes pédagogique",
       description:
-        "Le personnel pédagogique est en grève pour des revendications salariales. Vous ne pouvez plus utiliser les arguements portant sur les effectifs.",
+        "Le personnel pédagogique est en grève pour des revendications salariales. Les arguments portant sur les effectifs sont moins efficaces.",
       effect: "teaching_staff_strike",
     },
 
@@ -2144,14 +2144,14 @@ const database = {
       id: crypto.randomUUID(),
       name: "Ouverture d'entreprises dans la région",
       description:
-        "De nouvelles entreprises se sont installées dans la région, créant de nouveaux emplois. Les arguments portant sur le bassin d'emploie sont moins efficaces.",
+        "De nouvelles entreprises se sont installées dans la région, créant de nouveaux emplois. Les arguments portant sur le bassin d'emploi sont plus efficaces.",
       effect: "opening_companies",
     },
     {
       id: crypto.randomUUID(),
       name: "Fermeture d'entreprises dans la région",
       description:
-        "De nombreuses entreprises ont fermé, causant une augmentation du chômage. Les arguments portant sur le bassin d'emploie sont plus efficaces.",
+        "De nombreuses entreprises ont fermé, causant une augmentation du chômage. Les arguments portant sur le bassin d'emploi sont moins efficaces.",
       effect: "closing_companies",
     },
   ],

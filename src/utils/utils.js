@@ -118,7 +118,7 @@ export const getEventFunction = (eventTitle) => {
           ...prevAuthority,
           damage_coefficient_table: {
             ...prevAuthority.damage_coefficient_table,
-            teacher: 0,
+            teacher: prevAuthority.damage_coefficient_table.teacher / 2,
           },
         }));
       };
@@ -161,7 +161,7 @@ export const getEventFunction = (eventTitle) => {
           damage_coefficient_table: {
             ...prevAuthority.damage_coefficient_table,
             employment_pool:
-              prevAuthority.damage_coefficient_table.employment_pool / 2,
+              prevAuthority.damage_coefficient_table.employment_pool * 2,
           },
         }));
       };
@@ -176,7 +176,7 @@ export const getEventFunction = (eventTitle) => {
           damage_coefficient_table: {
             ...prevAuthority.damage_coefficient_table,
             employment_pool:
-              prevAuthority.damage_coefficient_table.employment_pool * 2,
+              prevAuthority.damage_coefficient_table.employment_pool / 2,
           },
         }));
       };
