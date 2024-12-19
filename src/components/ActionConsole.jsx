@@ -10,7 +10,7 @@ import React from "react";
 export default function ActionConsole({ children, width, height, color }) {
   return (
     <div
-      className={`${width} ${height} h-28 m-4 flex flex-col items-center justify-center text-justify bg-gray-600 p-4 rounded border ${color}`}
+      className={`${width} ${height} m-4 flex flex-col items-center justify-center text-justify bg-gray-600 p-4 rounded border ${color}`}
     >
       <div className="text-white">{children}</div>
     </div>

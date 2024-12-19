@@ -26,11 +26,7 @@ export default function TypeTableAndButton({ damageCoefficientTable }) {
           questionMarkHovered ? "opacity-100 visible" : "opacity-0 invisible"
         }`}
       >
-        <ActionConsole
-          width={"w-46"}
-          height={"h-44"}
-          color={"border-purple-500"}
-        >
+        <ActionConsole width={""} height={""} color={"border-purple-500"}>
           <>
             <h3 className="font-semibold">Résistances :</h3>
             <ul className="ml-6 mb-4 italic">
