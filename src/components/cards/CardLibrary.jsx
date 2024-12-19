@@ -3,7 +3,7 @@ import {
   getBorderColorType,
   getTextColorType,
   getCardType,
-} from "../utils/utils.js";
+} from "../../utils/utils.js";
 
 /**
  * CardLibrary component renders a card with various properties and handles click events.

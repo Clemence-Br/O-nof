@@ -1,5 +1,5 @@
 import React from "react";
-import BackButton from "../components/BackButton.jsx";
+import BackButton from "../components/others/BackButton.jsx";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 
 /**

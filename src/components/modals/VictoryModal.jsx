@@ -1,6 +1,6 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import CardLibrary from "./CardLibrary.jsx";
+import CardLibrary from "../cards/CardLibrary.jsx";
 
 export default function VictoryModal({ cardGivenId, fightId }) {
   const navigate = useNavigate();

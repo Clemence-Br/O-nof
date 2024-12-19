@@ -1,11 +1,11 @@
 import React, { useState } from "react";
 import useDocumentTitle from "../hooks/useDocumentTitle";
-import AuthorityBattlePanel from "../components/AuthorityBattlePanel.jsx";
-import Modal from "../components/Modal.jsx";
-import ExitBattleChoiceModal from "../components/ExitBattleChoiceModal.jsx";
+import AuthorityBattlePanel from "../components/authorities/AuthorityBattlePanel.jsx";
+import Modal from "../components/modals/Modal.jsx";
+import ExitBattleChoiceModal from "../components/modals/ExitBattleChoiceModal.jsx";
 import { useNavigate } from "react-router-dom";
 import { getOrdinalText } from "../utils/utils";
-import CardLibrary from "../components/CardLibrary.jsx";
+import CardLibrary from "../components/cards/CardLibrary.jsx";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
 

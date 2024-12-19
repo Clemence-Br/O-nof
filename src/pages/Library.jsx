@@ -1,11 +1,10 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import useDocumentTitle from "../hooks/useDocumentTitle";
-import BackButton from "../components/BackButton.jsx";
-import CardLibraryPanel from "../components/CardLibraryPanel.jsx";
+import CardLibraryPanel from "../components/cards/CardLibraryPanel.jsx";
 import { useNavigate } from "react-router-dom";
 import { faArrowLeft } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import Modal from "../components/Modal.jsx";
+import Modal from "../components/modals/Modal.jsx";
 /**
  * Library component for managing and displaying the user's card deck and stock.
  *

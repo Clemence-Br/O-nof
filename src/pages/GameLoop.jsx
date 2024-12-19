@@ -1,17 +1,17 @@
 import React, { useState, useEffect } from "react";
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import { getAuthoritieLabel, getEventFunction } from "../utils/utils.js";
-import Modal from "../components/Modal.jsx";
-import ExitGameLoopModal from "../components/ExitGameLoopModal.jsx";
-import ProgressBar from "../components/ProgressBar.jsx";
-import CardPanel from "../components/CardPanel.jsx";
+import Modal from "../components/modals/Modal.jsx";
+import ExitGameLoopModal from "../components/modals/ExitGameLoopModal.jsx";
+import ProgressBar from "../components/others/ProgressBar.jsx";
+import CardPanel from "../components/cards/CardPanel.jsx";
 import { faUserTie } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import ActionConsole from "../components/ActionConsole.jsx";
-import VictoryModal from "../components/VictoryModal.jsx";
-import DefeatModal from "../components/DefeatModal.jsx";
-import TypeTableAndButton from "../components/TypeTableAndButton.jsx";
+import ActionConsole from "../components/others/ActionConsole.jsx";
+import VictoryModal from "../components/modals/VictoryModal.jsx";
+import DefeatModal from "../components/modals/DefeatModal.jsx";
+import TypeTableAndButton from "../components/others/TypeTableAndButton.jsx";
 
 /**
  * GameLoop component handles the main game logic and UI rendering.

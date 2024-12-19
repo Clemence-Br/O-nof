@@ -1,5 +1,5 @@
 import React from "react";
-import ActionConsole from "./ActionConsole.jsx";
+import ActionConsole from "../others/ActionConsole.jsx";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
 

@@ -1,6 +1,6 @@
 import React from "react";
 import useDocumentTitle from "../hooks/useDocumentTitle";
-import BackButton from "../components/BackButton.jsx";
+import BackButton from "../components/others/BackButton.jsx";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGhost } from "@fortawesome/free-solid-svg-icons";
 

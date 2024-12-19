@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import ActionConsole from "./ActionConsole.jsx";
-import { getCardType } from "../utils/utils.js";
+import { getCardType } from "../../utils/utils.js";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faQuestionCircle } from "@fortawesome/free-solid-svg-icons";
 
