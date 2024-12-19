@@ -1,5 +1,4 @@
 import React from "react";
-import { getAuthoritieLabel } from "../utils/utils.js";
 import AuthorityBattleItem from "./AuthorityBattleItem.jsx";
 
 /**

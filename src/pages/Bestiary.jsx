@@ -1,12 +1,12 @@
 import React, { useEffect, useState } from "react";
-import BackButton from "../components/BackButton.jsx";
-import SearchBar from "../components/SearchBar.jsx";
-import DropDownList from "../components/DropDownList.jsx";
-import AuthorityCategory from "../components/AuthorityCategory.jsx";
-import Modal from "../components/Modal.jsx";
+import BackButton from "../components/others/BackButton.jsx";
+import SearchBar from "../components/others/SearchBar.jsx";
+import DropDownList from "../components/others/DropDownList.jsx";
+import AuthorityCategory from "../components/authorities/AuthorityCategory.jsx";
+import Modal from "../components/modals/Modal.jsx";
 import { getAuthoritieLabel } from "../utils/utils.js";
 import useDocumentTitle from "../hooks/useDocumentTitle";
-import AuthorityDetailsModal from "../components/AuthorityDetailsModal.jsx";
+import AuthorityDetailsModal from "../components/modals/AuthorityDetailsModal.jsx";
 
 /**
  * Bestiary component that displays a list of university authorities with search and filter functionalities.

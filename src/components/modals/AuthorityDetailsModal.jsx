@@ -1,8 +1,8 @@
 import React from "react";
-import { getAuthoritieLabel } from "../utils/utils.js";
+import { getAuthoritieLabel } from "../../utils/utils.js";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faXmark } from "@fortawesome/free-solid-svg-icons";
-import TypeTableAndButton from "./TypeTableAndButton.jsx";
+import TypeTableAndButton from "../others/TypeTableAndButton.jsx";
 
 /**
  * AuthorityDetailsModal component displays detailed information about an authority.

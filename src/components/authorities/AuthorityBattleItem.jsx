@@ -1,5 +1,5 @@
 import React from "react";
-import { getAuthoritieLabel } from "../utils/utils.js";
+import { getAuthoritieLabel } from "../../utils/utils.js";
 import { useNavigate } from "react-router-dom";
 
 /**

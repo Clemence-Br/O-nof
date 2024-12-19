@@ -1,12 +1,12 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { getAuthorities } from "../utils/utils.js";
-import BackButton from "../components/BackButton.jsx";
-import DiplomasGrid from "../components/DiplomasGrid.jsx";
+import BackButton from "../components/others/BackButton.jsx";
+import DiplomasGrid from "../components/others/DiplomasGrid.jsx";
 import useDocumentTitle from "../hooks/useDocumentTitle";
-import ActionConsole from "../components/ActionConsole.jsx";
-import EnterGameModal from "../components/EnterGameModal.jsx";
-import Modal from "../components/Modal.jsx";
+import ActionConsole from "../components/others/ActionConsole.jsx";
+import EnterGameModal from "../components/modals/EnterGameModal.jsx";
+import Modal from "../components/modals/Modal.jsx";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
 

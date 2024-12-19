@@ -1,6 +1,6 @@
 import React from "react";
 import AuthorityItem from "./AuthorityItem.jsx";
-import { getAuthoritieLabel } from "../utils/utils.js";
+import { getAuthoritieLabel } from "../../utils/utils.js";
 
 /**
  * AuthorityCategory component renders a category of authorities with a title and a list of items.
