@@ -118,7 +118,7 @@ export const getEventFunction = (eventTitle) => {
           ...prevAuthority,
           damage_coefficient_table: {
             ...prevAuthority.damage_coefficient_table,
-            teacher: 0,
+            teacher: prevAuthority.damage_coefficient_table.teacher / 2,
           },
         }));
       };
@@ -161,7 +161,7 @@ export const getEventFunction = (eventTitle) => {
           damage_coefficient_table: {
             ...prevAuthority.damage_coefficient_table,
             employment_pool:
-              prevAuthority.damage_coefficient_table.employment_pool / 2,
+              prevAuthority.damage_coefficient_table.employment_pool * 2,
           },
         }));
       };
@@ -176,7 +176,7 @@ export const getEventFunction = (eventTitle) => {
           damage_coefficient_table: {
             ...prevAuthority.damage_coefficient_table,
             employment_pool:
-              prevAuthority.damage_coefficient_table.employment_pool * 2,
+              prevAuthority.damage_coefficient_table.employment_pool / 2,
           },
         }));
       };
@@ -228,6 +228,8 @@ export const getCardType = (type) => {
       return "Infrastructure";
     case "employment_pool":
       return "Bassin d'emploi";
+    case "talk":
+      return "Discussion";
     default:
       return "Type inconnu";
   }
@@ -275,7 +277,7 @@ export const getTextColorType = (type) => {
     case "employment_pool":
       return "text-green-500";
     default:
-      return "text-grey-500";
+      return "text-gray-900";
   }
 };
 
