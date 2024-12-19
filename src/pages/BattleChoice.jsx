@@ -75,7 +75,7 @@ export default function BattleChoice() {
         />
         {`${
           lastDefeated === 5
-            ? "Bravo, tu as gagné (à remplacer par autre chose)"
+            ? "Félicitations Monsieur le professeur !"
             : `A quelle institution voulez-vous présenter votre projet en ${getOrdinalText(
                 lastDefeated + 2
               )}`
