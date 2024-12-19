@@ -26,3 +26,8 @@
 .no-scroll {
   overflow: hidden;
 }
+
+/* Make text selection invisible */
+::selection {
+  background: transparent;
+}

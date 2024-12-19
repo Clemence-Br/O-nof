@@ -23,37 +23,48 @@ export const getAuthoritieLabel = (value) => {
   }
 };
 
+/**
+ * Returns a function that performs an action based on the given event title.
+ *
+ * @param {string} eventTitle - The title of the event.
+ * @returns {Function|null} A function that takes an object with parameters and performs an action, or null if the event title is not recognized.
+ *
+ */
 export const getEventFunction = (eventTitle) => {
   switch (eventTitle) {
     case "student_lobbying": // OK
       return (params) => {
         console.log("Lobbying étudiant (Augmente la persuasion)");
         const { authority, setPersuasion } = params;
-        setPersuasion(
-          (prevPersuasion) =>
-            prevPersuasion + Math.round((20 * 100) / authority.persuasionNeeded)
+        setPersuasion((prevPersuasion) =>
+          prevPersuasion + 20 > authority.persuasionNeeded
+            ? authority.persuasionNeeded
+            : prevPersuasion + 20
         );
       };
     case "student_protest": // OK
       return (params) => {
         console.log("Manifestation étudiante (Diminue la persuasion)");
-        const { authority, setPersuasion } = params;
-        setPersuasion(
-          (prevPersuasion) =>
-            prevPersuasion - Math.round((20 * 100) / authority.persuasionNeeded)
+        const { setPersuasion } = params;
+        setPersuasion((prevPersuasion) =>
+          prevPersuasion - 20 < 0 ? 0 : prevPersuasion - 20
         );
       };
     case "colleagues_encouragement": // OK
       return (params) => {
         console.log("Encouragement de vos collègues (Augmente la motivation)");
         const { setMotivation } = params;
-        setMotivation((prevMotivation) => prevMotivation + 20);
+        setMotivation((prevMotivation) =>
+          prevMotivation + 20 > 110 ? 110 : prevMotivation + 20
+        );
       };
     case "administrative_error": //OK
       return (params) => {
         console.log("Erreur administrative (Diminue la motivation)");
         const { setMotivation } = params;
-        setMotivation((prevMotivation) => prevMotivation - 20);
+        setMotivation((prevMotivation) =>
+          prevMotivation - 20 < 0 ? 0 : prevMotivation - 20
+        );
       };
     case "increase_operating_costs": // OK
       return (params) => {

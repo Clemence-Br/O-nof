@@ -130,7 +130,8 @@ export default function GameLoop() {
 
   // Check if the game is over (victory or defeat)
   useEffect(() => {
-    if (persuasion >= 100 && motivation > 0) {
+    console.log("PersuasionNeeded: ", authority.persuasionNeeded);
+    if (persuasion >= authority.persuasionNeeded && motivation > 0) {
       // Check if the previous fight was a defeat or not to determine the current fight status
       const previousDefeat =
         fightId > 0 ? gameModeData[fightId - 1].defeaded : "defeaded";
@@ -187,8 +188,8 @@ export default function GameLoop() {
    * @param {number} card.cost - The cost value of the card.
    */
   const handleCardClick = (card) => {
+    if (persuasion === authority.persuasionNeeded || motivation === 0) return;
     setCurrentEvent(false);
-
     // Update the cooldown table
     setCooldownTable((prevCooldownTable) =>
       Object.keys(prevCooldownTable).reduce((acc, key) => {
@@ -223,21 +224,35 @@ export default function GameLoop() {
     console.log(damage_coefficient);
 
     // Update the persuasion and motivation
-    const newPersuasion =
-      persuasion +
-      Math.round(
-        (card.damage * damage_coefficient * 100) / authority.persuasionNeeded
-      );
-    setPersuasion(newPersuasion > 100 ? 100 : newPersuasion);
+    // const newPersuasion =
+    //   persuasion +
+    //   Math.round(
+    //     (card.damage * damage_coefficient * 100) / authority.persuasionNeeded
+    //   );
+    // setPersuasion(
+    //   newPersuasion > 100 ? 100 : newPersuasion < 0 ? 0 : newPersuasion
+    // );
+
+    const newPersuasion = persuasion + card.damage * damage_coefficient;
+    console.log(newPersuasion);
+    setPersuasion(
+      newPersuasion > authority.persuasionNeeded
+        ? authority.persuasionNeeded
+        : newPersuasion < 0
+        ? 0
+        : newPersuasion
+    );
 
     // Update the motivation
     const newMotivation = motivation - card.cost;
-    setMotivation(newMotivation < 0 ? 0 : newMotivation);
+    setMotivation(
+      newMotivation < 0 ? 0 : newMotivation > 110 ? 110 : newMotivation
+    );
 
     //Event if not already happened with a 1 in 10 chance
-    if (!alreadyEvent && Math.random() < 0.1) {
+    if (!alreadyEvent && Math.random() < 1) {
       // Get the list of all events id
-      const idLIst = window.api
+      const idList = window.api
         .selectFromDatabase({
           table: "events",
           selectedColumns: ["id"],
@@ -246,7 +261,8 @@ export default function GameLoop() {
         .map((event) => event.id);
 
       // Get a random event id
-      const randomEventId = idLIst[Math.floor(Math.random() * idLIst.length)];
+      // const randomEventId = idList[Math.floor(Math.random() * idList.length)];
+      const randomEventId = idList[0];
 
       //Get the event
       const randomEvent = window.api.selectFromDatabase({
@@ -294,7 +310,11 @@ export default function GameLoop() {
         </h2>
       </div>
 
-      <ProgressBar progress={persuasion} color="bg-pink-500" />
+      {/* Math.round((card.damage * damage_coefficient * 100) / authority.persuasionNeeded); */}
+      <ProgressBar
+        progress={(persuasion * 100) / authority.persuasionNeeded}
+        color="bg-pink-500"
+      />
 
       <div className="flex justify-center items-center w-3/4 mb-44">
         <FontAwesomeIcon
