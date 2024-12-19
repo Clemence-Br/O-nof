@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 
 /**
- * SplashScreen component renders a full-screen splash screen with a loading message.
+ * SplashScreen page renders a full-screen splash screen with a loading message.
  *
  * @returns {JSX.Element} The rendered SplashScreen component.
  */

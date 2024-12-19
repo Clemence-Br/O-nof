@@ -3,7 +3,7 @@ import BackButton from "../components/others/BackButton.jsx";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 
 /**
- * Credit component displays the credits for the application.
+ * Credit page displays the credits for the application.
  * Shows the developers and technologies used.
  *
  * @returns {JSX.Element} The rendered component.

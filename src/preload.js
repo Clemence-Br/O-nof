@@ -1,20 +1,25 @@
+const { ipcRenderer, contextBridge } = require("electron");
 /**
- * Exposes Electron IPC methods to the renderer process via the `api` object.
+ * Exposes methods to the main world via Electron's contextBridge.
  *
  * @namespace api
- * @property {Function} closeApp - Sends a message to close the application.
- * @property {Function} toggleFullScreen - Sends a message to toggle full screen mode.
- * @property {Function} setResolution - Sends a message to change the screen resolution.
- * @property {Function} getSettings - Sends a synchronous message to get application settings.
- * @property {Function} saveSettings - Sends a message to save application settings.
- * @property {Function} selectFromDatabase - Sends a synchronous message to select data from the database.
  */
 
-const { ipcRenderer, contextBridge } = require("electron");
-
 contextBridge.exposeInMainWorld("api", {
-  // Electron Methods
+  /**
+   * Sends a request to close the application.
+   *
+   * @function closeApp
+   */
   closeApp: () => ipcRenderer.send("close"),
+
+  /**
+   * Sends a synchronous request to select data from the database.
+   *
+   * @function selectFromDatabase
+   * @param {Object} args - The arguments to be sent with the request.
+   * @returns {any} The result of the database selection.
+   */
   selectFromDatabase: (args) =>
     ipcRenderer.sendSync("select_from_database", args),
 });

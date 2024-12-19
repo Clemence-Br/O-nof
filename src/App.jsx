@@ -6,7 +6,6 @@ import Settings from "./pages/Settings.jsx";
 import Bestiary from "./pages/Bestiary.jsx";
 import Credit from "./pages/Credit.jsx";
 import GameMode from "./pages/GameMode.jsx";
-import OtherPage from "./pages/OtherPage.jsx";
 import GameLoop from "./pages/GameLoop.jsx";
 import BattleChoice from "./pages/BattleChoice.jsx";
 import Library from "./pages/Library.jsx";
@@ -25,27 +24,25 @@ import Library from "./pages/Library.jsx";
  * @route /settings - Renders the `Settings` component.
  * @route /credit - Renders the `Credit` component.
  * @route /bestiary - Renders the `Bestiary` component.
- * @route /bestiary/:bestiaryId - Renders the `BestiaryDetail` component.
  * @route /game_mode - Renders the `GameMode` component.
  * @route /battle_choice - Renders the `BattleChoice` component.
  * @route /library - Renders the `Library` component.
  * @route /game_loop/:fightId - Renders the `GameLoop` component.
- * @route /other_page - Renders the `OtherPage` component.
  */
 export default function App() {
-  // const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(true);
 
-  // useEffect(() => {
-  //   const timer = setTimeout(() => {
-  //     setLoading(false);
-  //   }, 5000);
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 5000);
 
-  //   return () => clearTimeout(timer);
-  // }, []);
+    return () => clearTimeout(timer);
+  }, []);
 
-  // if (loading) {
-  //   return <SplashScreen />;
-  // }
+  if (loading) {
+    return <SplashScreen />;
+  }
 
   return (
     <HashRouter>
@@ -58,7 +55,6 @@ export default function App() {
         <Route path="/battle_choice" element={<BattleChoice />} />
         <Route path="/library" element={<Library />} />
         <Route path="/game_loop/:fightId" element={<GameLoop />} />
-        <Route path="/other_page" element={<OtherPage />} />
       </Routes>
     </HashRouter>
   );

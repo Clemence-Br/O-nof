@@ -9,7 +9,7 @@ import useDocumentTitle from "../hooks/useDocumentTitle";
 import AuthorityDetailsModal from "../components/modals/AuthorityDetailsModal.jsx";
 
 /**
- * Bestiary component that displays a list of university authorities with search and filter functionalities.
+ * Bestiary page that displays a list of university authorities with search and filter functionalities.
  *
  * @returns {JSX.Element} The rendered component.
  */

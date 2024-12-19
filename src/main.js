@@ -15,15 +15,11 @@ app.commandLine.appendSwitch("force-device-scale-factor", 1);
 /**
  * Creates the main application window, sets up IPC event listeners, and loads the initial HTML file.
  *
- * The window's size, fullscreen state, and other settings are retrieved from a persistent store.
- *
- * IPC Events:
- * - "close": Closes the application.
- * - "change_fullscreen": Toggles fullscreen mode based on the provided argument.
- * - "change_resolution": Changes the window resolution based on the provided argument.
- * - "get_settings": Returns the current settings stored in the persistent store.
- * - "select_from_database": Executes a select query on the database and returns the result.
- * - "save_settings": Saves the provided settings to the persistent store.
+ * - Stores the database in the store.
+ * - Creates the browser window with specified options.
+ * - Loads the index.html of the app.
+ * - Centers the main window.
+ * - Sets up IPC event listeners for closing the app and selecting from the database.
  */
 const createWindow = () => {
   const store = new Store();

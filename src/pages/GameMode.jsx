@@ -11,7 +11,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
 
 /**
- * GameMode component that allows users to select a university diploma and start creating a formation.
+ * GameMode page that allows users to select a university diploma and start creating a formation.
  *
  * @returns {JSX.Element} The rendered component.
  *
@@ -19,6 +19,7 @@ import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
  * This component fetches the list of university diplomas from the database and allows the user to select one.
  * It displays the diplomas in a grid and shows the description of the selected diploma.
  * When the user clicks the link to start creating the formation, it shuffles the authorities and stores the necessary data in sessionStorage.
+ * A modal is displayed initially to enter the game, which can be closed to proceed with the diploma selection.
  *
  * @returns {JSX.Element} The rendered component.
  */

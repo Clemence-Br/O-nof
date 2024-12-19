@@ -18,7 +18,6 @@ import {
  * @param {string} props.type - The type of the card.
  * @param {boolean} props.visible - The visibility status of the card.
  * @param {Function} props.onCardClick - The function to call when the card is clicked.
- * @param {Function} props.onActionTextChange - The function to call to change the action text.
  * @returns {JSX.Element} The rendered Card component.
  */
 export default function Card({

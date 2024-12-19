@@ -16,6 +16,7 @@ import {
  * @param {number} props.cooldown - The cooldown value of the card.
  * @param {string} props.type - The type of the card.
  * @param {function} [props.onCardClick] - Optional click handler for the card.
+ * @param {string} [props.maxWidth] - Optional maximum width for the card.
  *
  * @returns {JSX.Element} The rendered card component.
  */

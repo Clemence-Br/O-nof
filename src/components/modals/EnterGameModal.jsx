@@ -3,6 +3,13 @@ import ActionConsole from "../others/ActionConsole.jsx";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
 
+/**
+ * EnterGameModal component renders a modal with a welcome message and a button to continue.
+ *
+ * @param {Object} props - The component props.
+ * @param {Function} props.setModalEnterGame - Function to set the state of the modal visibility.
+ * @returns {JSX.Element} The EnterGameModal component.
+ */
 export default function EnterGameModal({ setModalEnterGame }) {
   return (
     <div className="flex flex-col items-center justify-center w-3/5 h-1/3 bg-gradient-to-br from-zinc-900 to-purple-900 border-2 border-green-500 rounded-lg p-4">

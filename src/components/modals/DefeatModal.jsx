@@ -1,7 +1,16 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import CardLibrary from "../cards/CardLibrary.jsx";
+import CardLibrary from "../CardLibrary.jsx";
 
+/**
+ * DefeatModal component displays a modal when the user fails to convince an authority.
+ * It shows a message and optionally a card that the user has won.
+ *
+ * @param {Object} props - The component props.
+ * @param {number} props.cardGivenId - The ID of the card given to the user.
+ *
+ * @returns {JSX.Element} The rendered DefeatModal component.
+ */
 export default function DefeatModal({ cardGivenId }) {
   const navigate = useNavigate();
 

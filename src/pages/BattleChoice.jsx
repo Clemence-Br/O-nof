@@ -10,9 +10,9 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
 
 /**
- * BattleChoice component renders the battle choice screen where users can select an institution to present their project.
+ * BattleChoice page renders the battle choice screen where users can select an institution to present their project.
  * It fetches game mode data and authorities from session storage and database respectively.
- * It also displays the user's selected deck and provides options to abandon the game.
+ * It also displays the user's selected deck and provides options to manage the deck or abandon the game.
  *
  * @returns {JSX.Element} The BattleChoice component.
  */

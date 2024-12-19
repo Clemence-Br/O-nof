@@ -6,7 +6,7 @@ import database from "./database";
  * @param {Store} store - The store object containing the database.
  * @param {string} table - The name of the table to query.
  * @param {string[]} selectedColumns - The columns to select from the table.
- * @param {{column: string, value: string, comparaisonFunction: string}[]} condition - The conditions to apply to the query. Each condition should be an object with the following properties:
+ * @param {Object[]} condition - The conditions to apply to the query. Each condition should be an object with the following properties:
  * @param {string} condition.column - The column to apply the condition to.
  * @param {string} condition.comparisonFunction - The comparison function to use (e.g., 'equals', 'greaterThan').
  * @param {*} condition.value - The value to compare the column's value against.

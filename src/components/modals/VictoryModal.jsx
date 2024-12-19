@@ -2,6 +2,15 @@ import React from "react";
 import { useNavigate } from "react-router-dom";
 import CardLibrary from "../cards/CardLibrary.jsx";
 
+/**
+ * VictoryModal component displays the result of a fight and provides navigation options.
+ *
+ * @param {Object} props - The component props.
+ * @param {string} props.cardGivenId - The ID of the card given as a reward.
+ * @param {string} props.fightId - The ID of the current fight.
+ *
+ * @returns {JSX.Element} The VictoryModal component.
+ */
 export default function VictoryModal({ cardGivenId, fightId }) {
   const navigate = useNavigate();
   const gameModeData = JSON.parse(sessionStorage.getItem("gameModeData"));

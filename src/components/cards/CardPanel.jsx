@@ -15,7 +15,6 @@ import Card from "./Card.jsx";
  * @param {string} props.cards.type - Type of the card.
  * @param {boolean} props.cards.visible - Visibility status of the card.
  * @param {Function} props.onCardClick - Callback function to handle card click events.
- * @param {Function} props.onActionTextChange - Callback function to handle action text changes.
  * @returns {JSX.Element} The rendered CardPanel component.
  */
 export default function CardPanel({ cards, onCardClick }) {

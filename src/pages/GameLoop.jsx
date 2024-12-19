@@ -225,16 +225,6 @@ export default function GameLoop() {
 
     console.log(damage_coefficient);
 
-    // Update the persuasion and motivation
-    // const newPersuasion =
-    //   persuasion +
-    //   Math.round(
-    //     (card.damage * damage_coefficient * 100) / authority.persuasionNeeded
-    //   );
-    // setPersuasion(
-    //   newPersuasion > 100 ? 100 : newPersuasion < 0 ? 0 : newPersuasion
-    // );
-
     const newPersuasion = persuasion + card.damage * damage_coefficient;
     console.log(newPersuasion);
     setPersuasion(
@@ -311,7 +301,6 @@ export default function GameLoop() {
         </h2>
       </div>
 
-      {/* Math.round((card.damage * damage_coefficient * 100) / authority.persuasionNeeded); */}
       <ProgressBar
         progress={(persuasion * 100) / authority.persuasionNeeded}
         color="bg-pink-500"

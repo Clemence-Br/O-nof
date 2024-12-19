@@ -2,7 +2,7 @@
  * Returns the label corresponding to the given authority value.
  *
  * @param {"teaching_staff" | "establishment" | "university" | "rectorate" | "HCERES" | "DGESIP"} value - The value representing the authority.
- * @returns {"Equipe pédagogique" | "Établissement" | "Université" | "Réctorat" | "HCERES" | "DGESIP" | "Label incorect"} The label corresponding to the given authority value.
+ * @returns {"Equipe pédagogique" | "Établissement" | "Université" | "Réctorat" | "Institution nationale" | "Label incorect"} The label corresponding to the given authority value.
  */
 export const getAuthoritieLabel = (value) => {
   switch (value) {
@@ -189,7 +189,7 @@ export const getEventFunction = (eventTitle) => {
  * Returns the ordinal text corresponding to the given number.
  *
  * @param {number} number - The number to convert to ordinal text.
- * @returns {"premier" | "deuxième" | "troisième" | "quatrième" | "cinquième" | "nombre inconnu"} The ordinal text corresponding to the given number.
+ * @returns {"premier" | "deuxième" | "troisième" | "quatrième" | "cinquième" | "sixième" | "nombre inconnu"} The ordinal text corresponding to the given number.
  */
 export const getOrdinalText = (number) => {
   switch (number) {
@@ -213,8 +213,8 @@ export const getOrdinalText = (number) => {
 /**
  * Returns the label corresponding to the given authority value.
  *
- * @param {"money" | "student" | "teacher" | "structure" | "employment_pool"} type - The type of the card.
- * @returns {"Argent" | "Attractivité" | "Effectif" | "Infrastructure" | "Bassin d'emploi" | "Type inconnu"} The label corresponding to the given card type.
+ * @param {"money" | "student" | "teacher" | "structure" | "employment_pool | "talk"} type - The type of the card.
+ * @returns {"Argent" | "Attractivité" | "Effectif" | "Infrastructure" | "Bassin d'emploi" | "Discussion" | "Type inconnu"} The label corresponding to the given card type.
  */
 export const getCardType = (type) => {
   switch (type) {
@@ -262,7 +262,7 @@ export const getBorderColorType = (type) => {
  * Returns the corresponding text color class based on the provided type.
  *
  * @param {"money" | "student" | "teacher" | "structure" | "employment_pool"} type - The type of the card.
- * @returns {"text-yellow-400" | "text-red-600" | "text-cyan-400" | "text-amber-500" | "text-green-400" | "text-grey-500"} The text color class corresponding to the provided type.
+ * @returns {"text-yellow-400" | "text-red-600" | "text-cyan-400" | "text-amber-500" | "text-green-400" | "text-grey-900"} The text color class corresponding to the provided type.
  */
 export const getTextColorType = (type) => {
   switch (type) {
@@ -339,8 +339,6 @@ export const getAuthorities = (gameModeData) => {
   authorities.forEach((authority) => {
     delete authority.higher_authority;
   });
-
-  //console.log(authorities);
 
   return authorities;
 };
