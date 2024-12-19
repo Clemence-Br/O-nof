@@ -31,7 +31,6 @@ export default function Card({
   type,
   visible,
   onCardClick,
-  onActionTextChange,
 }) {
   return (
     <div
@@ -41,8 +40,15 @@ export default function Card({
       onClick={
         () => {
           if (visible) {
-            onCardClick({ id, type, damage, cost, cooldown, visible });
-            onActionTextChange && onActionTextChange(description);
+            onCardClick({
+              id,
+              type,
+              damage,
+              cost,
+              cooldown,
+              description,
+              visible,
+            });
           }
         } // This is the function that will be called when the card is clicked (only if the card is visible)
       }
