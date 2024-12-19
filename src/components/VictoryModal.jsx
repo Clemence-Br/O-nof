@@ -53,21 +53,24 @@ export default function VictoryModal({ cardGivenId, fightId }) {
       <div className="flex justify-center mt-16">
         <button
           className={`text-white ${
-            lastFight && defeaded === "defeaded" ? "bg-red-500" : "bg-blue-500"
+            lastFight && defeaded === "defeaded"
+              ? "bg-green-500"
+              : "bg-blue-500"
           } py-1 px-2 rounded m-4`}
           onClick={() => {
-            if (lastFight && defeaded === "defeaded") {
-              sessionStorage.removeItem("gameModeData");
-              sessionStorage.removeItem("shuffledAuthoritiesId");
-              sessionStorage.removeItem("gameModeDeckStock");
-              navigate(`/`);
-            } else {
-              navigate(`/battle_choice`);
-            }
+            navigate("/battle_choice");
+            // if (lastFight && defeaded === "defeaded") {
+            //   sessionStorage.removeItem("gameModeData");
+            //   sessionStorage.removeItem("shuffledAuthoritiesId");
+            //   sessionStorage.removeItem("gameModeDeckStock");
+            //   navigate(`/`);
+            // } else {
+            //   navigate(`/battle_choice`);
+            // }
           }}
         >
           {lastFight && defeaded === "defeaded"
-            ? "Quitter"
+            ? "Continuer"
             : "Revenir au choix d'instances"}
         </button>
       </div>
