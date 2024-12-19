@@ -523,27 +523,27 @@ const database = {
     },
     {
       id: 50,
-      name: "Situation géographique",
-      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "Participation à une conférence",
+      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 0,
       cost: -10,
       cooldown: 7,
       description:
-        "L'Université se situe dans une zone géographique avantageuse car à proximité de nombreuses entreprises.",
+        "Vous gagnez en popularité auprès des enseignants et cela vous redonne de la motivation.",
     },
     {
       id: 51,
-      name: "Réputation",
+      name: "Soirée étudiante",
       type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: -5,
       cost: -5,
       cooldown: 5,
       description:
-        "Les installations de l'Université sont réputées pour être les meilleures du secteur. Elles permettront une bonne base à la nouvelle offre de formation.",
+        "Vous parlez avec les étudiants et cela vous redonne de la motivation.",
     },
     {
       id: 52,
-      name: "Proximité des entreprises.",
+      name: "Proximité des entreprises",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 100,
       cost: 9,
@@ -565,7 +565,7 @@ const database = {
       id: 54,
       name: "Professeurs intéressés",
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 1000,
+      damage: 250,
       cost: 50,
       cooldown: 4,
       description:
@@ -583,23 +583,23 @@ const database = {
     },
     {
       id: 56,
-      name: "Participation à une conférence",
-      type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
+      name: "Situation géographique",
+      type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 55,
       cost: 5,
       cooldown: 2,
       description:
-        "Vous gagnez en popularité auprès des enseignants et cela vous redonne de la motivation.",
+        "L'Université se situe dans une zone géographique avantageuse car à proximité de nombreuses entreprises.",
     },
     {
       id: 57,
-      name: "Soirée étudiante",
+      name: "Réputation",
       type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 250,
       cost: 10,
       cooldown: 3,
       description:
-        "Vous parlez avec les étudiants et cela vous redonne de la motivation.",
+        "Les installations de l'Université sont réputées pour être les meilleures du secteur. Elles permettront une bonne base à la nouvelle offre de formation.",
     },
     {
       id: 58,
@@ -619,7 +619,7 @@ const database = {
       cost: 1,
       cooldown: 4,
       description:
-        "Un financement collaboratif m'a permis de réunir suffisamment d'argent.",
+        "Un financement participatif m'a permis de réunir suffisamment d'argent.",
     },
     {
       id: 60,
