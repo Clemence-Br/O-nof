@@ -22,7 +22,7 @@ Ces interactions prennent la forme d’un jeu de cartes stratégique : chaque ca
 
 ![Choix de l'institution](img/institution_choice.png)
 
-#### Argumentation avec l'instance :
+#### Argumenter avec l'instance :
 
 ![Boucle de jeu](img/game_loop.png)
 
