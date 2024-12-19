@@ -26,7 +26,9 @@ export default function GameLoop() {
   const { fightId } = useParams();
 
   // The action text displayed in the action console
-  const [actionText, setActionText] = useState("");
+  const [actionText, setActionText] = useState(
+    "Bonjour Monsieur le professeur, que puis-je faire pour vous ?"
+  );
 
   // Modal states
   const [modalExitOpen, setModalExitOpen] = useState(false);
@@ -250,7 +252,7 @@ export default function GameLoop() {
     );
 
     //Event if not already happened with a 1 in 10 chance
-    if (!alreadyEvent && Math.random() < 1) {
+    if (!alreadyEvent && Math.random() < 0.1) {
       // Get the list of all events id
       const idList = window.api
         .selectFromDatabase({
@@ -261,8 +263,7 @@ export default function GameLoop() {
         .map((event) => event.id);
 
       // Get a random event id
-      // const randomEventId = idList[Math.floor(Math.random() * idList.length)];
-      const randomEventId = idList[0];
+      const randomEventId = idList[Math.floor(Math.random() * idList.length)];
 
       //Get the event
       const randomEvent = window.api.selectFromDatabase({
@@ -291,7 +292,7 @@ export default function GameLoop() {
 
       // Set the event as already happened
       setAlreadyEvent(true);
-    }
+    } else setActionText(card.description);
   };
 
   return (
@@ -331,11 +332,7 @@ export default function GameLoop() {
           {actionText}
         </ActionConsole>
       </div>
-      <CardPanel
-        cards={cards}
-        onCardClick={handleCardClick}
-        onActionTextChange={currentEvent ? setActionText : null}
-      />
+      <CardPanel cards={cards} onCardClick={handleCardClick} />
       <ProgressBar progress={motivation} color="bg-amber-500" />
       <h2 className="text-white font-semibold">Votre motivation</h2>
       <button

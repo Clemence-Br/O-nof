@@ -16,11 +16,12 @@ export default function EnterGameModal({ setModalEnterGame }) {
           height={"h-40"}
           color={"border-purple-500"}
         >
-          Bonjour Monsieur le professeur j'ai entendu dire que vous vouliez
-          créer une nouvelle offre de formation pour vos étudiants, je serai là
-          pour vous guider durant tout votre parcours. Cependant j'ai oublié de
-          quel spécialité vous venez, veuillez ma la rappeller s'il vous plaît.
-          Pour vous entrainer vous pouvez créer une formation imaginaire
+          Bonjour Monsieur le Professeur, j'ai entendu dire que vous souhaitiez
+          créer une nouvelle offre de formation pour vos étudiants. Je serai là
+          pour vous guider tout au long de votre parcours. Cependant, j'ai
+          oublié de quelle spécialité vous venez. Pouvez-vous me la rappeler,
+          s'il vous plaît ? Pour vous exercer, vous pouvez créer une formation
+          imaginaire.
         </ActionConsole>
       </div>
 

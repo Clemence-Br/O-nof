@@ -18,16 +18,11 @@ import Card from "./Card.jsx";
  * @param {Function} props.onActionTextChange - Callback function to handle action text changes.
  * @returns {JSX.Element} The rendered CardPanel component.
  */
-export default function CardPanel({ cards, onCardClick, onActionTextChange }) {
+export default function CardPanel({ cards, onCardClick }) {
   return (
     <div className="flex flex-wrap justify-center items-center space-between gap-4">
       {cards.map((card) => (
-        <Card
-          key={card.id}
-          {...card}
-          onCardClick={onCardClick}
-          onActionTextChange={onActionTextChange}
-        />
+        <Card key={card.id} {...card} onCardClick={onCardClick} />
       ))}
     </div>
   );

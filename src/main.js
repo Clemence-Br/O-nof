@@ -1,4 +1,4 @@
-const { app, BrowserWindow, ipcMain } = require("electron");
+const { app, BrowserWindow, ipcMain, globalShortcut } = require("electron");
 const path = require("node:path");
 import Store from "electron-store";
 import database from "./data/database";
@@ -8,6 +8,9 @@ import { selectQuery } from "./data/dataBaseFunctions";
 if (require("electron-squirrel-startup")) {
   app.quit();
 }
+
+app.commandLine.appendSwitch("high-dpi-support", 1);
+app.commandLine.appendSwitch("force-device-scale-factor", 1);
 
 /**
  * Creates the main application window, sets up IPC event listeners, and loads the initial HTML file.
@@ -29,14 +32,8 @@ const createWindow = () => {
   store.set("database", database);
   // Create the browser window.
   const mainWindow = new BrowserWindow({
-    width: parseInt(
-      store.get("settings", { resolution: "800x600" }).resolution.split("x")[0]
-    ),
-    height: parseInt(
-      store.get("settings", { resolution: "800x600" }).resolution.split("x")[1]
-    ),
     autoHideMenuBar: true,
-    fullscreen: store.get("settings", true).fullscreen,
+    fullscreen: true,
     icon: path.join(__dirname, "assets/icons/icon.png"),
     webPreferences: {
       preload: MAIN_WINDOW_PRELOAD_WEBPACK_ENTRY,
@@ -46,38 +43,9 @@ const createWindow = () => {
   // and load the index.html of the app.
   mainWindow.loadURL(MAIN_WINDOW_WEBPACK_ENTRY);
   mainWindow.center();
-  mainWindow.setResizable(false);
 
   ipcMain.on("close", () => {
     app.quit();
-  });
-
-  ipcMain.on("change_fullscreen", (event, args) => {
-    if (args.isFullScreen) {
-      mainWindow.setFullScreen(true);
-    } else {
-      mainWindow.setFullScreen(false);
-    }
-  });
-
-  ipcMain.on("change_resolution", (event, args) => {
-    const [width, height] = args.split("x");
-    mainWindow.setSize(parseInt(width), parseInt(height));
-  });
-
-  ipcMain.on("get_settings", (event) => {
-    event.returnValue = store.get("settings", {
-      fullscreen: true,
-      resolution: "800x600",
-      // sound: 100,
-      // keyboard_controls: {
-      //   up: "ArrowUp",
-      //   down: "ArrowDown",
-      //   left: "ArrowLeft",
-      //   right: "ArrowRight",
-      //   action: "Space",
-      // },
-    });
   });
 
   // Args Format: { table: string, selectedColumns: string[], condition: {column: string, value: any, comparisonFunction: string}[] }
@@ -88,10 +56,6 @@ const createWindow = () => {
       args.selectedColumns,
       args.condition
     );
-  });
-
-  ipcMain.on("save_settings", (event, args) => {
-    store.set("settings", args);
   });
 
   // Open the DevTools.
@@ -120,6 +84,16 @@ app.on("window-all-closed", () => {
   if (process.platform !== "darwin") {
     app.quit();
   }
+});
+
+app.on("browser-window-focus", () => {
+  globalShortcut.register("F11", () => {
+    console.log("F11 is pressed: Shortcut Disabled");
+  });
+});
+
+app.on("browser-window-blur", () => {
+  globalShortcut.unregister("F11");
 });
 
 // In this file you can include the rest of your app's specific main process
