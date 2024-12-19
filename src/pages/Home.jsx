@@ -53,7 +53,7 @@ export default function Home() {
                 className="bg-green-500 text-white px-4 py-2 rounded-lg"
                 onClick={() => window.api.closeApp()}
               >
-                Quitter
+                Valider
               </button>
             </div>
           </div>

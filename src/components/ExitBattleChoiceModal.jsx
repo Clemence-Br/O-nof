@@ -32,7 +32,7 @@ export default function ExitBattleChoiceModal({ setModalExitOpen }) {
             navigate("/");
           }}
         >
-          Quitter
+          Valider
         </button>
       </div>
     </div>
