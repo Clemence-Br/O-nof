@@ -3,8 +3,8 @@
 ## Téléchargement du jeu
 
 - Windows :
-  - **Sans installation** : fichier .zip à dézipper puis lancer onof.exe [Lien du .zip]()
-  - **Avec installation** : double clic du fichier setup pour installer le jeu sur le bureau
+  - **Sans installation** : fichier .zip à dézipper puis lancer onof.exe [Lien du .zip](installations/windows/)
+  - **Avec installation** : double clic du fichier setup pour installer le jeu sur le bureau [Lien du .exe](installations/windows/)
 - Linux
   - **Sans installation** : fichier .zip à dézipper puis lancer onof.exe [Lien du .zip](installations/linux/)
   - **Sous Debian** : fichier .deb à double cliquer pour installer via le menu d'installation [Lien du .deb](installations/linux/debian/)
