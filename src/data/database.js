@@ -31,7 +31,7 @@ const database = {
       id: 0,
       name: "Discuter",
       type: "talk", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 20,
+      damage: 5,
       cost: 15,
       cooldown: 0,
       description: "Il fait beau aujourd'hui, voulez-vous un café ?",
@@ -507,7 +507,7 @@ const database = {
       name: "Futurs emplois de niche",
       type: "employment_pool", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 250,
-      cost: 25,
+      cost: 50,
       cooldown: 6,
       description:
         "Il existerait visiblement un petit débouché pour cette nouvelle formation.",
@@ -565,7 +565,7 @@ const database = {
       id: 54,
       name: "Professeurs intéressés",
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 250,
+      damage: 50,
       cost: 50,
       cooldown: 4,
       description:
