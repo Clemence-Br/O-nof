@@ -2,9 +2,13 @@
 
 ## Téléchargement du jeu
 
-Télécharger l'exécutable : ...........
-
-Puis lancer le jeu d'un double clic.
+- Windows :
+  - **Sans installation** : fichier .zip à dézipper puis lancer onof.exe [Lien du .zip]()
+  - **Avec installation** : double clic du fichier setup pour installer le jeu sur le bureau
+- Linux
+  - **Sans installation** : fichier .zip à dézipper puis lancer onof.exe [Lien du .zip](installations/linux/)
+  - **Sous Debian** : fichier .deb à double cliquer pour installer via le menu d'installation [Lien du .deb](installations/linux/debian/)
+  - **Sous Red Hat** : fichier .rpm [Lien du .rpm](installations/linux/redhat/)
 
 (Si vous êtes sous Linux et que la fenêtre n'est pas en plein écran, faites "F11".)
 
