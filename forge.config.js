@@ -18,7 +18,7 @@ module.exports = {
     },
     {
       name: "@electron-forge/maker-zip",
-      platforms: ["darwin"],
+      platforms: ["win32", "linux"],
     },
     {
       name: "@electron-forge/maker-deb",

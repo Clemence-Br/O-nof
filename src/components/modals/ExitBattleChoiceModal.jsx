@@ -31,6 +31,7 @@ export default function ExitBattleChoiceModal({ setModalExitOpen }) {
             sessionStorage.removeItem("shuffledAuthoritiesId");
             sessionStorage.removeItem("gameModeDeckStock");
             sessionStorage.removeItem("isFirstChoice");
+            sessionStorage.removeItem("exchangeNumber");
             navigate("/");
           }}
         >

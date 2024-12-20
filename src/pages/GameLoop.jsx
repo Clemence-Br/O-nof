@@ -149,6 +149,9 @@ export default function GameLoop() {
       gameModeData[fightId].nbCardsGiven != 3 &&
         setCardGivenId(giveGard("victory")); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
+      const currentDefeats =
+        parseInt(sessionStorage.getItem("exchangeNumber")) || 0;
+      sessionStorage.setItem("exchangeNumber", currentDefeats + 1);
 
       endTimer();
     } else if (motivation <= 0) {
@@ -159,6 +162,9 @@ export default function GameLoop() {
       // Update the defeaded status of the current fight
       gameModeData[fightId].defeaded = "failed";
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
+      const currentDefeats =
+        parseInt(sessionStorage.getItem("exchangeNumber")) || 0;
+      sessionStorage.setItem("exchangeNumber", currentDefeats + 1);
       endTimer();
     }
   }, [persuasion, motivation]);
