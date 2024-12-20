@@ -4,6 +4,7 @@ const { FuseV1Options, FuseVersion } = require("@electron/fuses");
 module.exports = {
   packagerConfig: {
     icon: "src/assets/icons/icon",
+    executableName: "onof",
     asar: true,
   },
   rebuildConfig: {},
