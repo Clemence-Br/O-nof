@@ -34,4 +34,4 @@ Ces interactions prennent la forme d’un jeu de cartes : chaque carte jouée co
 
 ## Documentation du projet
 
-...........
+Pour gérer la documentation, cloner le projet puis lancer la commande `npm run jsdoc`
