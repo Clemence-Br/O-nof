@@ -150,7 +150,7 @@ export default function GameLoop() {
         setCardGivenId(giveGard("victory")); // Give a card only if the authority did not give these 3 cards
       sessionStorage.setItem("gameModeData", JSON.stringify(gameModeData));
       const currentDefeats =
-        parseInt(sessionStorage.getItem("exchangeNumber")) + 1;
+        parseInt(sessionStorage.getItem("exchangeNumber")) || 0;
       sessionStorage.setItem("exchangeNumber", currentDefeats + 1);
 
       endTimer();
