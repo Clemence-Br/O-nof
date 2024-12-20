@@ -2,15 +2,15 @@
 
 ## Objectifs pédagogiques
 
-- Identifier les différentes instances impliquées dans le processus de validation d’une nouvelle offre de formation.
+- Identifier les différentes institutions impliquées dans le processus de validation d’une nouvelle offre de formation.
 
-- Élaborer des arguments ciblés en fonction des attentes spécifiques des instances.
+- Élaborer des arguments ciblés en fonction des attentes spécifiques des institutions.
 
 - Ajuster sa stratégie en temps réel pour maintenir la progression du projet malgré ces aléas.
 
-- Se rendre compte de l'importance de se renseigner auprès de toutes le institutions avant de commencer à toutes les convaincre.
+- Se rendre compte de l'importance de se renseigner auprès de toutes les institutions avant de commencer à toutes les convaincre.
 
-- Découvrir les différents enjeux de la nouvelle offre de formation grâce aux types des arguments.
+- Découvrir les différents enjeux de la nouvelle offre de formation grâce aux types d'arguments.
 
 ## Description du jeu
 
@@ -20,7 +20,7 @@ Pour y parvenir, il doit présenter et défendre son projet devant 6 institution
 
 Ces interactions sont représentées par un jeu de cartes. Chaque carte correspondant à un argument spécifique, avec un impact particulier sur la satisfaction de l’interlocuteur.
 
-Le joueur doit réfléchir aux choix de ses arguments et les utiliser de manière intelligente durant les échanges afin d'obtenir l’approbation de chaque instance, franchir les étapes et mener son projet à terme.
+Le joueur doit réfléchir aux choix de ses arguments et les utiliser de manière intelligente durant les échanges afin d'obtenir l’approbation de chaque institution, franchir les étapes et mener son projet à terme.
 
 ## Gameplay
 
@@ -38,23 +38,29 @@ Lorsque l'institution a été convaincue en respectant le bon ordre, elle s'affi
 
 Les institutions en **orange** sont celles que vous avez théoriquement convaincues, mais l'ordre de validation n'a pas été respecté; il faut donc s'attarder sur les précédentes (à vous de les trouver) !
 
-Les institutions passent au **rouge** après au moins une tentative infructueuse pour les convaincre, et il est toujours necéssaire de les persuader.
+Les institutions passent au **rouge** après au moins une tentative infructueuse pour les convaincre, et il est toujours nécessaire de les persuader.
 
 ![Choix de l'institution](img/institution_choice2.png)
 
-La partie se termine lorsque toute les instances on été convaincue et ce dans l'ordre.
+La partie se termine lorsque toutes les institutions ont été convaincues, et ce dans l'ordre.
+
+#### Argumenter avec l'instance :
+
+Une fois l'instition à convaincre choisi il faut utiliser ses arguments.
+
+![Boucle de jeu](img/game_loop.png)
 
 ### Arguments :
 
-Les arguments sont représentés par des cartes possédant une valeur de satisfaction et de motivation, qui, respectivement, augmentent la barre de satifaction de l'institution et diminuent votre barre de motivation.  
-De plus, les cartes présentent une durée de récupération en nombre de tours, le nombre d'arguments utilisés entre-temps, et un type.
+Les arguments sont représentés par des cartes possédant une valeur de satisfaction et de motivation, qui, respectivement, augmentent la barre de satisfaction de l'institution et diminuent votre barre de motivation.  
+De plus, les cartes présentent une durée de récupération en nombre de tours, le nombre d'arguments utilisés entre-temps et un type.
 
 Après une "victoire" ou une "défaite" face à une institution le joueur gagne un nouvelle argument pour un maximum de 3.
 
 ![Défaite](img/loose_popUp.png)
 ![Victoire](img/win_popUp.png)
 
-Lors de la rencontre avec une institution le joueur ne peut posséder que 9 arguments. S'il en a gagné plus au cours de son parcours il est possible de modifier sa sélection.
+Lors de la rencontre avec une institution le joueur ne peut posséder que 9 arguments. S'il en a gagné plus au cours de son parcours, il est possible de modifier sa sélection.
 
 ![Sélection des cartes](img/deck_selection.png)
 
@@ -71,7 +77,7 @@ Toutes les institutions du jeu sont listées sur une page, accompagnées d'une b
 ![Institutions](img/bestiary.png)
 ![Institutions détails](img/details_bestiary.png)
 
-Chaque instance peut posséder des forces et des faiblesses basées sur les types des cartes, augmentant ou diminuant l'impact de vos différents arguments.
+Chaque instance peut posséder des forces et des faiblesses basées sur les types de cartes, augmentant ou diminuant l'impact de vos différents arguments.
 
 Il est possible de les consulter en survolant le point d'interrogation.
 
@@ -79,19 +85,13 @@ Il est possible de les consulter en survolant le point d'interrogation.
 
 ![Table des types](img/type_table.png)
 
-#### Argumenter avec l'instance :
-
-Une fois l'instition à convaincre choisi il faut utiliser ses arguments
-
-![Boucle de jeu](img/game_loop.png)
+### Evénements
 
 Pendant les combats, des événements aléatoires impactant le gameplay peuvent survenir.
 
 ![Evénements aléatoires](img/event.png)
 
-### Evénements
-
-- Les événements aléatoires illustrent les imprévus qui peuvent survenir tout au long du processus de création d'une formation, affectant ainsi la progression du projet et la prise de décision du joueur.
+Les événements aléatoires illustrent les imprévus qui peuvent survenir tout au long du processus de création d'une formation, affectant ainsi la progression du projet et la prise de décision du joueur.
 
 ## Sources du projet
 
