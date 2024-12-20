@@ -1,10 +1,14 @@
 import React from "react";
 
 /**
- * ActionConsole component displays a console-like UI element with a given action text.
+ * ActionConsole component displays a console-like UI element with customizable dimensions and color.
  *
+ * @function ActionConsole
  * @param {Object} props - The properties object.
- * @param {string} props.actionText - The text to be displayed inside the console.
+ * @param {React.ReactNode} props.children - The content to be displayed inside the console.
+ * @param {string} props.width - The width class for the console.
+ * @param {string} props.height - The height class for the console.
+ * @param {string} props.color - The color class for the console border.
  * @returns {JSX.Element} The rendered ActionConsole component.
  */
 export default function ActionConsole({ children, width, height, color }) {

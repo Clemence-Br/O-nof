@@ -5,6 +5,7 @@ import AuthorityBattleItem from "./AuthorityBattleItem.jsx";
  * AuthorityBattlePanel component renders a list of AuthorityBattleItem components
  * based on the shuffled authorities' IDs stored in sessionStorage.
  *
+ * @function AuthorityBattlePanel
  * @param {Object} props - The component props.
  * @param {Object[]} props.authorities - The list of authority objects.
  * @param {string} props.authorities.id - The unique identifier for each authority.

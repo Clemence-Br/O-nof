@@ -6,6 +6,7 @@ import { faArrowLeft } from "@fortawesome/free-solid-svg-icons";
 /**
  * BackButton component renders a link that navigates to the specified destination.
  *
+ * @function BackButton
  * @param {Object} props - The component props.
  * @param {string} props.destination - The path to navigate to when the button is clicked.
  * @returns {JSX.Element} The rendered BackButton component.

@@ -7,12 +7,18 @@ import TypeTableAndButton from "../others/TypeTableAndButton.jsx";
 /**
  * AuthorityDetailsModal component displays detailed information about an authority.
  *
- * @component
+ * @function AuthorityDetailsModal
  * @param {Object} props - The component props.
  * @param {Object} props.authority - The authority object containing details to display.
  * @param {string} props.authority.name - The name of the authority.
  * @param {string} props.authority.type - The type of the authority.
  * @param {string} props.authority.description - The description of the authority.
+ * @param {Object} props.authority.damage_coefficient_table - The damage coefficient table of the authority.
+ * @param {number} props.authority.damage_coefficient_table.money - The damage coefficient for money type.
+ * @param {number} props.authority.damage_coefficient_table.student - The damage coefficient for student type.
+ * @param {number} props.authority.damage_coefficient_table.teacher - The damage coefficient for teacher type.
+ * @param {number} props.authority.damage_coefficient_table.structure - The damage coefficient for structure type.
+ * @param {number} props.authority.damage_coefficient_table.employement_pool - The damage coefficient for employement_pool type.
  * @param {Function} props.setModalDetails - Function to set the modal visibility state.
  * @returns {JSX.Element} The rendered AuthorityDetailsModal component.
  */

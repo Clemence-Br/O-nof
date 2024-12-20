@@ -3,6 +3,7 @@ import React from "react";
 /**
  * DropdownList component renders a dropdown list with given options.
  *
+ * @function DropdownList
  * @param {Object} props - The component props.
  * @param {Object[]} props.list - The list of options to display in the dropdown.
  * @param {string} props.list.value - The value of the option.

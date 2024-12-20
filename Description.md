@@ -46,7 +46,7 @@ Lorsque l'instance a été convaincue, elle s'affiche en **vert** et ne peut plu
 
 Les instances en **orange** sont celles que vous avez théoriquement convaincues, mais l'ordre de validation n'a pas été respecté; il faut donc s'attarder sur les composantes précédentes !
 
-Les instances passent au **rouge** après au moins une tentative pour les convaincre, et il est toujours necéssaire de les persuader.
+Les instances passent au **rouge** après au moins une tentative infructueuse pour les convaincre, et il est toujours necéssaire de les persuader.
 
 ![Choix de l'institution](img/institution_choice2.png)
 
@@ -54,7 +54,7 @@ La partie se termine lorsque toute les instances on été convaincue dans l'ordr
 
 #### Argumenter avec l'instance :
 
-Les arguments sont représentés par des cartes possédant une valeur de satisfaction et de motivation, impactant les jauges, ainsi que leur durée de récupération en nombre de tours (soit le nombre d'arguments utilisés entre-temps) et leur type.
+Les arguments sont représentés par des cartes possédant une valeur de satisfaction et de motivation, impactant les jauges. De plus, les cartes présentent une durée de récupération en nombre de tours (soit le nombre d'arguments utilisés entre-temps) et leur type.
 
 ![Boucle de jeu](img/game_loop.png)
 
@@ -88,7 +88,7 @@ Toutes les institutions du jeu sont listées sur une page, accompagnées d'une b
 ![Institutions](img/bestiary.png)
 ![Institutions détails](img/details_bestiary.png)
 
-## Informations que le jeu renvoi au joueur
+## Informations que le jeu renvoie au joueur
 
 #### Réactions des instances
 

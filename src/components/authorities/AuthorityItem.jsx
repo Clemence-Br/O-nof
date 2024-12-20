@@ -3,6 +3,7 @@ import React from "react";
 /**
  * AuthorityItem component renders an item with a clickable area.
  *
+ * @function AuthorityItem
  * @param {Object} props - The component props.
  * @param {Object} props.item - The item to be displayed.
  * @param {string} props.item.id - The unique identifier of the item.

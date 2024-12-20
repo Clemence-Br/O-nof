@@ -1,14 +1,16 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { IconProp } from "@fortawesome/fontawesome-svg-core";
 
 /**
  * DiplomasGrid component renders a grid of diploma items.
  *
+ * @function DiplomasGrid
  * @param {Object} props - The component properties object.
  * @param {Object[]} props.diplomas - Array of diploma objects to be displayed.
  * @param {string} props.diplomas.id - Unique identifier for each diploma.
  * @param {string} props.diplomas.name - Name of the diploma.
- * @param {import('@fortawesome/fontawesome-svg-core').IconProp} props.diplomas.logo - Icon representing the diploma.
+ * @param {IconProp} props.diplomas.logo - Icon representing the diploma.
  * @param {string} props.selectedDiplomaId - ID of the currently selected diploma.
  * @param {Function} props.setSelected - Function to set the selected diploma ID.
  * @returns {JSX.Element} The rendered grid of diplomas.

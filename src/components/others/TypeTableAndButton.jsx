@@ -4,6 +4,19 @@ import { getCardType } from "../../utils/utils.js";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faQuestionCircle } from "@fortawesome/free-solid-svg-icons";
 
+/**
+ * Component that displays a table of type strengths and weaknesses along with a button.
+ *
+ * @function TypeTableAndButton
+ * @param {Object} props - The component props.
+ * @param {Object} props.damageCoefficientTable - An object representing the damage coefficients for different types.
+ * @param {number} props.damageCoefficientTable.money - The damage coefficient for money type.
+ * @param {number} props.damageCoefficientTable.student - The damage coefficient for student type.
+ * @param {number} props.damageCoefficientTable.teacher - The damage coefficient for teacher type.
+ * @param {number} props.damageCoefficientTable.structure - The damage coefficient for structure type.
+ * @param {number} props.damageCoefficientTable.employement_pool - The damage coefficient for employement_pool type.
+ * @returns {JSX.Element} The rendered component.
+ */
 export default function TypeTableAndButton({ damageCoefficientTable }) {
   const [questionMarkHovered, setQuestionMarkHovered] = useState(false);
 

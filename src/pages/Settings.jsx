@@ -5,8 +5,9 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGhost } from "@fortawesome/free-solid-svg-icons";
 
 /**
- * Settings component that allows users to configure application settings such as fullscreen mode and resolution.
+ * Settings page that displays a message with a back button and a ghost icon.
  *
+ * @function Settings
  * @returns {JSX.Element} The rendered Settings component.
  */
 export default function Settings() {

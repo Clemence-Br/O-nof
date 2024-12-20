@@ -5,6 +5,7 @@ import { getAuthoritieLabel } from "../../utils/utils.js";
 /**
  * AuthorityCategory component renders a category of authorities with a title and a list of items.
  *
+ * @function AuthorityCategory
  * @param {Object} props - The component props.
  * @param {string} props.type - The type of authority category.
  * @param {Object[]} props.data - The array of authority items to display.

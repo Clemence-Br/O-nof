@@ -91,5 +91,8 @@ typings/
 # Electron-Forge
 out/
 
+# JSDoc generated files
+docs/
+
 # InteliJ
 .idea/

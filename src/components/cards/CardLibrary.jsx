@@ -8,6 +8,7 @@ import {
 /**
  * CardLibrary component renders a card with various properties and handles click events.
  *
+ * @function CardLibrary
  * @param {Object} props - The properties object.
  * @param {string} props.id - The unique identifier for the card.
  * @param {string} props.name - The name of the card.
@@ -16,6 +17,7 @@ import {
  * @param {number} props.cooldown - The cooldown value of the card.
  * @param {string} props.type - The type of the card.
  * @param {function} [props.onCardClick] - Optional click handler for the card.
+ * @param {string} [props.maxWidth] - Optional maximum width for the card.
  *
  * @returns {JSX.Element} The rendered card component.
  */

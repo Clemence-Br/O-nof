@@ -3,6 +3,7 @@ import React from "react";
 /**
  * ProgressBar component displays a progress bar with a specified progress percentage and color.
  *
+ * @function ProgressBar
  * @param {Object} props - The properties object.
  * @param {number} props.progress - The progress percentage to display (0-100).
  * @param {string} props.color - The color of the progress bar.

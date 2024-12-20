@@ -5,6 +5,7 @@ import { useNavigate } from "react-router-dom";
 /**
  * AuthorityBattleItem component renders a battle item with specific styles and navigation behavior based on the authority's defeat status.
  *
+ * @function AuthorityBattleItem
  * @param {Object} props - The component props.
  * @param {Object} props.authority - The authority object containing details about the authority.
  * @param {string} props.authority.name - The name of the authority.

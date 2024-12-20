@@ -4,8 +4,9 @@ import useDocumentTitle from "../hooks/useDocumentTitle";
 import Modal from "../components/modals/Modal.jsx";
 
 /**
- * Home component renders the main page with navigation links and a quit option.
+ * Home page renders the main page with navigation links and a quit option.
  *
+ * @function Home
  * @returns {JSX.Element} The Home component.
  */
 export default function Home() {

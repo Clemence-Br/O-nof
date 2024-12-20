@@ -18,6 +18,7 @@ import TypeTableAndButton from "../components/others/TypeTableAndButton.jsx";
  * It manages the game state, including persuasion, motivation, cards, and cooldowns.
  * It also handles the game over conditions and card distribution based on game mode.
  *
+ * @function GameLoop
  * @returns {JSX.Element} The rendered component.
  */
 export default function GameLoop() {
@@ -91,7 +92,9 @@ export default function GameLoop() {
    * Distributes a card based on the game mode (victory or defeat).
    * Updates the game mode data and the deck or stock accordingly.
    *
+   * @function giveGard
    * @param {string} mode - The mode of the game, either "victory" or "defeat".
+   * @returns {number} The ID of the card given.
    */
   const giveGard = (mode) => {
     // Determine witch table to use
@@ -181,13 +184,16 @@ export default function GameLoop() {
 
   /**
    * Handles the click event on a card.
+   * This function updates the cooldown table, persuasion, and motivation based on the selected card.
    *
+   * @function handleCardClick
    * @param {Object} card - The card object that was clicked.
    * @param {number} card.id - The unique identifier of the card.
    * @param {string} card.type - The type of the card (e.g., "money", "student", "teacher", "structure", "employment_pool").
    * @param {number} card.cooldown - The cooldown value of the card.
    * @param {number} card.damage - The damage value of the card.
    * @param {number} card.cost - The cost value of the card.
+   * @returns {void}
    */
   const handleCardClick = (card) => {
     if (persuasion === authority.persuasionNeeded || motivation === 0) return;
@@ -224,16 +230,6 @@ export default function GameLoop() {
     })();
 
     console.log(damage_coefficient);
-
-    // Update the persuasion and motivation
-    // const newPersuasion =
-    //   persuasion +
-    //   Math.round(
-    //     (card.damage * damage_coefficient * 100) / authority.persuasionNeeded
-    //   );
-    // setPersuasion(
-    //   newPersuasion > 100 ? 100 : newPersuasion < 0 ? 0 : newPersuasion
-    // );
 
     const newPersuasion = persuasion + card.damage * damage_coefficient;
     console.log(newPersuasion);
@@ -311,7 +307,6 @@ export default function GameLoop() {
         </h2>
       </div>
 
-      {/* Math.round((card.damage * damage_coefficient * 100) / authority.persuasionNeeded); */}
       <ProgressBar
         progress={(persuasion * 100) / authority.persuasionNeeded}
         color="bg-pink-500"
