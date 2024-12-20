@@ -6,6 +6,8 @@ import useDocumentTitle from "../hooks/useDocumentTitle";
  * Credit page displays the credits for the application.
  * Shows the developers and technologies used.
  *
+ * @function Credit
+ *
  * @returns {JSX.Element} The rendered component.
  */
 export default function Credit() {

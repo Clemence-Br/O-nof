@@ -4,6 +4,7 @@ import CardLibrary from "./CardLibrary.jsx";
 /**
  * CardLibraryPanel component renders a grid of CardLibrary components.
  *
+ * @function CardLibraryPanel
  * @param {Object} props - The properties object.
  * @param {Object[]} props.cards - The array of cards to display.
  * @param {string} props.cards[].id - The unique identifier for the card.

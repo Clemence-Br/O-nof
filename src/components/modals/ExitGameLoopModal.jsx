@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 /**
  * ExitGameLoopModal component renders a modal with options to either cancel or quit the game loop.
  *
- * @component
+ * @function ExitGameLoopModal
  * @param {Object} props - The component props.
  * @param {Function} props.setModalExitOpen - Function to set the state of the modal visibility.
  * @returns {JSX.Element} The rendered modal component.

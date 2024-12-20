@@ -3,6 +3,7 @@ import React from "react";
 /**
  * Modal component that renders its children inside a centered, fixed overlay.
  *
+ * @function Modal
  * @param {Object} props - The properties object.
  * @param {React.ReactNode} props.children - The content to be displayed inside the modal.
  * @returns {JSX.Element} The rendered modal component.

@@ -8,6 +8,7 @@ import {
 /**
  * Card component that displays information about a card and handles click events.
  *
+ * @function Card
  * @param {Object} props - The properties object.
  * @param {string} props.id - The unique identifier of the card.
  * @param {string} props.name - The name of the card.

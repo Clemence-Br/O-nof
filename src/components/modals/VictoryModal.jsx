@@ -5,6 +5,7 @@ import CardLibrary from "../cards/CardLibrary.jsx";
 /**
  * VictoryModal component displays the result of a fight and provides navigation options.
  *
+ * @function VictoryModal
  * @param {Object} props - The component props.
  * @param {string} props.cardGivenId - The ID of the card given as a reward.
  * @param {string} props.fightId - The ID of the current fight.

@@ -11,6 +11,7 @@ import AuthorityDetailsModal from "../components/modals/AuthorityDetailsModal.js
 /**
  * Bestiary page that displays a list of university authorities with search and filter functionalities.
  *
+ * @function Bestiary
  * @returns {JSX.Element} The rendered component.
  */
 export default function Bestiary() {

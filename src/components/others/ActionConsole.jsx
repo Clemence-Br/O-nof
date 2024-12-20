@@ -3,6 +3,7 @@ import React from "react";
 /**
  * ActionConsole component displays a console-like UI element with customizable dimensions and color.
  *
+ * @function ActionConsole
  * @param {Object} props - The properties object.
  * @param {React.ReactNode} props.children - The content to be displayed inside the console.
  * @param {string} props.width - The width class for the console.

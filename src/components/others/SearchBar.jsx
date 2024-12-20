@@ -5,6 +5,7 @@ import { faSearch } from "@fortawesome/free-solid-svg-icons";
 /**
  * SearchBar component renders a search input field.
  *
+ * @function SearchBar
  * @param {Object} props - The component props.
  * @param {string} props.value - The current value of the search input.
  * @param {function} props.onChange - The function to call when the input value changes.

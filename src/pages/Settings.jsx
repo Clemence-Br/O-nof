@@ -7,6 +7,7 @@ import { faGhost } from "@fortawesome/free-solid-svg-icons";
 /**
  * Settings page that displays a message with a back button and a ghost icon.
  *
+ * @function Settings
  * @returns {JSX.Element} The rendered Settings component.
  */
 export default function Settings() {

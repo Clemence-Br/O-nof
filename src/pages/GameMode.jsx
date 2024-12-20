@@ -15,6 +15,7 @@ import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
  *
  * @returns {JSX.Element} The rendered component.
  *
+ * @function GameMode
  * @description
  * This component fetches the list of university diplomas from the database and allows the user to select one.
  * It displays the diplomas in a grid and shows the description of the selected diploma.

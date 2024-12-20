@@ -4,6 +4,7 @@ import Card from "./Card.jsx";
 /**
  * CardPanel component renders a list of Card components.
  *
+ * @function CardPanel
  * @param {Object} props - The properties object.
  * @param {Object[]} props.cards - Array of card objects to be displayed.
  * @param {string} props.cards.id - Unique identifier of the card.

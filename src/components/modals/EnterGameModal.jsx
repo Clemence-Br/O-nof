@@ -6,6 +6,7 @@ import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
 /**
  * EnterGameModal component renders a modal with a welcome message and a button to continue.
  *
+ * @function EnterGameModal
  * @param {Object} props - The component props.
  * @param {Function} props.setModalEnterGame - Function to set the state of the modal visibility.
  * @returns {JSX.Element} The EnterGameModal component.

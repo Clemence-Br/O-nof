@@ -8,6 +8,7 @@ import {
 /**
  * CardLibrary component renders a card with various properties and handles click events.
  *
+ * @function CardLibrary
  * @param {Object} props - The properties object.
  * @param {string} props.id - The unique identifier for the card.
  * @param {string} props.name - The name of the card.

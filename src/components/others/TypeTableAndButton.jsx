@@ -7,7 +7,7 @@ import { faQuestionCircle } from "@fortawesome/free-solid-svg-icons";
 /**
  * Component that displays a table of type strengths and weaknesses along with a button.
  *
- * @component
+ * @function TypeTableAndButton
  * @param {Object} props - The component props.
  * @param {Object} props.damageCoefficientTable - An object representing the damage coefficients for different types.
  * @param {number} props.damageCoefficientTable.money - The damage coefficient for money type.

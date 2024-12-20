@@ -10,7 +10,7 @@ import Modal from "../components/modals/Modal.jsx";
  * The Library page represents a page where users can manage their deck and stock of cards.
  * It allows users to move cards between the deck and stock, and validate their selection.
  *
- * @component
+ * @function Library
  * @returns {JSX.Element} The rendered Library component.
  *
  * This component fetches initial data from the session storage and database,
@@ -64,7 +64,9 @@ export default function Library() {
    * It ensures that the deck does not fall below 1 card. The updated deck and stock
    * are fetched from the database and set in the state.
    *
+   * @function handleDeckCardClick
    * @param {number} idAdd - The ID of the card to be added to the deck.
+   * @returns {void}
    */
   const handleDeckCardClick = (idDel) => {
     if (deck.length <= 1) return;
@@ -109,7 +111,9 @@ export default function Library() {
    * It ensures that the deck does not exceed 9 cards. The updated deck and stock
    * are fetched from the database and set in the state.
    *
+   * @function handleStockCardClick
    * @param {number} idAdd - The ID of the card to be added to the deck.
+   * @returns {void}
    */
   const handleStockCardClick = (idAdd) => {
     if (deck.length >= 9) return;

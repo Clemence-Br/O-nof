@@ -14,6 +14,7 @@ import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
  * It fetches game mode data and authorities from session storage and database respectively.
  * It also displays the user's selected deck and provides options to manage the deck or abandon the game.
  *
+ * @function BattleChoice
  * @returns {JSX.Element} The BattleChoice component.
  */
 export default function BattleChoice() {

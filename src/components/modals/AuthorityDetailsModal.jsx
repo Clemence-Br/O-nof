@@ -7,7 +7,7 @@ import TypeTableAndButton from "../others/TypeTableAndButton.jsx";
 /**
  * AuthorityDetailsModal component displays detailed information about an authority.
  *
- * @component
+ * @function AuthorityDetailsModal
  * @param {Object} props - The component props.
  * @param {Object} props.authority - The authority object containing details to display.
  * @param {string} props.authority.name - The name of the authority.

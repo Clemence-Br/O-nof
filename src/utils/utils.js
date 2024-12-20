@@ -2,7 +2,7 @@
  * Returns the label corresponding to the given authority value.
  *
  * @param {"teaching_staff" | "establishment" | "university" | "rectorate" | "HCERES" | "DGESIP"} value - The value representing the authority.
- * @returns {"Equipe pédagogique" | "Établissement" | "Université" | "Réctorat" | "Institution nationale" | "Label incorect"} The label corresponding to the given authority value.
+ * @returns {"Equipe pédagogique" | "Établissement" | "Université" | "Réctorat" | "Institution nationale 1" | "Institution nationale 2" | "Label incorrect"} The label corresponding to the given authority value.
  */
 export const getAuthoritieLabel = (value) => {
   switch (value) {
@@ -213,7 +213,7 @@ export const getOrdinalText = (number) => {
 /**
  * Returns the label corresponding to the given authority value.
  *
- * @param {"money" | "student" | "teacher" | "structure" | "employment_pool | "talk"} type - The type of the card.
+ * @param {"money" | "student" | "teacher" | "structure" | "employment_pool" | "talk"} type - The type of the card.
  * @returns {"Argent" | "Attractivité" | "Effectif" | "Infrastructure" | "Bassin d'emploi" | "Discussion" | "Type inconnu"} The label corresponding to the given card type.
  */
 export const getCardType = (type) => {
@@ -238,7 +238,7 @@ export const getCardType = (type) => {
 /**
  * Returns the corresponding border color class based on the provided type.
  *
- * @param {"money" | "student" | "teacher" | "structure" | "employment_pool"} type - The type of the card.
+ * @param {"money" | "student" | "teacher" | "structure" | "employment_pool" | "talk"} type - The type of the card.
  * @returns {"border-yellow-400" | "border-red-600" | "border-cyan-400" | "border-amber-500" | "border-green-400" | "border-grey-500"} The border color class corresponding to the provided type.
  */
 export const getBorderColorType = (type) => {
@@ -261,7 +261,7 @@ export const getBorderColorType = (type) => {
 /**
  * Returns the corresponding text color class based on the provided type.
  *
- * @param {"money" | "student" | "teacher" | "structure" | "employment_pool"} type - The type of the card.
+ * @param {"money" | "student" | "teacher" | "structure" | "employment_pool" | "talk"} type - The type of the card.
  * @returns {"text-yellow-400" | "text-red-600" | "text-cyan-400" | "text-amber-500" | "text-green-400" | "text-grey-900"} The text color class corresponding to the provided type.
  */
 export const getTextColorType = (type) => {
@@ -286,7 +286,7 @@ export const getTextColorType = (type) => {
  *
  * @param {Object} gameModeData - The data related to the game mode.
  * @param {number} gameModeData.diploma - The ID of the diploma.
- * @returns {{authorityId: number, nbCardsGiven: number, defeaded: string, cardsToGiveVictory: number[], cardsToGiveDefeat: number[]}[]} An array of uiversity authorities to fight against.
+ * @returns {Array<{authorityId: number, nbCardsGiven: number, defeaded: string, cardsToGiveVictory: number[], cardsToGiveDefeat: number[]}>} An array of university authorities to fight against.
  */
 export const getAuthorities = (gameModeData) => {
   const authorities = [];
