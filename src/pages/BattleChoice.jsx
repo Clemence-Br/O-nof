@@ -67,14 +67,14 @@ export default function BattleChoice() {
 
   const setModalEnterGameLast = (stateOfModalEnterGame) => {
     setModalEnterGame(stateOfModalEnterGame);
-    sessionStorage.setItem("isFirstChoice", JSON.stringify(false));
+    sessionStorage.setItem("isFirstChoice", false);
   };
 
   const defeaded = authorities.map((authority) => authority.defeat);
-  console.log(defeaded);
 
   const lastDefeated = defeaded.lastIndexOf("defeaded");
-  console.log(lastDefeated);
+
+  const exchangeNumber = parseInt(sessionStorage.getItem("exchangeNumber"));
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-zinc-900 to-purple-900">
@@ -101,6 +101,7 @@ export default function BattleChoice() {
             sessionStorage.removeItem("shuffledAuthoritiesId");
             sessionStorage.removeItem("gameModeDeckStock");
             sessionStorage.removeItem("isFirstChoice");
+            sessionStorage.removeItem("exchangeNumber");
             navigate("/");
           }}
         >
@@ -148,7 +149,7 @@ export default function BattleChoice() {
         <Modal>
           <EnterGameModal
             setModalEnterGame={setModalEnterGameLast}
-            text="Maintenant que je me souviens de votre spécialité laissez-moi succinctement vous rappeler votre objectif. Vous devez convaincre les différentes institutions dans le bon ordre mais n'oubliez pas qu'il est important de commencer par aller vous renseigner auprès de tout le monde."
+            text="Maintenant que je me souviens de votre spécialité laissez-moi succinctement vous rappeler votre objectif. Vous devez convaincre les différentes institutions dans le bon ordre mais n'oubliez pas qu'il est important de commencer par aller vous renseigner auprès de tout le monde. Attention vous ne pouvez avoir que 9 arguments en simultanés."
           />
         </Modal>
       )}

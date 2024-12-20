@@ -109,6 +109,7 @@ export default function GameMode() {
                   ],
                 })
               );
+              sessionStorage.setItem("exchangeNumber", 0);
             }}
           >
             Commencez la création de votre formation !
