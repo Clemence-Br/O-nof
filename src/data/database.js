@@ -31,7 +31,7 @@ const database = {
       id: 0,
       name: "Discuter",
       type: "talk", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 5,
+      damage: 20,
       cost: 15,
       cooldown: 0,
       description: "Il fait beau aujourd'hui, voulez-vous un café ?",
@@ -527,17 +527,17 @@ const database = {
       type: "teacher", // type of argument (money, student, teacher, structure, employment_pool)
       damage: 0,
       cost: -10,
-      cooldown: 7,
+      cooldown: 10,
       description:
         "Vous gagnez en popularité auprès des enseignants et cela vous redonne de la motivation.",
     },
     {
       id: 51,
       name: "Soirée étudiante",
-      type: "structure", // type of argument (money, student, teacher, structure, employment_pool)
+      type: "student", // type of argument (money, student, teacher, structure, employment_pool)
       damage: -5,
       cost: -5,
-      cooldown: 5,
+      cooldown: 4,
       description:
         "Vous parlez avec les étudiants et cela vous redonne de la motivation.",
     },
@@ -555,7 +555,7 @@ const database = {
       id: 53,
       name: "Elèves motivés",
       type: "student", // type of argument (money, student, teacher, structure, employment_pool)
-      damage: 2000,
+      damage: 1950,
       cost: 100,
       cooldown: 6,
       description:
@@ -1395,7 +1395,7 @@ const database = {
       name: "Institut Supérieur du Tourisme de l'hôtellerie et de l'Alimentation",
       type: "establishment", // type of university (teaching_staff, establishment, university, rectorate, HCERES, DGESIP)
       description:
-        "“L’Institut Supérieur du Tourisme, de l’Hôtellerie et de l’Alimentation (ISTHIA) est né il y a plus de 35 ans au sein de l’Université Toulouse – Jean Jaurès. Sa forme actuelle résulte de la transformation en 2012 du Centre d’études du tourisme, de l’hôtellerie et de l’alimentation (CETIA) en Institut Supérieur du Tourisme, de l’Hôtellerie et de l’Alimentation (ISTHIA). Jean-Louis Zévaco, hôtelier de cœur depuis plus de 50 ans, préside le Conseil d’institut.",
+        "L’Institut Supérieur du Tourisme, de l’Hôtellerie et de l’Alimentation (ISTHIA) est né il y a plus de 35 ans au sein de l’Université Toulouse – Jean Jaurès. Sa forme actuelle résulte de la transformation en 2012 du Centre d’études du tourisme, de l’hôtellerie et de l’alimentation (CETIA) en Institut Supérieur du Tourisme, de l’Hôtellerie et de l’Alimentation (ISTHIA). Jean-Louis Zévaco, hôtelier de cœur depuis plus de 50 ans, préside le Conseil d’institut.",
       persuasionNeeded: 100,
       higher_authority: null, // link to the higher authority (null for avoid circular reference, set to the real value in after the declaration of the university_authorities)
       damage_coefficient_table: {
@@ -2074,14 +2074,14 @@ const database = {
       id: crypto.randomUUID(),
       name: "Lobbying étudiant",
       description:
-        "Des étudiants et associations s'engagent pour défendre votre projet. Votre persuasion augmente !",
+        "Des étudiants et associations s'engagent pour défendre votre projet. La satisfaction de l'institution augmente !",
       effect: "student_lobbying",
     },
     {
       id: crypto.randomUUID(),
       name: "Manifestation étudiante",
       description:
-        "Les étudiants se mobilisent contre votre projet. La persuasion de l'institution diminue !",
+        "Les étudiants se mobilisent contre votre projet. La satisfaction de l'institution diminue !",
       effect: "student_protest",
     },
 
@@ -2090,7 +2090,7 @@ const database = {
       id: crypto.randomUUID(),
       name: "Encouragement de vos collègues",
       description:
-        "Vos collègues vous encouragent dans votre projet. La persuasion de l'institution motivation.",
+        "Vos collègues vous encouragent dans votre projet. Vous gagnez de la motivation.",
       effect: "colleagues_encouragement",
     },
     {

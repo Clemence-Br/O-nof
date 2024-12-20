@@ -210,7 +210,7 @@ export default function Library() {
         <Modal>
           <div className="bg-white p-4 rounded-lg">
             <p className="text-gray-900 text-lg font-bold text-center">
-              Etes-vous sûr de vouloir quitter ? <br /> Aucune modification ne
+              Êtes-vous sûr de vouloir quitter ? <br /> Aucune modification ne
               sera sauvegardée
             </p>
             <div className="flex justify-center mt-4">
