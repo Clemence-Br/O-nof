@@ -86,6 +86,8 @@ export default function GameMode() {
               console.log(authorities);
               console.log(shuffledAuthoritiesId);
 
+              sessionStorage.setItem("isFirstChoice", JSON.stringify(true));
+
               sessionStorage.setItem(
                 "gameModeData",
                 JSON.stringify(authorities)
@@ -98,7 +100,11 @@ export default function GameMode() {
                 "gameModeDeckStock",
                 JSON.stringify({
                   deck: [0],
-                  stock: [],
+                  stock: [
+                    37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+                    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66,
+                    67, 68, 69, 70, 71, 72,
+                  ],
                 })
               );
             }}
@@ -109,7 +115,14 @@ export default function GameMode() {
       )}
       {modalEnterGame && (
         <Modal>
-          <EnterGameModal setModalEnterGame={setModalEnterGame} />
+          <EnterGameModal
+            setModalEnterGame={setModalEnterGame}
+            text="Bonjour Monsieur le Professeur, j'ai entendu dire que vous souhaitiez
+          créer une nouvelle offre de formation pour vos étudiants. Je serai là
+          pour vous guider tout au long de votre parcours. Cependant, j'ai
+          oublié de quelle spécialité vous venez. Pouvez-vous me la rappeler
+          s'il vous plaît ?"
+          />
         </Modal>
       )}
     </div>

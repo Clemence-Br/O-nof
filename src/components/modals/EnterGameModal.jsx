@@ -3,7 +3,7 @@ import ActionConsole from "../others/ActionConsole.jsx";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
 
-export default function EnterGameModal({ setModalEnterGame }) {
+export default function EnterGameModal({ setModalEnterGame, text }) {
   return (
     <div className="flex flex-col items-center justify-center w-3/5 h-1/3 bg-gradient-to-br from-zinc-900 to-purple-900 border-2 border-green-500 rounded-lg p-4">
       <div className="flex justify-center items-center w-full text-justify  text-xl">
@@ -16,11 +16,7 @@ export default function EnterGameModal({ setModalEnterGame }) {
           height={"h-40"}
           color={"border-purple-500"}
         >
-          Bonjour Monsieur le Professeur, j'ai entendu dire que vous souhaitiez
-          créer une nouvelle offre de formation pour vos étudiants. Je serai là
-          pour vous guider tout au long de votre parcours. Cependant, j'ai
-          oublié de quelle spécialité vous venez. Pouvez-vous me la rappeler,
-          s'il vous plaît ?
+          {text}
         </ActionConsole>
       </div>
 

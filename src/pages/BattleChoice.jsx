@@ -8,6 +8,7 @@ import { getOrdinalText } from "../utils/utils";
 import CardLibrary from "../components/cards/CardLibrary.jsx";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserSecret } from "@fortawesome/free-solid-svg-icons";
+import EnterGameModal from "../components/modals/EnterGameModal.jsx";
 
 /**
  * BattleChoice component renders the battle choice screen where users can select an institution to present their project.
@@ -26,6 +27,9 @@ export default function BattleChoice() {
   const authoritiesId = gameModeData.map((fight) => fight.authorityId);
   const authoritiesAlreadyDefeat = gameModeData.map((fight) => fight.defeaded);
   const stock = JSON.parse(sessionStorage.getItem("gameModeDeckStock")).stock;
+  const [modalEnterGame, setModalEnterGame] = useState(
+    JSON.parse(sessionStorage.getItem("isFirstChoice"))
+  );
 
   const authorities = window.api
     .selectFromDatabase({
@@ -60,6 +64,11 @@ export default function BattleChoice() {
     ],
   });
 
+  const setModalEnterGameLast = (stateOfModalEnterGame) => {
+    setModalEnterGame(stateOfModalEnterGame);
+    sessionStorage.setItem("isFirstChoice", JSON.stringify(false));
+  };
+
   const defeaded = authorities.map((authority) => authority.defeat);
   console.log(defeaded);
 
@@ -90,6 +99,7 @@ export default function BattleChoice() {
             sessionStorage.removeItem("gameModeData");
             sessionStorage.removeItem("shuffledAuthoritiesId");
             sessionStorage.removeItem("gameModeDeckStock");
+            sessionStorage.removeItem("isFirstChoice");
             navigate("/");
           }}
         >
@@ -133,7 +143,14 @@ export default function BattleChoice() {
       >
         Abandonner le projet
       </button>
-
+      {modalEnterGame && (
+        <Modal>
+          <EnterGameModal
+            setModalEnterGame={setModalEnterGameLast}
+            text="Maintenant que je me souviens de votre spécialité laissez-moi succinctement vous rappeler votre objectif. Vous devez convaincre les différentes institutions dans le bon ordre mais n'oubliez pas qu'il est important de commencer par aller vous renseigner auprès de tout le monde."
+          />
+        </Modal>
+      )}
       {modalExitOpen && (
         <Modal>
           <ExitBattleChoiceModal setModalExitOpen={setModalExitOpen} />
