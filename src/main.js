@@ -12,6 +12,8 @@ if (require("electron-squirrel-startup")) {
 app.commandLine.appendSwitch("high-dpi-support", 1);
 app.commandLine.appendSwitch("force-device-scale-factor", 1);
 
+app.disableHardwareAcceleration();
+
 /**
  * Creates the main application window, sets up IPC event listeners, and loads the initial HTML file.
  *
@@ -82,15 +84,15 @@ app.on("window-all-closed", () => {
   }
 });
 
-app.on("browser-window-focus", () => {
-  globalShortcut.register("F11", () => {
-    console.log("F11 is pressed: Shortcut Disabled");
-  });
-});
+// app.on("browser-window-focus", () => {
+//   globalShortcut.register("F11", () => {
+//     console.log("F11 is pressed: Shortcut Disabled");
+//   });
+// });
 
-app.on("browser-window-blur", () => {
-  globalShortcut.unregister("F11");
-});
+// app.on("browser-window-blur", () => {
+//   globalShortcut.unregister("F11");
+// });
 
 // In this file you can include the rest of your app's specific main process
 // code. You can also put them in separate files and import them here.
